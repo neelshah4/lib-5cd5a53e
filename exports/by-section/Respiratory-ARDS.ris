@@ -346,6 +346,20 @@ KW  - 2026-11
 ER  - 
 
 TY  - JOUR
+TI  - Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.
+AU  - Grissom CK
+AU  - Holubkov R
+AU  - Peltan ID
+JO  - JAMA
+PY  - 2026
+DO  - 10.1001/jama.2026.25197
+AN  - 43082011
+UR  - https://jamanetwork.com/journals/jama/fullarticle/2857376
+KW  - Respiratory/ARDS
+KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
 TI  - Autonomous Oxygen Titration for Maintaining Normoxemia in Acutely Ill Adults
 AU  - Douin DJ
 AU  - Rice JD
@@ -4246,6 +4260,34 @@ KW  - 2026-W45
 ER  - 
 
 TY  - JOUR
+TI  - Subphenotyping and precision medicine approaches to ARDS.
+AU  - Alipanah-Lechner N
+AU  - Pensier J
+AU  - Bos LDJ
+JO  - Intensive Care Med
+PY  - 2026
+DO  - 10.1007/s00134-026-08636-7
+AN  - 43071126
+UR  - https://link.springer.com/article/10.1007/s00134-026-08636-7
+KW  - Respiratory/ARDS
+KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
+TI  - Echocardiography in ARDS: beyond imaging, toward bedside decision-making.
+AU  - Théry G
+AU  - Muller L
+AU  - Hamzaoui O
+JO  - Intensive Care Med
+PY  - 2026
+DO  - 10.1007/s00134-026-08678-x
+AN  - 43097150
+UR  - https://link.springer.com/article/10.1007/s00134-026-08678-x
+KW  - Respiratory/ARDS
+KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
 TI  - High-frequency oscillatory ventilation in pediatric acute hypoxemic respiratory failure: disease-specific morbidity survival analysis.
 AU  - Babbitt CJ
 AU  - Cooper MC
@@ -6728,6 +6770,7 @@ AN  - 42140220
 KW  - Respiratory/ARDS
 KW  - 2026-W21
 KW  - 2026-W23
+KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
@@ -8739,6 +8782,20 @@ KW  - section-inferred
 ER  - 
 
 TY  - JOUR
+TI  - Outcomes of respiratory failure and support in children with cancer from resource-variable hospitals.
+AU  - Agulnik A
+AU  - Cuervo-Suarez MI
+AU  - Aguiar de Paula AR
+JO  - Ann Am Thorac Soc
+PY  - 2026
+DO  - 10.1093/annalsats/aaoag369
+AN  - 43074417
+UR  - https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag369/9117727
+KW  - Respiratory/ARDS
+KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
 TI  - The equation of motion: a brief guide to ventilator adjustment
 AU  - Mireles-Cabodevila, Eduardo
 AU  - Chatburn, Robert L
@@ -9121,6 +9178,20 @@ AN  - 42902574
 UR  - https://www.ovid.com/10.1097/CCE.0000000000001495
 KW  - Respiratory/ARDS
 KW  - 2026-W43
+ER  - 
+
+TY  - JOUR
+TI  - Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.
+AU  - Peltekian AK
+AU  - Liao WT
+AU  - Guggilla V
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001506
+AN  - 43083744
+UR  - https://www.ovid.com/10.1097/CCE.0000000000001506
+KW  - Respiratory/ARDS
+KW  - 2026-W48
 ER  - 
 
 TY  - JOUR

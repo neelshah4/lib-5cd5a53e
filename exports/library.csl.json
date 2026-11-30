@@ -6270,6 +6270,87 @@
   "keyword": "Shock & Sepsis; 2026-W42; 2026-11"
  },
  {
+  "id": "10.1001/jama.2026.25197",
+  "type": "article-journal",
+  "title": "Telehealth to Support Coordinated Spontaneous Awakening and Breathing Trials in Invasive Ventilation: The TEACH Cluster Randomized Clinical Trial.",
+  "author": [
+   {
+    "family": "Grissom CK"
+   },
+   {
+    "family": "Holubkov R"
+   },
+   {
+    "family": "Peltan ID"
+   }
+  ],
+  "container-title": "JAMA",
+  "DOI": "10.1001/jama.2026.25197",
+  "URL": "https://jamanetwork.com/journals/jama/fullarticle/2857376",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W48"
+ },
+ {
+  "id": "10.1001/jama.2026.25614",
+  "type": "article-journal",
+  "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial.",
+  "author": [
+   {
+    "family": "Scales DC"
+   },
+   {
+    "family": "Rogowsky A"
+   },
+   {
+    "family": "Seymour CW"
+   }
+  ],
+  "container-title": "JAMA",
+  "DOI": "10.1001/jama.2026.25614",
+  "URL": "https://jamanetwork.com/journals/jama/fullarticle/2857282",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W48"
+ },
+ {
+  "id": "10.1001/jama.2026.25627",
+  "type": "article-journal",
+  "title": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial.",
+  "author": [
+   {
+    "family": "Scales DC"
+   },
+   {
+    "family": "Rogowsky A"
+   },
+   {
+    "family": "Seymour CW"
+   }
+  ],
+  "container-title": "JAMA",
+  "DOI": "10.1001/jama.2026.25627",
+  "URL": "https://jamanetwork.com/journals/jama/fullarticle/2857281",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W48"
+ },
+ {
   "id": "10.1001/jama.2026.2567",
   "type": "article-journal",
   "title": "Sacred Spaces",
@@ -14266,6 +14347,33 @@
    ]
   },
   "keyword": "Neurocritical Care; 2026-W29"
+ },
+ {
+  "id": "10.1002/14651858.cd016106.pub2",
+  "type": "article-journal",
+  "title": "Advance care planning for children with life-limiting and life-threatening conditions.",
+  "author": [
+   {
+    "family": "Yamaji N"
+   },
+   {
+    "family": "Suzuki D"
+   },
+   {
+    "family": "Balogun OO"
+   }
+  ],
+  "container-title": "Cochrane Database Syst Rev",
+  "DOI": "10.1002/14651858.cd016106.pub2",
+  "URL": "http://doi.wiley.com/10.1002/14651858.CD016106.pub2",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W48"
  },
  {
   "id": "10.1002/3527607684.ch13",
@@ -64673,6 +64781,33 @@
   "keyword": "Respiratory/ARDS; 2026-W45"
  },
  {
+  "id": "10.1007/s00134-026-08636-7",
+  "type": "article-journal",
+  "title": "Subphenotyping and precision medicine approaches to ARDS.",
+  "author": [
+   {
+    "family": "Alipanah-Lechner N"
+   },
+   {
+    "family": "Pensier J"
+   },
+   {
+    "family": "Bos LDJ"
+   }
+  ],
+  "container-title": "Intensive Care Med",
+  "DOI": "10.1007/s00134-026-08636-7",
+  "URL": "https://link.springer.com/article/10.1007/s00134-026-08636-7",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W48"
+ },
+ {
   "id": "10.1007/s00134-026-08643-8",
   "type": "article-journal",
   "title": "Efficacy and safety of oliceridine versus remifentanil for analgesia in mechanically ventilated critically ill adults (CO-ROAM): a multicenter, assessor-blinded, non-inferiority randomized controlled trial.",
@@ -64725,6 +64860,33 @@
    ]
   },
   "keyword": "Neurocritical Care; 2026-W45"
+ },
+ {
+  "id": "10.1007/s00134-026-08678-x",
+  "type": "article-journal",
+  "title": "Echocardiography in ARDS: beyond imaging, toward bedside decision-making.",
+  "author": [
+   {
+    "family": "Théry G"
+   },
+   {
+    "family": "Muller L"
+   },
+   {
+    "family": "Hamzaoui O"
+   }
+  ],
+  "container-title": "Intensive Care Med",
+  "DOI": "10.1007/s00134-026-08678-x",
+  "URL": "https://link.springer.com/article/10.1007/s00134-026-08678-x",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W48"
  },
  {
   "id": "10.1007/s001340050246",
@@ -65343,6 +65505,33 @@
   "keyword": "Shock & Sepsis; 2026-W29; 2026-07"
  },
  {
+  "id": "10.1007/s00246-026-04426-6",
+  "type": "article-journal",
+  "title": "Validation of Pre-Operative Proteinuria for Post Cardiac Surgery Acute Kidney Injury Prediction in Infants.",
+  "author": [
+   {
+    "family": "Gulia M"
+   },
+   {
+    "family": "Sharma R"
+   },
+   {
+    "family": "Bhan A"
+   }
+  ],
+  "container-title": "Pediatr Cardiol",
+  "DOI": "10.1007/s00246-026-04426-6",
+  "URL": "https://link.springer.com/article/10.1007/s00246-026-04426-6",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W48"
+ },
+ {
   "id": "10.1007/s00246-026-04434-6",
   "type": "article-journal",
   "title": "Extracorporeal Life Support (ECLS) for Pulmonary Vein Stenosis Interventions",
@@ -65422,6 +65611,129 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-11"
+ },
+ {
+  "id": "10.1007/s00246-026-04580-x",
+  "type": "article-journal",
+  "title": "A Multicenter Survey of Palliative Care Services and Characteristics of End-of-Life Involvement Across Pediatric Cardiac Intensive Care Units",
+  "author": [
+   {
+    "family": "Daughtrey HR"
+   },
+   {
+    "family": "Moynihan KM"
+   },
+   {
+    "family": "Robinson L"
+   },
+   {
+    "family": "Delgado-Corcoran C"
+   },
+   {
+    "family": "Ting J"
+   },
+   {
+    "family": "Flores S"
+   },
+   {
+    "family": "Beshish AG"
+   },
+   {
+    "family": "Chlebowski MM"
+   },
+   {
+    "family": "Batsis M"
+   },
+   {
+    "family": "Pryce P"
+   },
+   {
+    "family": "Asfari A"
+   },
+   {
+    "family": "Sznycer-Taub N"
+   },
+   {
+    "family": "Karki KB"
+   },
+   {
+    "family": "Wakeham M"
+   },
+   {
+    "family": "Ohman RT"
+   },
+   {
+    "family": "Shutes BL"
+   },
+   {
+    "family": "Narasimhulu SS"
+   },
+   {
+    "family": "Schramm JE"
+   },
+   {
+    "family": "Strelow F"
+   },
+   {
+    "family": "Reddy R"
+   },
+   {
+    "family": "Loomba R"
+   },
+   {
+    "family": "Wong JH"
+   },
+   {
+    "family": "Werho DK"
+   },
+   {
+    "family": "Capone CA"
+   },
+   {
+    "family": "Schneider J"
+   },
+   {
+    "family": "Leong K"
+   },
+   {
+    "family": "Kulikowska A"
+   },
+   {
+    "family": "Elgersma KM"
+   },
+   {
+    "family": "Prentice E"
+   },
+   {
+    "family": "Reddy C"
+   },
+   {
+    "family": "Leopold SM"
+   },
+   {
+    "family": "Mills KI"
+   },
+   {
+    "family": "Mastropietro CW"
+   },
+   {
+    "family": "Cashen K"
+   },
+   {
+    "family": "the Collaborative Research from the Pediatric Cardiac Intensive Care Society (CoRe-PCICS) Investigators"
+   }
+  ],
+  "container-title": "Pediatr Cardiol",
+  "DOI": "10.1007/s00246-026-04580-x",
+  "URL": "https://link.springer.com/article/10.1007/s00246-026-04580-x",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W48; borderline; section-inferred"
  },
  {
   "id": "10.1007/s00268-019-05096-7",
@@ -67940,6 +68252,33 @@
    ]
   },
   "keyword": "Shock & Sepsis; 2026-W47"
+ },
+ {
+  "id": "10.1007/s00431-026-07673-0",
+  "type": "article-journal",
+  "title": "Admission blood glucose and seven-day mortality in children with severe traumatic brain injury: a multicenter retrospective cohort study.",
+  "author": [
+   {
+    "family": "Melo JRT"
+   },
+   {
+    "family": "Cruz RCC"
+   },
+   {
+    "family": "de Oliveira RS"
+   }
+  ],
+  "container-title": "Eur J Pediatr",
+  "DOI": "10.1007/s00431-026-07673-0",
+  "URL": "https://link.springer.com/article/10.1007/s00431-026-07673-0",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W48"
  },
  {
   "id": "10.1007/s00467-021-05180-y",
@@ -74298,6 +74637,69 @@
   "keyword": "Neurocritical Care; 2026-W45"
  },
  {
+  "id": "10.1007/s12028-026-02706-w",
+  "type": "article-journal",
+  "title": "Discordance Between Guidelines and Practice in ICP Monitoring in Traumatic Brain Injury: Insights from the CENTER-TBI Cohort Study.",
+  "author": [
+   {
+    "family": "van Erp IAM"
+   },
+   {
+    "family": "van Essen TA"
+   },
+   {
+    "family": "Kaplan RZL"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02706-w",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02706-w",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W48"
+ },
+ {
+  "id": "10.1007/s12028-026-02717-7",
+  "type": "article-journal",
+  "title": "Efficacy and Safety of Oral Anticoagulation for Atrial Fibrillation after Intracerebral Hemorrhage: A Systematic Review and Frequentist-Bayesian Meta-Analysis",
+  "author": [
+   {
+    "family": "Cheng X"
+   },
+   {
+    "family": "Zhang Y"
+   },
+   {
+    "family": "Wang P"
+   },
+   {
+    "family": "He J"
+   },
+   {
+    "family": "Xiao Y"
+   },
+   {
+    "family": "Fang F"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02717-7",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02717-7",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W48; borderline; section-inferred"
+ },
+ {
   "id": "10.1007/s12028-026-02719-5",
   "type": "article-journal",
   "title": "Calibration of the ICH Score for Mortality Prediction in Spontaneous Intracerebral Hemorrhage: A Systematic Review and Meta-Analysis.",
@@ -74323,6 +74725,33 @@
    ]
   },
   "keyword": "Neurocritical Care; 2026-W46"
+ },
+ {
+  "id": "10.1007/s12028-026-02743-5",
+  "type": "article-journal",
+  "title": "Association of Early Autonomic Dysfunction with Cerebral and Systemic Hemodynamics in Severe Traumatic Brain Injury.",
+  "author": [
+   {
+    "family": "Monten K"
+   },
+   {
+    "family": "Wang Z"
+   },
+   {
+    "family": "Ohnuma T"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02743-5",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02743-5",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W48"
  },
  {
   "id": "10.1007/s12072-021-10164-z",
@@ -93188,6 +93617,33 @@
   "keyword": "Misc; 2026-W45"
  },
  {
+  "id": "10.1016/j.jcrc.2026.155799",
+  "type": "article-journal",
+  "title": "Lactate infusion as therapeutic strategy in critically ill patients: A systematic review and meta-analysis.",
+  "author": [
+   {
+    "family": "Labenbacher S"
+   },
+   {
+    "family": "Tedesi L"
+   },
+   {
+    "family": "Dormio S"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155799",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126003771",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W48"
+ },
+ {
   "id": "10.1016/j.jcrc.2026.155801",
   "type": "article-journal",
   "title": "The SUBcutaneous Comprehensive UlTrasonographic (SUBCUT) protocol and Severity of Water and Edema Level Score (SWELS) for dynamic assessment of peripheral edema burden in critically ill patients: a prospective, longitudinal observational study.",
@@ -93456,6 +93912,33 @@
    ]
   },
   "keyword": "Misc; 2026-W47"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155833",
+  "type": "article-journal",
+  "title": "Hyperoxaemia and outcomes following extracorporeal cardiopulmonary resuscitation in adult patients: A systematic review and meta-analysis.",
+  "author": [
+   {
+    "family": "Karigowda L"
+   },
+   {
+    "family": "Reddy MP"
+   },
+   {
+    "family": "Ling RR"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155833",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004119",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W48"
  },
  {
   "id": "10.1016/j.jelectrocard.2021.02.001",
@@ -100376,6 +100859,141 @@
   "keyword": "Cardiac CC; 2026-W47"
  },
  {
+  "id": "10.1016/j.resuscitation.2026.111415",
+  "type": "article-journal",
+  "title": "Reversed airflow during asynchronous volume controlled mechanical ventilation in Out-of-Hospital Cardiac Arrest: a physiological observational study.",
+  "author": [
+   {
+    "family": "Duchatelet C"
+   },
+   {
+    "family": "Vergotte M"
+   },
+   {
+    "family": "Tackaert T"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111415",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024627",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W48"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111416",
+  "type": "article-journal",
+  "title": "Trends in Temperature Control after Cardiac Arrest in Cardiac Intensive Care Units: An Analysis from the Critical Care Cardiology Trials Network.",
+  "author": [
+   {
+    "family": "Ariss RW"
+   },
+   {
+    "family": "Kenigsberg BB"
+   },
+   {
+    "family": "Diepen SV"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111416",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024639",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W48"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111417",
+  "type": "article-journal",
+  "title": "Coronary artery disease severity in patients with refractory out-of-hospital cardiac arrest: a secondary analysis of the INCEPTION trial.",
+  "author": [
+   {
+    "family": "van de Koolwijk AF"
+   },
+   {
+    "family": "Heuts S"
+   },
+   {
+    "family": "Delnoij TSR"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111417",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024640",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W48"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111418",
+  "type": "article-journal",
+  "title": "Prevalence and Patterns of Acute Cerebral Infarctions in Comatose Survivors of Cardiac Arrest.",
+  "author": [
+   {
+    "family": "Marques MT"
+   },
+   {
+    "family": "Bao K"
+   },
+   {
+    "family": "Meyer B"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111418",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024652",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W48"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111420",
+  "type": "article-journal",
+  "title": "Sex Differences in Neurological Outcomes After Out-of-Hospital Cardiac Arrest: Sequential Adjusted Analysis from the JAAM Registry.",
+  "author": [
+   {
+    "family": "Onoe A"
+   },
+   {
+    "family": "Kajino K"
+   },
+   {
+    "family": "Nakajima M"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111420",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024676",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W48"
+ },
+ {
   "id": "10.1016/j.rmed.2021.106555",
   "type": "article-journal",
   "title": "Electrical impedance tomography: A compass for the safe route to optimal PEEP",
@@ -106721,7 +107339,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W21; 2026-W23"
+  "keyword": "Respiratory/ARDS; 2026-W21; 2026-W23; 2026-W48"
  },
  {
   "id": "10.1016/s2213-2600(26)00040-8",
@@ -129722,7 +130340,7 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-10"
+  "keyword": "Cardiac CC; 2026-10; 2026-W48; borderline"
  },
  {
   "id": "10.1056/nejmoa2608397",
@@ -133201,6 +133819,33 @@
   "keyword": "Respiratory/ARDS; 2026-W47; borderline; section-inferred"
  },
  {
+  "id": "10.1093/ajrccm/aamag642",
+  "type": "article-journal",
+  "title": "Multidimensional Predictors of Post-Traumatic Stress in Relatives of Critically Ill Patients.",
+  "author": [
+   {
+    "family": "Reignier J"
+   },
+   {
+    "family": "Kentish-Barnes N"
+   },
+   {
+    "family": "Pochard F"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag642",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag642/9116066",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W48"
+ },
+ {
   "id": "10.1093/annalsats/aaoag042",
   "type": "article-journal",
   "title": "Sequential Likelihood Ratios and E-processes in the Analysis of the RENOVATE Trial",
@@ -133364,6 +134009,33 @@
    ]
   },
   "keyword": "Misc; 2026-W43"
+ },
+ {
+  "id": "10.1093/annalsats/aaoag369",
+  "type": "article-journal",
+  "title": "Outcomes of respiratory failure and support in children with cancer from resource-variable hospitals.",
+  "author": [
+   {
+    "family": "Agulnik A"
+   },
+   {
+    "family": "Cuervo-Suarez MI"
+   },
+   {
+    "family": "Aguiar de Paula AR"
+   }
+  ],
+  "container-title": "Ann Am Thorac Soc",
+  "DOI": "10.1093/annalsats/aaoag369",
+  "URL": "https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag369/9117727",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W48"
  },
  {
   "id": "10.1093/brain/awaf459",
@@ -140709,6 +141381,33 @@
   "keyword": "Neurocritical Care; 2026-W46"
  },
  {
+  "id": "10.1097/cce.0000000000001506",
+  "type": "article-journal",
+  "title": "Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.",
+  "author": [
+   {
+    "family": "Peltekian AK"
+   },
+   {
+    "family": "Liao WT"
+   },
+   {
+    "family": "Guggilla V"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001506",
+  "URL": "https://www.ovid.com/10.1097/CCE.0000000000001506",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W48"
+ },
+ {
   "id": "10.1097/cce.0000000000001507",
   "type": "article-journal",
   "title": "Ventilator Modes Used to Facilitate Liberation From Mechanical Ventilation: A Scoping Review.",
@@ -140761,6 +141460,60 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W47"
+ },
+ {
+  "id": "10.1097/cce.0000000000001517",
+  "type": "article-journal",
+  "title": "Effect of Cysteamine on 90-Day Mortality in Patients With Severe Community-Acquired Pneumonia: The REMAP-CAP (Randomized Embedded Multifactorial Adaptive Platform for Community-Acquired Pneumonia) Randomized Clinical Trial.",
+  "author": [
+   {
+    "family": "Shankar-Hari M"
+   },
+   {
+    "family": "Ryan EG"
+   },
+   {
+    "family": "Pogson D"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001517",
+  "URL": "https://www.ovid.com/10.1097/CCE.0000000000001517",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W48"
+ },
+ {
+  "id": "10.1097/cce.0000000000001518",
+  "type": "article-journal",
+  "title": "Temporal Evolution and Prognostic Value of Strong Ion Difference and Standard Base Excess in Critically Ill Children.",
+  "author": [
+   {
+    "family": "Totapally BR"
+   },
+   {
+    "family": "Jones J"
+   },
+   {
+    "family": "Sendi P"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001518",
+  "URL": "https://www.ovid.com/10.1097/CCE.0000000000001518",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W48"
  },
  {
   "id": "10.1097/cce.0000000000001520",
@@ -152705,6 +153458,33 @@
    ]
   },
   "keyword": "ECMO; 2026-W46"
+ },
+ {
+  "id": "10.1097/mat.0000000000002907",
+  "type": "article-journal",
+  "title": "Impact of Cannulation on Venous Congestion, Right Ventricular Function, and End-Organ Protection During VV ECMO: A Computational Study.",
+  "author": [
+   {
+    "family": "El Dsouki Y"
+   },
+   {
+    "family": "Condello I"
+   },
+   {
+    "family": "Celi S"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002907",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002907",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W48"
  },
  {
   "id": "10.1097/mat.0000000000002909",
@@ -237891,6 +238671,33 @@
    ]
   },
   "keyword": "Neurocritical Care; 2026-W45"
+ },
+ {
+  "id": "10.1186/s13054-026-06475-y",
+  "type": "article-journal",
+  "title": "Venoarterial extracorporeal membrane oxygenation provides flow, not afterload: reframing left ventricular afterload during peripheral VA ECMO.",
+  "author": [
+   {
+    "family": "Dietl A"
+   },
+   {
+    "family": "Schmidt M"
+   },
+   {
+    "family": "Yannopoulos D"
+   }
+  ],
+  "container-title": "Crit Care",
+  "DOI": "10.1186/s13054-026-06475-y",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06475-y",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W48"
  },
  {
   "id": "10.1186/s13063-021-05618-6",
