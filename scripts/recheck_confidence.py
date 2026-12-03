@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Re-verify seed rows with match_confidence < 0.90 OR needs_review == "True" against Crossref.
 
-Reads: /Users/neel/Downloads/Claude Sandbox/interesting-articles-library/master-catalog.csv (read-only)
+Reads: /Users/neel/Downloads/Claude Sandbox/90 Library/interesting-articles-library/master-catalog.csv (read-only)
 Writes: review/recheck_overlay.json, review/residue.csv, scripts/apply_recheck.py (not run)
 Cache: review/recheck_cache/<md5(query)>.json
 
@@ -21,12 +21,25 @@ import urllib.parse
 import requests
 from rapidfuzz import fuzz
 
-SEED = "/Users/neel/Downloads/Claude Sandbox/interesting-articles-library/master-catalog.csv"
+SEED = "/Users/neel/Downloads/Claude Sandbox/90 Library/interesting-articles-library/master-catalog.csv"
 ROOT = "/Users/neel/critical-care-reading-library"
 CACHE_DIR = os.path.join(ROOT, "review", "recheck_cache")
 OVERLAY_PATH = os.path.join(ROOT, "review", "recheck_overlay.json")
 RESIDUE_PATH = os.path.join(ROOT, "review", "residue.csv")
-EMAIL = "neels31@gmail.com"
+def _contact_email():
+    # Contact address for the Crossref and Unpaywall polite pools. Set it in
+    # LIBRARY_CONTACT_EMAIL or in local/contact_email (gitignored); never commit it.
+    value = os.environ.get("LIBRARY_CONTACT_EMAIL", "").strip()
+    if not value:
+        try:
+            with open(os.path.join(ROOT, "local", "contact_email"), encoding="utf-8") as fh:
+                value = fh.read().strip()
+        except OSError:
+            value = ""
+    return value or "neelshah4@users.noreply.github.com"
+
+
+EMAIL = _contact_email()
 UA = f"neel-reference-library/1.0 (mailto:{EMAIL})"
 
 SLEEP = 0.35

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Resolve a DOI / PMID / URL to core metadata + abstract availability + OA status.
 
-Ported from ~/Downloads/Claude Sandbox/interesting-articles-library/work/resolver.py:
+Ported from ~/Downloads/Claude Sandbox/90 Library/interesting-articles-library/work/resolver.py:
 kept the Crossref works/{doi} + works?query.bibliographic lookups, the NCBI
 esummary/elink/esearch/efetch calls, the Unpaywall is_oa lookup, the UA string,
 the mailto param, and the >=0.35s NCBI rate-lock. Dropped the ThreadPoolExecutor
@@ -17,7 +17,20 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_io import norm_doi, load_all  # noqa: E402
 
-EMAIL = "neels31@gmail.com"
+def _contact_email():
+    # Contact address for the Crossref and Unpaywall polite pools. Set it in
+    # LIBRARY_CONTACT_EMAIL or in local/contact_email (gitignored); never commit it.
+    value = os.environ.get("LIBRARY_CONTACT_EMAIL", "").strip()
+    if not value:
+        path = pathlib.Path(__file__).resolve().parent.parent / "local" / "contact_email"
+        try:
+            value = path.read_text(encoding="utf-8").strip()
+        except OSError:
+            value = ""
+    return value or "neelshah4@users.noreply.github.com"
+
+
+EMAIL = _contact_email()
 UA = f"neel-reference-library/1.0 (mailto:{EMAIL})"
 NCBI_API_KEY = os.environ.get("NCBI_API_KEY")
 
