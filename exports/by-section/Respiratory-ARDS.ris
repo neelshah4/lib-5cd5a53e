@@ -4560,6 +4560,23 @@ KW  - 2026-W41
 ER  - 
 
 TY  - JOUR
+TI  - Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.
+AU  - Kesavan P
+AU  - Sundaram V
+AU  - Kumar J
+AU  - Kumar P
+JO  - Eur J Pediatr
+PY  - 2026
+DO  - 10.1007/s00431-026-07698-5
+AN  - 43123364
+UR  - https://link.springer.com/article/10.1007/s00431-026-07698-5
+KW  - Respiratory/ARDS
+KW  - 2026-W49
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Electrical impedance tomography for PEEP titration in ARDS patients: a systematic review and meta-analysis
 AU  - Sanchez-Piedra, Carlos
 AU  - Rodríguez-Ortiz-de-Salazar, Begoña
@@ -9192,6 +9209,7 @@ AN  - 43083744
 UR  - https://www.ovid.com/10.1097/CCE.0000000000001506
 KW  - Respiratory/ARDS
 KW  - 2026-W48
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -9220,6 +9238,20 @@ AN  - 43049301
 UR  - https://www.ovid.com/10.1097/CCE.0000000000001509
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+ER  - 
+
+TY  - JOUR
+TI  - Machine Learning to Predict the Likelihood of Successful Extubation in Patients Receiving Mechanical Ventilation.
+AU  - Minturn JS
+AU  - Davis BS
+AU  - Tang L
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001521
+AN  - 43135386
+UR  - https://www.ovid.com/10.1097/CCE.0000000000001521
+KW  - Respiratory/ARDS
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -9971,6 +10003,7 @@ AN  - 42919460
 UR  - https://www.ovid.com/10.1097/CCM.0000000000007384
 KW  - Respiratory/ARDS
 KW  - 2026-W43
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -10990,6 +11023,7 @@ AN  - 42975426
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004056
 KW  - Respiratory/ARDS
 KW  - 2026-W45
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR

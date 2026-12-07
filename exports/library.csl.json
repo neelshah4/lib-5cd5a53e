@@ -68281,6 +68281,63 @@
   "keyword": "Neurocritical Care; 2026-W48"
  },
  {
+  "id": "10.1007/s00431-026-07688-7",
+  "type": "article-journal",
+  "title": "Association of recorded first-24-h continuous-infusion unfractionated heparin dose with acute kidney injury in children receiving extracorporeal membrane oxygenation for medical indications: a multicenter retrospective cohort study.",
+  "author": [
+   {
+    "family": "Zhou Y"
+   },
+   {
+    "family": "Zhang X"
+   },
+   {
+    "family": "Zhao Z"
+   }
+  ],
+  "container-title": "Eur J Pediatr",
+  "DOI": "10.1007/s00431-026-07688-7",
+  "URL": "https://link.springer.com/article/10.1007/s00431-026-07688-7",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W49"
+ },
+ {
+  "id": "10.1007/s00431-026-07698-5",
+  "type": "article-journal",
+  "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
+  "author": [
+   {
+    "family": "Kesavan P"
+   },
+   {
+    "family": "Sundaram V"
+   },
+   {
+    "family": "Kumar J"
+   },
+   {
+    "family": "Kumar P"
+   }
+  ],
+  "container-title": "Eur J Pediatr",
+  "DOI": "10.1007/s00431-026-07698-5",
+  "URL": "https://link.springer.com/article/10.1007/s00431-026-07698-5",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W49; borderline; section-inferred"
+ },
+ {
   "id": "10.1007/s00467-021-05180-y",
   "type": "article-journal",
   "title": "Survival of infants treated with CKRT: comparing adapted adult platforms with the Carpediem™",
@@ -72868,6 +72925,33 @@
   "keyword": "Neurocritical Care; 2026-W33"
  },
  {
+  "id": "10.1007/s12028-026-02540-0",
+  "type": "article-journal",
+  "title": "Adjunctive Mechanical Ventilation or Intravenous Hypertonic Saline in Malawian Children with Cerebral Malaria and Highly Increased Brain Volume: A Randomized, Phase 3 Clinical Trial.",
+  "author": [
+   {
+    "family": "O'Brien NF"
+   },
+   {
+    "family": "Postels DG"
+   },
+   {
+    "family": "Chimalizeni Y"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02540-0",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02540-0",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W49"
+ },
+ {
   "id": "10.1007/s12028-026-02545-9",
   "type": "article-journal",
   "title": "Neuroimaging and Neuropathologic Findings in Pediatric Patients with ECMO: An Imaging–Pathology Comparison",
@@ -73755,7 +73839,7 @@
     ]
    ]
   },
-  "keyword": "Neurocritical Care; 2026-W39; 2026-10"
+  "keyword": "Neurocritical Care; 2026-W39; 2026-10; 2026-W49"
  },
  {
   "id": "10.1007/s12028-026-02602-3",
@@ -84280,6 +84364,33 @@
   "keyword": "ECMO; 2026-W47"
  },
  {
+  "id": "10.1016/j.chest.2026.11.031",
+  "type": "article-journal",
+  "title": "Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study.",
+  "author": [
+   {
+    "family": "Fuse Y"
+   },
+   {
+    "family": "Kasugai D"
+   },
+   {
+    "family": "Kazama S"
+   }
+  ],
+  "container-title": "Chest",
+  "DOI": "10.1016/j.chest.2026.11.031",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0012369226071084",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W49"
+ },
+ {
   "id": "10.1016/j.chstcc.2023.100010",
   "type": "article-journal",
   "title": "Effects of Prone Position in Patients With COVID-19 Treated With Extracorporeal Membrane Oxygenation",
@@ -92858,7 +92969,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W28; 2026-07"
+  "keyword": "ECMO; 2026-W28; 2026-07; 2026-W49"
  },
  {
   "id": "10.1016/j.jcrc.2026.155691",
@@ -130127,6 +130238,195 @@
   "keyword": "Misc; 2026-07"
  },
  {
+  "id": "10.1056/nejmoa2602919",
+  "type": "article-journal",
+  "title": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
+  "author": [
+   {
+    "family": "Reis Miranda D"
+   },
+   {
+    "family": "Moors X"
+   },
+   {
+    "family": "Ali S"
+   },
+   {
+    "family": "Maissan IM"
+   },
+   {
+    "family": "van Schuppen HL"
+   },
+   {
+    "family": "Mommers L"
+   },
+   {
+    "family": "Weelink EEM"
+   },
+   {
+    "family": "Houmes RJ"
+   },
+   {
+    "family": "Kooij FO"
+   },
+   {
+    "family": "Tacken M"
+   },
+   {
+    "family": "Hirner MJ"
+   },
+   {
+    "family": "van Vledder M"
+   },
+   {
+    "family": "Schober PR"
+   },
+   {
+    "family": "Slagt C"
+   },
+   {
+    "family": "Venema L"
+   },
+   {
+    "family": "Meuwese C"
+   },
+   {
+    "family": "Engstrom A"
+   },
+   {
+    "family": "Kant M"
+   },
+   {
+    "family": "Akin S"
+   },
+   {
+    "family": "van der Heijden J"
+   },
+   {
+    "family": "van den Bergh WM"
+   },
+   {
+    "family": "van den Brule JMD"
+   },
+   {
+    "family": "Scholten E"
+   },
+   {
+    "family": "Elzo Kraemer CV"
+   },
+   {
+    "family": "Otterspoor L"
+   },
+   {
+    "family": "van Koppenhagen L"
+   },
+   {
+    "family": "de Metz J"
+   },
+   {
+    "family": "Delnoij TSR"
+   },
+   {
+    "family": "Bunge JJH"
+   },
+   {
+    "family": "Wijnandts P"
+   },
+   {
+    "family": "Oemrawsingh RM"
+   },
+   {
+    "family": "Bleeker G"
+   },
+   {
+    "family": "Donker DW"
+   },
+   {
+    "family": "Bens BWJ"
+   },
+   {
+    "family": "van Geuns RJM"
+   },
+   {
+    "family": "van de Pol I"
+   },
+   {
+    "family": "Montero-Cabezas JM"
+   },
+   {
+    "family": "Montenij L"
+   },
+   {
+    "family": "Kuipers M"
+   },
+   {
+    "family": "van den Bogaard B"
+   },
+   {
+    "family": "Lorusso R"
+   },
+   {
+    "family": "van Thiel R"
+   },
+   {
+    "family": "Henriques JPS"
+   },
+   {
+    "family": "Verstraeten S"
+   },
+   {
+    "family": "Jansen T"
+   },
+   {
+    "family": "Kraaijeveld AO"
+   },
+   {
+    "family": "Renes MH"
+   },
+   {
+    "family": "Sjauw KD"
+   },
+   {
+    "family": "Janson JA"
+   },
+   {
+    "family": "Harks I"
+   },
+   {
+    "family": "Endeman H"
+   },
+   {
+    "family": "van de Poll MCG"
+   },
+   {
+    "family": "Dumay D"
+   },
+   {
+    "family": "Hoeks SE"
+   },
+   {
+    "family": "van Lieshout E"
+   },
+   {
+    "family": "Den Hartog D"
+   },
+   {
+    "family": "Gommers D"
+   }
+  ],
+  "container-title": "N Engl J Med",
+  "DOI": "10.1056/nejmoa2602919",
+  "URL": "http://www.nejm.org/doi/10.1056/NEJMoa2602919",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W49; borderline; section-inferred"
+ },
+ {
   "id": "10.1056/nejmoa2603406",
   "type": "article-journal",
   "title": "Carbocisteine or Hypertonic Saline for Acute Respiratory Failure (MARCH Trial)",
@@ -133468,7 +133768,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W29; borderline; section-inferred"
+  "keyword": "Misc; 2026-W29; 2026-W49; borderline"
  },
  {
   "id": "10.1093/ajrccm/aamag397",
@@ -133588,7 +133888,34 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W39; 2026-11"
+  "keyword": "ECMO; 2026-W39; 2026-11; 2026-W49"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag476",
+  "type": "article-journal",
+  "title": "Alveolar ventilation efficiency assessed via capnography is associated with improved outcomes in pediatric cardiac arrest.",
+  "author": [
+   {
+    "family": "Sutton RM"
+   },
+   {
+    "family": "Bender D"
+   },
+   {
+    "family": "Thakur"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag476",
+  "URL": "https://academic.oup.com/ajrccm/article/212/12/3032/8820483",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W49"
  },
  {
   "id": "10.1093/ajrccm/aamag511",
@@ -141405,7 +141732,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W48"
+  "keyword": "Respiratory/ARDS; 2026-W48; 2026-W49"
  },
  {
   "id": "10.1097/cce.0000000000001507",
@@ -141513,7 +141840,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W48"
+  "keyword": "Misc; 2026-W48; 2026-W49"
  },
  {
   "id": "10.1097/cce.0000000000001520",
@@ -141541,6 +141868,33 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-W47"
+ },
+ {
+  "id": "10.1097/cce.0000000000001521",
+  "type": "article-journal",
+  "title": "Machine Learning to Predict the Likelihood of Successful Extubation in Patients Receiving Mechanical Ventilation.",
+  "author": [
+   {
+    "family": "Minturn JS"
+   },
+   {
+    "family": "Davis BS"
+   },
+   {
+    "family": "Tang L"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001521",
+  "URL": "https://www.ovid.com/10.1097/CCE.0000000000001521",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W49"
  },
  {
   "id": "10.1097/ccm.0000000000000192",
@@ -148396,7 +148750,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W37; 2026-10"
+  "keyword": "ECMO; 2026-W37; 2026-10; 2026-W49; borderline"
  },
  {
   "id": "10.1097/ccm.0000000000007319",
@@ -148504,7 +148858,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W38; 2026-10"
+  "keyword": "Misc; 2026-W38; 2026-10; 2026-W49"
  },
  {
   "id": "10.1097/ccm.0000000000007363",
@@ -148747,7 +149101,7 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-W42; 2026-11"
+  "keyword": "Cardiac CC; 2026-W42; 2026-11; 2026-W49"
  },
  {
   "id": "10.1097/ccm.0000000000007383",
@@ -148801,7 +149155,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W43"
+  "keyword": "Respiratory/ARDS; 2026-W43; 2026-W49"
  },
  {
   "id": "10.1097/ccm.0000000000007385",
@@ -152320,6 +152674,33 @@
   "keyword": "ECMO; 2026-W28"
  },
  {
+  "id": "10.1097/mat.0000000000002785",
+  "type": "article-journal",
+  "title": "Machine Learning Prediction of Pediatric In-Hospital Survival Before Extracorporeal Membrane Oxygenation Cannulation.",
+  "author": [
+   {
+    "family": "Tsutsumi A"
+   },
+   {
+    "family": "Camerota C"
+   },
+   {
+    "family": "Ali W"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002785",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002785",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W49"
+ },
+ {
   "id": "10.1097/mat.0000000000002788",
   "type": "article-journal",
   "title": "Incidence and Outcomes of Late Right Heart Failure Following Left Ventricular Assist Device Implantation",
@@ -152998,7 +153379,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W38"
+  "keyword": "ECMO; 2026-W38; 2026-W49"
  },
  {
   "id": "10.1097/mat.0000000000002849",
@@ -163167,6 +163548,33 @@
   "keyword": "ECMO; 2026-W24; 2026-06"
  },
  {
+  "id": "10.1097/pcc.0000000000003980",
+  "type": "article-journal",
+  "title": "Transcranial Doppler As Ancillary Testing for Pediatric Brain Death/Death by Neurologic Criteria: Retrospective Study of the Israel Transplant Organ Donor Registry, 2016-2024.",
+  "author": [
+   {
+    "family": "Cohen J"
+   },
+   {
+    "family": "Simon R"
+   },
+   {
+    "family": "Ashkenazi T"
+   }
+  ],
+  "container-title": "Pediatr Crit Care Med",
+  "DOI": "10.1097/pcc.0000000000003980",
+  "URL": "https://www.ovid.com/10.1097/PCC.0000000000003980",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W49"
+ },
+ {
   "id": "10.1097/pcc.0000000000003981",
   "type": "article-journal",
   "title": "Considering Timing and Disciplines in Prognostication After Pediatric Cardiac Arrest",
@@ -163822,7 +164230,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W38; 2026-10"
+  "keyword": "ECMO; 2026-W38; 2026-10; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004037",
@@ -163918,7 +164326,7 @@
     ]
    ]
   },
-  "keyword": "Renal; 2026-W38; 2026-10"
+  "keyword": "Renal; 2026-W38; 2026-10; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004046",
@@ -164052,7 +164460,7 @@
     ]
    ]
   },
-  "keyword": "Shock & Sepsis; 2026-W38; 2026-10"
+  "keyword": "Shock & Sepsis; 2026-W38; 2026-10; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004056",
@@ -164079,7 +164487,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W45"
+  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004057",
@@ -164106,7 +164514,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W38"
+  "keyword": "ECMO; 2026-W38; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004058",
@@ -164175,7 +164583,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W41; 2026-11"
+  "keyword": "Misc; 2026-W41; 2026-11; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004061",
@@ -164250,7 +164658,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W41"
+  "keyword": "Misc; 2026-W41; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004064",
@@ -164277,7 +164685,7 @@
     ]
    ]
   },
-  "keyword": "Shock & Sepsis; 2026-W43; 2026-11"
+  "keyword": "Shock & Sepsis; 2026-W43; 2026-11; 2026-W49"
  },
  {
   "id": "10.1097/pcc.0000000000004065",

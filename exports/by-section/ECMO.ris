@@ -2647,6 +2647,20 @@ KW  - 2026-W47
 ER  - 
 
 TY  - JOUR
+TI  - Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study.
+AU  - Fuse Y
+AU  - Kasugai D
+AU  - Kazama S
+JO  - Chest
+PY  - 2026
+DO  - 10.1016/j.chest.2026.11.031
+AN  - 43139270
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0012369226071084
+KW  - ECMO
+KW  - 2026-W49
+ER  - 
+
+TY  - JOUR
 TI  - Effects of Prone Position in Patients With COVID-19 Treated With Extracorporeal Membrane Oxygenation
 AU  - García-de-Acilu, Marina
 AU  - Pacheco, Andrés
@@ -3066,6 +3080,7 @@ UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126002546
 KW  - ECMO
 KW  - 2026-W28
 KW  - 2026-07
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -4141,6 +4156,76 @@ KW  - 2023-08
 ER  - 
 
 TY  - JOUR
+TI  - Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.
+AU  - Reis Miranda D
+AU  - Moors X
+AU  - Ali S
+AU  - Maissan IM
+AU  - van Schuppen HL
+AU  - Mommers L
+AU  - Weelink EEM
+AU  - Houmes RJ
+AU  - Kooij FO
+AU  - Tacken M
+AU  - Hirner MJ
+AU  - van Vledder M
+AU  - Schober PR
+AU  - Slagt C
+AU  - Venema L
+AU  - Meuwese C
+AU  - Engstrom A
+AU  - Kant M
+AU  - Akin S
+AU  - van der Heijden J
+AU  - van den Bergh WM
+AU  - van den Brule JMD
+AU  - Scholten E
+AU  - Elzo Kraemer CV
+AU  - Otterspoor L
+AU  - van Koppenhagen L
+AU  - de Metz J
+AU  - Delnoij TSR
+AU  - Bunge JJH
+AU  - Wijnandts P
+AU  - Oemrawsingh RM
+AU  - Bleeker G
+AU  - Donker DW
+AU  - Bens BWJ
+AU  - van Geuns RJM
+AU  - van de Pol I
+AU  - Montero-Cabezas JM
+AU  - Montenij L
+AU  - Kuipers M
+AU  - van den Bogaard B
+AU  - Lorusso R
+AU  - van Thiel R
+AU  - Henriques JPS
+AU  - Verstraeten S
+AU  - Jansen T
+AU  - Kraaijeveld AO
+AU  - Renes MH
+AU  - Sjauw KD
+AU  - Janson JA
+AU  - Harks I
+AU  - Endeman H
+AU  - van de Poll MCG
+AU  - Dumay D
+AU  - Hoeks SE
+AU  - van Lieshout E
+AU  - Den Hartog D
+AU  - Gommers D
+JO  - N Engl J Med
+PY  - 2026
+DO  - 10.1056/nejmoa2602919
+AN  - 43001740
+UR  - http://www.nejm.org/doi/10.1056/NEJMoa2602919
+KW  - ECMO
+KW  - 2026-W49
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Hemoperfusion during extracorporeal membrane oxygenation: an updated systematic review and meta-analysis with 8,151 patients (Embase).
 AU  - Xie, Ting
 PY  - 2026
@@ -4452,6 +4537,7 @@ UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag47
 KW  - ECMO
 KW  - 2026-W39
 KW  - 2026-11
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -5177,6 +5263,8 @@ UR  - https://www.ovid.com/10.1097/CCM.0000000000007318
 KW  - ECMO
 KW  - 2026-W37
 KW  - 2026-10
+KW  - 2026-W49
+KW  - borderline
 ER  - 
 
 TY  - JOUR
@@ -6268,6 +6356,20 @@ KW  - 2026-W28
 ER  - 
 
 TY  - JOUR
+TI  - Machine Learning Prediction of Pediatric In-Hospital Survival Before Extracorporeal Membrane Oxygenation Cannulation.
+AU  - Tsutsumi A
+AU  - Camerota C
+AU  - Ali W
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002785
+AN  - 42391040
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002785
+KW  - ECMO
+KW  - 2026-W49
+ER  - 
+
+TY  - JOUR
 TI  - Incidence and Mortality Outcomes of Extracorporeal Membrane Oxygenation in Infants With Congenital Lung Malformations: A Registry Study
 AU  - Giron A
 AU  - Chen Z
@@ -6522,6 +6624,7 @@ AN  - 42704884
 UR  - https://www.ovid.com/10.1097/MAT.0000000000002843
 KW  - ECMO
 KW  - 2026-W38
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -7187,6 +7290,7 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004035
 KW  - ECMO
 KW  - 2026-W38
 KW  - 2026-10
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
@@ -7224,6 +7328,7 @@ AN  - 42725820
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004057
 KW  - ECMO
 KW  - 2026-W38
+KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
