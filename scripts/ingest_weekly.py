@@ -434,6 +434,14 @@ def parse_digest(text: str, path: str):
             try:
                 section = sections.canonical(heading_norm)
             except ValueError as e:
+                # An unknown heading with no DOI/PMID is generator commentary
+                # (2026-12-13: '## Improvement proposals' failed the ingest).
+                # Skip it with a note; an unknown heading that carries papers
+                # is a renamed section and must still fail loudly.
+                if not HAS_PAPER_CONTENT_RE.search(body):
+                    print(f"note: skipped non-paper section {heading_raw!r}",
+                          file=sys.stderr)
+                    continue
                 raise ParseFailure(f"{path}: unrecognized section heading {heading_raw!r}: {e}",
                                     heading_raw)
 
@@ -519,6 +527,11 @@ def run(path: str, dry_run: bool, resolve_fn=None):
         for k in ("pmid", "title", "authors", "journal", "year", "pub_date", "pub_types", "url"):
             if not p.get(k) and meta.get(k):
                 p[k] = meta[k]
+        # Schema requires a list. A borderline bullet has no author line by
+        # design, and the resolver can return [] (2026-12-13, CCE ahead-of-print),
+        # so None would otherwise reach the catalog and fail validate check1.
+        if p.get("authors") is None:
+            p["authors"] = []
         abstract = meta.get("abstract")
         year_for_abstract = p.get("year") or (p.get("pub_date") or "")[:4] or "unknown"
 

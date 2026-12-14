@@ -40,10 +40,10 @@ import catalog_io  # noqa: E402
 import ingest_common as ic  # noqa: E402
 
 CSV_PATH = pathlib.Path(
-    "/Users/neel/Downloads/Claude Sandbox/interesting-articles-library/master-catalog.csv"
+    "/Users/neel/Downloads/Claude Sandbox/90 Library/interesting-articles-library/master-catalog.csv"
 )
 BOOKMARKS_PATH = pathlib.Path(
-    "/Users/neel/Downloads/Claude Sandbox/firefox-bookmark-cleanup/bookmarks-CLEAN-2026-06-08.json"
+    "/Users/neel/Downloads/Claude Sandbox/99 Archive/firefox-bookmark-cleanup/bookmarks-CLEAN-2026-06-08.json"
 )
 BOOKMARKS_ROOT_TITLE = "📚 Interesting Articles"
 

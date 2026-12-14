@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sections  # noqa: E402
 
-SEED_CSV = "/Users/neel/Downloads/Claude Sandbox/interesting-articles-library/master-catalog.csv"
+SEED_CSV = "/Users/neel/Downloads/Claude Sandbox/90 Library/interesting-articles-library/master-catalog.csv"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 REVIEW_DIR = os.path.join(ROOT, "review")

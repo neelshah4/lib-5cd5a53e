@@ -21,8 +21,8 @@ SCRIPTS = REPO / "scripts"
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 REAL_DIGESTS_DIR = Path.home() / ".claude" / "digests"
 MONTHLY_DIGESTS = [
-    Path("/Users/neel/Downloads/Claude Sandbox/June-2026-critical-care-digest.md"),
-    Path("/Users/neel/Downloads/Claude Sandbox/July-2026-critical-care-digest.md"),
+    Path("/Users/neel/Downloads/Claude Sandbox/90 Library/Critical Care Digests/2026-06/June-2026-critical-care-digest.md"),
+    Path("/Users/neel/Downloads/Claude Sandbox/90 Library/Critical Care Digests/2026-07/July-2026-critical-care-digest.md"),
 ]
 
 # These two suites read corpora that live on the maintainer's machine, not in
@@ -178,6 +178,19 @@ class TestWeeklyIngest(TempCatalogTestCase):
         self.assertNotIn("_section_inferred", borderline,
                           "transient merge flag must never be persisted")
 
+    def test_authors_always_a_list_when_resolver_has_none(self):
+        """2026-12-13: a borderline bullet (no author line by design) whose DOI
+        resolved to authors=[] was saved as authors=None and failed validate
+        check1. Every persisted record must carry a list."""
+        def no_author_resolve(identifier):
+            meta = dict(stub_resolve(identifier))
+            meta["authors"] = []
+            return meta
+        ingest_weekly.run(str(FIXTURES / "pubmed-2099-01-04.md"), dry_run=False,
+                          resolve_fn=no_author_resolve)
+        for doi, rec in catalog_io.load_all().items():
+            self.assertIsInstance(rec.get("authors"), list, f"{doi}: {rec.get('authors')!r}")
+
     def test_weekly_idempotent_second_run(self):
         ingest_weekly.run(str(FIXTURES / "pubmed-2099-01-04.md"), dry_run=False, resolve_fn=stub_resolve)
         before = file_hashes(Path(self.tmp))
@@ -258,6 +271,42 @@ class TestDigestFormatDrift(TempCatalogTestCase):
         )
         _id, _date, _title, papers = ingest_weekly.parse_digest(text, "empty-section-fixture")
         self.assertEqual(len(papers), 1)
+
+    _ONE_PAPER = (
+        "# Critical-care literature digest — week of 2099-02-08\n\n"
+        "## ECMO\n\n"
+        "### 1. [Fixture paper](https://doi.org/10.9999/fixture.trailer.1)\n"
+        "**Fixture Journal, 2099, RCT** — Fixture A, et al.\n\n"
+        "A take paragraph.\n\n"
+        "**Practice impact:** Fixture.\n"
+        "PMID: [99999003](https://pubmed.ncbi.nlm.nih.gov/99999003/)\n"
+        "Tag: [ ]\n\n"
+    )
+
+    def test_unknown_commentary_section_is_skipped(self):
+        """2026-12-13: the generator added '## Improvement proposals' (prose, no
+        DOI/PMID) and the strict heading check failed the whole ingest. Any
+        unknown heading whose body carries no paper content is commentary."""
+        text = self._ONE_PAPER + (
+            "## Improvement proposals\n"
+            "- Section agents scored RCTs as Journal Article → add a rule.\n\n"
+            "## Some Future Note Nobody Planned\n"
+            "Free prose with no identifiers.\n"
+        )
+        _id, _date, _title, papers = ingest_weekly.parse_digest(text, "trailer-fixture")
+        self.assertEqual(len(papers), 1)
+
+    def test_unknown_section_with_papers_still_fails(self):
+        """Negative control: an unknown heading that DOES carry a DOI/PMID is a
+        renamed paper section, and silently skipping it would drop papers."""
+        text = self._ONE_PAPER + (
+            "## Pulmonary Hypertension\n\n"
+            "### 2. [Other paper](https://doi.org/10.9999/fixture.trailer.2)\n"
+            "PMID: [99999004](https://pubmed.ncbi.nlm.nih.gov/99999004/)\n"
+        )
+        with self.assertRaises(ingest_weekly.ParseFailure) as cm:
+            ingest_weekly.parse_digest(text, "renamed-section-fixture")
+        self.assertIn("Pulmonary Hypertension", str(cm.exception))
 
 
 class TestMonthlyIngest(TempCatalogTestCase):
