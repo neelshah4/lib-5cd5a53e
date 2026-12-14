@@ -29,6 +29,9 @@ TRAILER_HEADINGS = frozenset({
 })
 
 
+HAS_PAPER_CONTENT_RE = re.compile(r"doi\.org/|PMID:", re.I)
+
+
 def is_trailer(heading: str) -> bool:
     return re.sub(r"\s+", " ", heading.strip().lower()) in TRAILER_HEADINGS
 
@@ -113,6 +116,13 @@ def run(path: str, dry_run: bool, dois_file: str | None, resolve_fn=None):
             try:
                 section = sections.canonical(heading)
             except ValueError as e:
+                # Same rule as ingest_weekly (2026-12-13): an unknown heading
+                # with no entry line, DOI or PMID is generator commentary, so
+                # skip it with a note. One that carries a paper still fails.
+                if not (list(split_entries(body)) or HAS_PAPER_CONTENT_RE.search(body)):
+                    print(f"note: skipped non-paper section {heading_raw!r}",
+                          file=sys.stderr)
+                    continue
                 raise ParseFailure(f"{path}: unrecognized section heading {heading_raw!r}: {e}",
                                     heading_raw)
             for entry_title, url, journal, take in split_entries(body):

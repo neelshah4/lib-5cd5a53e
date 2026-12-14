@@ -350,6 +350,28 @@ class TestMonthlyIngest(TempCatalogTestCase):
         self.assertNotIn("10.9999/fixture.badheading.1", catalog_io.load_all())
 
 
+    def test_monthly_unknown_commentary_section_is_skipped(self):
+        """Mirror of the weekly 2026-12-13 fix: an unknown heading with no
+        paper entry, DOI or PMID is commentary and must not fail the ingest.
+        (test_monthly_bad_heading_raises_zero_rows_written is the negative
+        control: an unknown heading that carries a paper still fails.)"""
+        text = (
+            "# Critical-Care Literature Digest — February 2099\n\n"
+            "## ECMO\n\n"
+            "[A fixture monthly paper title](https://doi.org/10.9999/fixture.mtrailer.1) — Fixture Journal\n"
+            "A take.\n\n"
+            "## Improvement proposals\n"
+            "- Tighten the borderline cap next month.\n\n"
+            "## Notes Nobody Planned\n"
+            "Free prose, no identifiers.\n"
+        )
+        path = Path(self.tmp) / "Test-2099-02-commentary.md"
+        path.write_text(text, encoding="utf-8")
+        _n_added, _n_merged, digest_id = ingest_monthly.run(
+            str(path), dry_run=True, dois_file=None, resolve_fn=stub_resolve)
+        self.assertEqual(digest_id, "2099-02")
+
+
 class TestAddDoi(TempCatalogTestCase):
     def test_add_doi_manual_source_and_section_inference(self):
         rec = add_doi.run(
