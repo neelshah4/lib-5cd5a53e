@@ -5572,6 +5572,20 @@ KW  - 2026-11
 ER  - 
 
 TY  - JOUR
+TI  - Spontaneous-breathing trials with pressure-support ventilation or with a T-piece before extubation in high-risk patients.
+AU  - Thille AW
+AU  - Chamblet L
+AU  - Ragot S
+JO  - Chest
+PY  - 2026
+DO  - 10.1016/j.chest.2026.11.041
+AN  - 43154276
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0012369226071187
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Circulating Biomarkers of Endothelial Dysfunction Associated With Ventilatory Ratio and Mortality in ARDS Resulting From SARS-CoV-2 Infection Treated With Antiinflammatory Therapies
 AU  - Alladina, Jehan W.
 AU  - Giacona, Francesca L.
@@ -6410,6 +6424,7 @@ DO  - 10.1016/s0140-6736(26
 AN  - 42956771
 KW  - Respiratory/ARDS
 KW  - 2026-W45
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -8711,6 +8726,20 @@ KW  - 2026-W46
 ER  - 
 
 TY  - JOUR
+TI  - Weaning-induced pulmonary edema: A narrative review.
+AU  - Liu J
+AU  - Shi R
+AU  - Ullah I
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag614
+AN  - 43152628
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag614/9201791
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Effect of PEEP on Diaphragm Is Associated with Lung Recruitability in ARDS: A Physiological Study
 AU  - Zhang J
 AU  - Liu D
@@ -8731,6 +8760,34 @@ KW  - Respiratory/ARDS
 KW  - 2026-W47
 KW  - borderline
 KW  - section-inferred
+ER  - 
+
+TY  - JOUR
+TI  - Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.
+AU  - Smit JM
+AU  - Krijthe JH
+AU  - van Bommel J
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag664
+AN  - 43161986
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag664/9208450
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.
+AU  - He H
+AU  - Zhang R
+AU  - Chi Y
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag668
+AN  - 43167983
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag668/9214385
+KW  - Respiratory/ARDS
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -9238,6 +9295,18 @@ AN  - 43049301
 UR  - https://www.ovid.com/10.1097/CCE.0000000000001509
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+ER  - 
+
+TY  - JOUR
+TI  - Overassistance: An Underrecognized and Reversible Contributor to Failure to Wean From Mechanical Ventilation.
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001512
+AN  - 43163569
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+KW  - borderline
+KW  - section-inferred
 ER  - 
 
 TY  - JOUR
@@ -11477,6 +11546,20 @@ AN  - 42128542
 UR  - https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2025-004193
 KW  - Respiratory/ARDS
 KW  - 2026-W20
+ER  - 
+
+TY  - JOUR
+TI  - Comparative effectiveness and safety of initial non-invasive ventilation strategies for neonatal respiratory distress syndrome: a retrospective study.
+AU  - Zhou W
+AU  - Ding X
+AU  - Yang R
+JO  - BMJ Paediatr Open
+PY  - 2026
+DO  - 10.1136/bmjpo-2025-004371
+AN  - 43161045
+UR  - https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2025-004371
+KW  - Respiratory/ARDS
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR

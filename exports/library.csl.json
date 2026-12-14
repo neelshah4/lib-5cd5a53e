@@ -12873,6 +12873,105 @@
   "keyword": "Shock & Sepsis; 2026-W41"
  },
  {
+  "id": "10.1001/jamapediatrics.2026.5869",
+  "type": "article-journal",
+  "title": "Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial.",
+  "author": [
+   {
+    "family": "Feng B"
+   },
+   {
+    "family": "Kong Ly"
+   },
+   {
+    "family": "Yang Lf"
+   },
+   {
+    "family": "Li Yx"
+   },
+   {
+    "family": "Li Cf"
+   },
+   {
+    "family": "Zhang Qh"
+   },
+   {
+    "family": "Zheng Jj"
+   },
+   {
+    "family": "Zhang X"
+   },
+   {
+    "family": "Ma R"
+   },
+   {
+    "family": "Liu L"
+   },
+   {
+    "family": "Wu C"
+   },
+   {
+    "family": "Li W"
+   },
+   {
+    "family": "Li Yx"
+   },
+   {
+    "family": "Zhang B"
+   },
+   {
+    "family": "Zhang Xy"
+   },
+   {
+    "family": "Tan Wm"
+   },
+   {
+    "family": "Zhou Gz"
+   },
+   {
+    "family": "Liu Yk"
+   },
+   {
+    "family": "Liu Yn"
+   },
+   {
+    "family": "Su G"
+   },
+   {
+    "family": "Bao Hm"
+   },
+   {
+    "family": "Li Zq"
+   },
+   {
+    "family": "Zhang Wt"
+   },
+   {
+    "family": "Li Jg"
+   },
+   {
+    "family": "Li Y"
+   },
+   {
+    "family": "Pan Sd"
+   },
+   {
+    "family": "Cheng Lm"
+   }
+  ],
+  "container-title": "JAMA Pediatr",
+  "DOI": "10.1001/jamapediatrics.2026.5869",
+  "URL": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857322",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50; borderline; section-inferred"
+ },
+ {
   "id": "10.1001/jamasurg.2020.6357",
   "type": "article-journal",
   "title": "Risk of Hematologic Malignant Neoplasms From Abdominopelvic Computed Tomographic Radiation in Patients Who Underwent Appendectomy",
@@ -64889,6 +64988,33 @@
   "keyword": "Respiratory/ARDS; 2026-W48"
  },
  {
+  "id": "10.1007/s00134-026-08679-w",
+  "type": "article-journal",
+  "title": "From data to decisions: machine learning for real-time hemodynamic control in the ICU.",
+  "author": [
+   {
+    "family": "Pinsky MR"
+   },
+   {
+    "family": "Chew MS"
+   },
+   {
+    "family": "Clermont G."
+   }
+  ],
+  "container-title": "Intensive Care Med",
+  "DOI": "10.1007/s00134-026-08679-w",
+  "URL": "https://link.springer.com/article/10.1007/s00134-026-08679-w",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W50"
+ },
+ {
   "id": "10.1007/s001340050246",
   "type": "article-journal",
   "title": "Tissue hypoxia (3rd European Consensus Conference in Intensive Care Medicine Organized by the Soci�t� de R�animation de Langue Fran�aise Co-sponsored by the American Thoracic Society In conjunction with the European Society of Intensive Care Medicine)",
@@ -68336,6 +68462,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W49; borderline; section-inferred"
+ },
+ {
+  "id": "10.1007/s00431-026-07728-2",
+  "type": "article-journal",
+  "title": "Pulmonary artery peak flow velocity as a bedside marker of systemic blood flow and early adverse outcomes in preterm infants: a multicenter prospective study.",
+  "author": [
+   {
+    "family": "Alfarano A"
+   },
+   {
+    "family": "Marzollo R"
+   },
+   {
+    "family": "Tomasi C"
+   }
+  ],
+  "container-title": "Eur J Pediatr",
+  "DOI": "10.1007/s00431-026-07728-2",
+  "URL": "https://link.springer.com/article/10.1007/s00431-026-07728-2",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50"
  },
  {
   "id": "10.1007/s00467-021-05180-y",
@@ -74748,6 +74901,33 @@
   "keyword": "Neurocritical Care; 2026-W48"
  },
  {
+  "id": "10.1007/s12028-026-02713-x",
+  "type": "article-journal",
+  "title": "A Phase 2, Multicenter, Double-Blind, Randomized, Placebo-Controlled Study to Assess the Safety and Feasibility of Amantadine Hydrochloride (HCl) Intravenous Solution (MR-301) in Traumatic Brain Injury Patients.",
+  "author": [
+   {
+    "family": "Kolls BJ"
+   },
+   {
+    "family": "Dombrowski K"
+   },
+   {
+    "family": "Poblete R"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02713-x",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02713-x",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50"
+ },
+ {
   "id": "10.1007/s12028-026-02717-7",
   "type": "article-journal",
   "title": "Efficacy and Safety of Oral Anticoagulation for Atrial Fibrillation after Intracerebral Hemorrhage: A Systematic Review and Frequentist-Bayesian Meta-Analysis",
@@ -74809,6 +74989,111 @@
    ]
   },
   "keyword": "Neurocritical Care; 2026-W46"
+ },
+ {
+  "id": "10.1007/s12028-026-02723-9",
+  "type": "article-journal",
+  "title": "Comparison of NIRS-Derived MAPopt Between ICM+ and Moberg Analytics Systems.",
+  "author": [
+   {
+    "family": "Moore JT"
+   },
+   {
+    "family": "Moyer E"
+   },
+   {
+    "family": "Moberg R"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02723-9",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02723-9",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50"
+ },
+ {
+  "id": "10.1007/s12028-026-02724-8",
+  "type": "article-journal",
+  "title": "Mechanism-Oriented Respiratory Liberation Failure After Traumatic Brain Injury.",
+  "author": [
+   {
+    "family": "Qu HL"
+   },
+   {
+    "family": "Wang YH"
+   },
+   {
+    "family": "Ming BH"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02724-8",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02724-8",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50"
+ },
+ {
+  "id": "10.1007/s12028-026-02738-2",
+  "type": "article-journal",
+  "title": "Tracheostomy in Acute Ischemic Stroke: Declining National Utilization, Independent Predictors, and In-Hospital Outcomes among 853,006 Hospitalizations.",
+  "author": [
+   {
+    "family": "Urfy M"
+   },
+   {
+    "family": "Mir MT."
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02738-2",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02738-2",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50"
+ },
+ {
+  "id": "10.1007/s12028-026-02739-1",
+  "type": "article-journal",
+  "title": "Effects of Norepinephrine and Nicardipine on Cerebral Autoregulation During Controlled Manipulation of Cerebral Perfusion Pressure.",
+  "author": [
+   {
+    "family": "Gonçalves FS"
+   },
+   {
+    "family": "Scheijen EEM"
+   },
+   {
+    "family": "Baud E"
+   }
+  ],
+  "container-title": "Neurocrit Care",
+  "DOI": "10.1007/s12028-026-02739-1",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02739-1",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50"
  },
  {
   "id": "10.1007/s12028-026-02743-5",
@@ -77860,6 +78145,60 @@
    ]
   },
   "keyword": "Cardiac CC; arrest-CPR; 2025-10"
+ },
+ {
+  "id": "10.1016/j.ajem.2026.12.003",
+  "type": "article-journal",
+  "title": "Midazolam for post-intubation sedation in the emergency department: A single-center retrospective cohort study.",
+  "author": [
+   {
+    "family": "Baumgartner K"
+   },
+   {
+    "family": "Yeary J"
+   },
+   {
+    "family": "Kaser T"
+   }
+  ],
+  "container-title": "Am J Emerg Med",
+  "DOI": "10.1016/j.ajem.2026.12.003",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0735675726006340",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50"
+ },
+ {
+  "id": "10.1016/j.ajem.2026.12.009",
+  "type": "article-journal",
+  "title": "Initial heart-rate in sepsis-alert patients is not significantly different in those with vs. without atrial fibrillation: a retrospective multi-hospital cohort study.",
+  "author": [
+   {
+    "family": "Aggarwal K"
+   },
+   {
+    "family": "Slane V"
+   },
+   {
+    "family": "Shingles J"
+   }
+  ],
+  "container-title": "Am J Emerg Med",
+  "DOI": "10.1016/j.ajem.2026.12.009",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S073567572600642X",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W50"
  },
  {
   "id": "10.1016/j.ajt.2025.07.2482",
@@ -84389,6 +84728,33 @@
    ]
   },
   "keyword": "ECMO; 2026-W49"
+ },
+ {
+  "id": "10.1016/j.chest.2026.11.041",
+  "type": "article-journal",
+  "title": "Spontaneous-breathing trials with pressure-support ventilation or with a T-piece before extubation in high-risk patients.",
+  "author": [
+   {
+    "family": "Thille AW"
+   },
+   {
+    "family": "Chamblet L"
+   },
+   {
+    "family": "Ragot S"
+   }
+  ],
+  "container-title": "Chest",
+  "DOI": "10.1016/j.chest.2026.11.041",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0012369226071187",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50"
  },
  {
   "id": "10.1016/j.chstcc.2023.100010",
@@ -94052,6 +94418,87 @@
   "keyword": "ECMO; 2026-W48"
  },
  {
+  "id": "10.1016/j.jcrc.2026.155836",
+  "type": "article-journal",
+  "title": "Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.",
+  "author": [
+   {
+    "family": "Kashani M"
+   },
+   {
+    "family": "Ng L"
+   },
+   {
+    "family": "Arriola-Montenegro J"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155836",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004144",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W50"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155842",
+  "type": "article-journal",
+  "title": "Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study.",
+  "author": [
+   {
+    "family": "Chougale SD"
+   },
+   {
+    "family": "Ahuja A"
+   },
+   {
+    "family": "Singh PK"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155842",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S088394412600420X",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W50"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155858",
+  "type": "article-journal",
+  "title": "End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.",
+  "author": [
+   {
+    "family": "Wisupakarn W"
+   },
+   {
+    "family": "Sutherasan Y"
+   },
+   {
+    "family": "Kittirukwarakorn K"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155858",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004363",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W50"
+ },
+ {
   "id": "10.1016/j.jelectrocard.2021.02.001",
   "type": "article-journal",
   "title": "STEMI: A transitional fossil in MI classification?",
@@ -101105,6 +101552,66 @@
   "keyword": "Cardiac CC; 2026-W48"
  },
  {
+  "id": "10.1016/j.resuscitation.2026.111424",
+  "type": "article-journal",
+  "title": "Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.",
+  "author": [
+   {
+    "family": "Takano H"
+   },
+   {
+    "family": "Inokuchi R"
+   },
+   {
+    "family": "Maeda A"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111424",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024718",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W50"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111428",
+  "type": "article-journal",
+  "title": "N70 Suppression with Maintained N20 Detectability During Propofol Anaesthesia in Neurologically Intact Surgical Probands: Implications for SSEP-Based Neuroprognostication.",
+  "author": [
+   {
+    "family": "Tello-Valdés A"
+   },
+   {
+    "family": "Rodríguez-Rodríguez P"
+   },
+   {
+    "family": "Sánchez-Sánchez J"
+   },
+   {
+    "family": "Castillo IA"
+   },
+   {
+    "family": "Gerez-Malo M"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111428",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024755",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W50; borderline; section-inferred"
+ },
+ {
   "id": "10.1016/j.rmed.2021.106555",
   "type": "article-journal",
   "title": "Electrical impedance tomography: A compass for the safe route to optimal PEEP",
@@ -102924,7 +103431,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W45"
+  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W50"
  },
  {
   "id": "10.1016/s0140-6736(26)00761-0",
@@ -134098,6 +134605,33 @@
   "keyword": "Shock & Sepsis; 2026-W46"
  },
  {
+  "id": "10.1093/ajrccm/aamag614",
+  "type": "article-journal",
+  "title": "Weaning-induced pulmonary edema: A narrative review.",
+  "author": [
+   {
+    "family": "Liu J"
+   },
+   {
+    "family": "Shi R"
+   },
+   {
+    "family": "Ullah I"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag614",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag614/9201791",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50"
+ },
+ {
   "id": "10.1093/ajrccm/aamag628",
   "type": "article-journal",
   "title": "Effect of PEEP on Diaphragm Is Associated with Lung Recruitability in ARDS: A Physiological Study",
@@ -134171,6 +134705,87 @@
    ]
   },
   "keyword": "Misc; 2026-W48"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag664",
+  "type": "article-journal",
+  "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+  "author": [
+   {
+    "family": "Smit JM"
+   },
+   {
+    "family": "Krijthe JH"
+   },
+   {
+    "family": "van Bommel J"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag664",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag664/9208450",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag666",
+  "type": "article-journal",
+  "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.",
+  "author": [
+   {
+    "family": "Zehr EP"
+   },
+   {
+    "family": "Casey JD"
+   },
+   {
+    "family": "Aggarwal NR"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag666",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag666/9214386",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W50"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag668",
+  "type": "article-journal",
+  "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.",
+  "author": [
+   {
+    "family": "He H"
+   },
+   {
+    "family": "Zhang R"
+   },
+   {
+    "family": "Chi Y"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag668",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag668/9214385",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50"
  },
  {
   "id": "10.1093/annalsats/aaoag042",
@@ -141789,6 +142404,23 @@
   "keyword": "Respiratory/ARDS; 2026-W47"
  },
  {
+  "id": "10.1097/cce.0000000000001512",
+  "type": "article-journal",
+  "title": "Overassistance: An Underrecognized and Reversible Contributor to Failure to Wean From Mechanical Ventilation.",
+  "author": [],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001512",
+  "URL": "",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50; borderline; section-inferred"
+ },
+ {
   "id": "10.1097/cce.0000000000001517",
   "type": "article-journal",
   "title": "Effect of Cysteamine on 90-Day Mortality in Patients With Severe Community-Acquired Pneumonia: The REMAP-CAP (Randomized Embedded Multifactorial Adaptive Platform for Community-Acquired Pneumonia) Randomized Clinical Trial.",
@@ -141895,6 +142527,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W49"
+ },
+ {
+  "id": "10.1097/cce.0000000000001524",
+  "type": "article-journal",
+  "title": "Early Antibiotic Exposure in Necrotizing Pancreatitis Is Associated With Higher Mortality and Complication Rates.",
+  "author": [
+   {
+    "family": "Abdel-Wahab M"
+   },
+   {
+    "family": "Camp S"
+   },
+   {
+    "family": "Elhamdani A"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001524",
+  "URL": "",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50"
  },
  {
   "id": "10.1097/ccm.0000000000000192",
@@ -153974,6 +154633,60 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-W47"
+ },
+ {
+  "id": "10.1097/mat.0000000000002942",
+  "type": "article-journal",
+  "title": "Acute Right Ventricular Hemodynamic Changes After Impella 5.5 in Cardiogenic Shock and Association With Clinical Outcomes.",
+  "author": [
+   {
+    "family": "Daso G"
+   },
+   {
+    "family": "Gupta P"
+   },
+   {
+    "family": "Locascio JJ"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002942",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002942",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W50"
+ },
+ {
+  "id": "10.1097/mat.0000000000002943",
+  "type": "article-journal",
+  "title": "A Multitiered Strategy to Reduce the Incidence of Postoperative Renal Replacement Therapy After Left Ventricular Assist Device Implantation.",
+  "author": [
+   {
+    "family": "Kim DY"
+   },
+   {
+    "family": "Nwoke E"
+   },
+   {
+    "family": "Al-Rafati A"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002943",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002943",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W50"
  },
  {
   "id": "10.1097/mcc.0000000000000774",
@@ -171618,6 +172331,33 @@
   "keyword": "Shock & Sepsis; 2026-W27"
  },
  {
+  "id": "10.1136/bmjpo-2025-004371",
+  "type": "article-journal",
+  "title": "Comparative effectiveness and safety of initial non-invasive ventilation strategies for neonatal respiratory distress syndrome: a retrospective study.",
+  "author": [
+   {
+    "family": "Zhou W"
+   },
+   {
+    "family": "Ding X"
+   },
+   {
+    "family": "Yang R"
+   }
+  ],
+  "container-title": "BMJ Paediatr Open",
+  "DOI": "10.1136/bmjpo-2025-004371",
+  "URL": "https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2025-004371",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W50"
+ },
+ {
   "id": "10.1136/bmjpo-2025-004459",
   "type": "article-journal",
   "title": "Predictive value of Lung Ultrasound Score for CPAP failure and mechanical ventilation among preterm neonates: a retrospective single-centre cohort study in Jordan.",
@@ -171844,6 +172584,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W38"
+ },
+ {
+  "id": "10.1136/bmjpo-2026-005130",
+  "type": "article-journal",
+  "title": "Evaluation of the differences between simultaneous SpO2 readings in the NICU: a multicentre observational study.",
+  "author": [
+   {
+    "family": "Bachman T"
+   },
+   {
+    "family": "Dornakova J"
+   },
+   {
+    "family": "Wilinska M"
+   }
+  ],
+  "container-title": "BMJ Paediatr Open",
+  "DOI": "10.1136/bmjpo-2026-005130",
+  "URL": "https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2026-005130",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50"
  },
  {
   "id": "10.1136/emermed-2023-213730",
@@ -235072,6 +235839,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; general; 2026-05"
+ },
+ {
+  "id": "10.1186/s13054-026-05952-8",
+  "type": "article-journal",
+  "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+  "author": [
+   {
+    "family": "Lee JH"
+   },
+   {
+    "family": "Vine J"
+   },
+   {
+    "family": "Berg KM"
+   }
+  ],
+  "container-title": "Crit Care",
+  "DOI": "10.1186/s13054-026-05952-8",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-05952-8",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W50"
  },
  {
   "id": "10.1186/s13054-026-05958-2",

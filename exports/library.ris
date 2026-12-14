@@ -4847,6 +4847,46 @@ KW  - 2026-W41
 ER  - 
 
 TY  - JOUR
+TI  - Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial.
+AU  - Feng B
+AU  - Kong Ly
+AU  - Yang Lf
+AU  - Li Yx
+AU  - Li Cf
+AU  - Zhang Qh
+AU  - Zheng Jj
+AU  - Zhang X
+AU  - Ma R
+AU  - Liu L
+AU  - Wu C
+AU  - Li W
+AU  - Li Yx
+AU  - Zhang B
+AU  - Zhang Xy
+AU  - Tan Wm
+AU  - Zhou Gz
+AU  - Liu Yk
+AU  - Liu Yn
+AU  - Su G
+AU  - Bao Hm
+AU  - Li Zq
+AU  - Zhang Wt
+AU  - Li Jg
+AU  - Li Y
+AU  - Pan Sd
+AU  - Cheng Lm
+JO  - JAMA Pediatr
+PY  - 2026
+DO  - 10.1001/jamapediatrics.2026.5869
+AN  - 43147540
+UR  - https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857322
+KW  - Misc
+KW  - 2026-W50
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Risk of Hematologic Malignant Neoplasms From Abdominopelvic Computed Tomographic Radiation in Patients Who Underwent Appendectomy
 AU  - Lee, Kyung Hee
 AU  - Lee, Seungjae
@@ -21718,6 +21758,20 @@ KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
+TI  - From data to decisions: machine learning for real-time hemodynamic control in the ICU.
+AU  - Pinsky MR
+AU  - Chew MS
+AU  - Clermont G.
+JO  - Intensive Care Med
+PY  - 2026
+DO  - 10.1007/s00134-026-08679-w
+AN  - 43147239
+UR  - https://link.springer.com/article/10.1007/s00134-026-08679-w
+KW  - Shock & Sepsis
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Tissue hypoxia (3rd European Consensus Conference in Intensive Care Medicine Organized by the Soci�t� de R�animation de Langue Fran�aise Co-sponsored by the American Thoracic Society In conjunction with the European Society of Intensive Care Medicine)
 AU  - Not Available, Not Available
 JO  - Intensive Care Medicine
@@ -23207,6 +23261,20 @@ KW  - Respiratory/ARDS
 KW  - 2026-W49
 KW  - borderline
 KW  - section-inferred
+ER  - 
+
+TY  - JOUR
+TI  - Pulmonary artery peak flow velocity as a bedside marker of systemic blood flow and early adverse outcomes in preterm infants: a multicenter prospective study.
+AU  - Alfarano A
+AU  - Marzollo R
+AU  - Tomasi C
+JO  - Eur J Pediatr
+PY  - 2026
+DO  - 10.1007/s00431-026-07728-2
+AN  - 43165083
+UR  - https://link.springer.com/article/10.1007/s00431-026-07728-2
+KW  - Misc
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -25849,6 +25917,20 @@ KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
+TI  - A Phase 2, Multicenter, Double-Blind, Randomized, Placebo-Controlled Study to Assess the Safety and Feasibility of Amantadine Hydrochloride (HCl) Intravenous Solution (MR-301) in Traumatic Brain Injury Patients.
+AU  - Kolls BJ
+AU  - Dombrowski K
+AU  - Poblete R
+JO  - Neurocrit Care
+PY  - 2026
+DO  - 10.1007/s12028-026-02713-x
+AN  - 43149843
+UR  - https://link.springer.com/article/10.1007/s12028-026-02713-x
+KW  - Neurocritical Care
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Efficacy and Safety of Oral Anticoagulation for Atrial Fibrillation after Intracerebral Hemorrhage: A Systematic Review and Frequentist-Bayesian Meta-Analysis
 AU  - Cheng X
 AU  - Zhang Y
@@ -25879,6 +25961,61 @@ AN  - 43026401
 UR  - https://link.springer.com/article/10.1007/s12028-026-02719-5
 KW  - Neurocritical Care
 KW  - 2026-W46
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of NIRS-Derived MAPopt Between ICM+ and Moberg Analytics Systems.
+AU  - Moore JT
+AU  - Moyer E
+AU  - Moberg R
+JO  - Neurocrit Care
+PY  - 2026
+DO  - 10.1007/s12028-026-02723-9
+AN  - 43149840
+UR  - https://link.springer.com/article/10.1007/s12028-026-02723-9
+KW  - Neurocritical Care
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Mechanism-Oriented Respiratory Liberation Failure After Traumatic Brain Injury.
+AU  - Qu HL
+AU  - Wang YH
+AU  - Ming BH
+JO  - Neurocrit Care
+PY  - 2026
+DO  - 10.1007/s12028-026-02724-8
+AN  - 43155284
+UR  - https://link.springer.com/article/10.1007/s12028-026-02724-8
+KW  - Neurocritical Care
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Tracheostomy in Acute Ischemic Stroke: Declining National Utilization, Independent Predictors, and In-Hospital Outcomes among 853,006 Hospitalizations.
+AU  - Urfy M
+AU  - Mir MT.
+JO  - Neurocrit Care
+PY  - 2026
+DO  - 10.1007/s12028-026-02738-2
+AN  - 43173313
+UR  - https://link.springer.com/article/10.1007/s12028-026-02738-2
+KW  - Neurocritical Care
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Effects of Norepinephrine and Nicardipine on Cerebral Autoregulation During Controlled Manipulation of Cerebral Perfusion Pressure.
+AU  - Gonçalves FS
+AU  - Scheijen EEM
+AU  - Baud E
+JO  - Neurocrit Care
+PY  - 2026
+DO  - 10.1007/s12028-026-02739-1
+AN  - 43155283
+UR  - https://link.springer.com/article/10.1007/s12028-026-02739-1
+KW  - Neurocritical Care
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -27186,6 +27323,34 @@ UR  - https://www.sciencedirect.com/science/article/pii/S0735675725005790?via%3D
 KW  - Cardiac CC
 KW  - arrest-CPR
 KW  - 2025-10
+ER  - 
+
+TY  - JOUR
+TI  - Midazolam for post-intubation sedation in the emergency department: A single-center retrospective cohort study.
+AU  - Baumgartner K
+AU  - Yeary J
+AU  - Kaser T
+JO  - Am J Emerg Med
+PY  - 2026
+DO  - 10.1016/j.ajem.2026.12.003
+AN  - 43171875
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0735675726006340
+KW  - Misc
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Initial heart-rate in sepsis-alert patients is not significantly different in those with vs. without atrial fibrillation: a retrospective multi-hospital cohort study.
+AU  - Aggarwal K
+AU  - Slane V
+AU  - Shingles J
+JO  - Am J Emerg Med
+PY  - 2026
+DO  - 10.1016/j.ajem.2026.12.009
+AN  - 43179744
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S073567572600642X
+KW  - Shock & Sepsis
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -29806,6 +29971,20 @@ AN  - 43139270
 UR  - https://linkinghub.elsevier.com/retrieve/pii/S0012369226071084
 KW  - ECMO
 KW  - 2026-W49
+ER  - 
+
+TY  - JOUR
+TI  - Spontaneous-breathing trials with pressure-support ventilation or with a T-piece before extubation in high-risk patients.
+AU  - Thille AW
+AU  - Chamblet L
+AU  - Ragot S
+JO  - Chest
+PY  - 2026
+DO  - 10.1016/j.chest.2026.11.041
+AN  - 43154276
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0012369226071187
+KW  - Respiratory/ARDS
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -33636,6 +33815,48 @@ KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
+TI  - Intravenous sodium bicarbonate in critically ill adults with metabolic acidosis: A systematic review and meta-analysis.
+AU  - Kashani M
+AU  - Ng L
+AU  - Arriola-Montenegro J
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155836
+AN  - 43171938
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004144
+KW  - Renal
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Central venous to arterial carbon dioxide gradient as a marker of tissue Hypoperfusion and mortality in septic shock: A prospective observational cohort study.
+AU  - Chougale SD
+AU  - Ahuja A
+AU  - Singh PK
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155842
+AN  - 43166259
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S088394412600420X
+KW  - Shock & Sepsis
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.
+AU  - Wisupakarn W
+AU  - Sutherasan Y
+AU  - Kittirukwarakorn K
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155858
+AN  - 43166260
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004363
+KW  - Shock & Sepsis
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - STEMI: A transitional fossil in MI classification?
 AU  - Aslanger, Emre K.
 AU  - Meyers, Pendell H.
@@ -36616,6 +36837,38 @@ KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
+TI  - Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.
+AU  - Takano H
+AU  - Inokuchi R
+AU  - Maeda A
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111424
+AN  - 43160291
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024718
+KW  - Cardiac CC
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - N70 Suppression with Maintained N20 Detectability During Propofol Anaesthesia in Neurologically Intact Surgical Probands: Implications for SSEP-Based Neuroprognostication.
+AU  - Tello-Valdés A
+AU  - Rodríguez-Rodríguez P
+AU  - Sánchez-Sánchez J
+AU  - Castillo IA
+AU  - Gerez-Malo M
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111428
+AN  - 43166820
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024755
+KW  - Neurocritical Care
+KW  - 2026-W50
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Electrical impedance tomography: A compass for the safe route to optimal PEEP
 AU  - Sella, Nicolò
 AU  - Pettenuzzo, Tommaso
@@ -37318,6 +37571,7 @@ DO  - 10.1016/s0140-6736(26
 AN  - 42956771
 KW  - Respiratory/ARDS
 KW  - 2026-W45
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -48012,6 +48266,20 @@ KW  - 2026-W46
 ER  - 
 
 TY  - JOUR
+TI  - Weaning-induced pulmonary edema: A narrative review.
+AU  - Liu J
+AU  - Shi R
+AU  - Ullah I
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag614
+AN  - 43152628
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag614/9201791
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Effect of PEEP on Diaphragm Is Associated with Lung Recruitability in ARDS: A Physiological Study
 AU  - Zhang J
 AU  - Liu D
@@ -48046,6 +48314,48 @@ AN  - 43070668
 UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag642/9116066
 KW  - Misc
 KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
+TI  - Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.
+AU  - Smit JM
+AU  - Krijthe JH
+AU  - van Bommel J
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag664
+AN  - 43161986
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag664/9208450
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults.
+AU  - Zehr EP
+AU  - Casey JD
+AU  - Aggarwal NR
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag666
+AN  - 43167986
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag666/9214386
+KW  - Shock & Sepsis
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.
+AU  - He H
+AU  - Zhang R
+AU  - Chi Y
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag668
+AN  - 43167983
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag668/9214385
+KW  - Respiratory/ARDS
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -51213,6 +51523,18 @@ KW  - 2026-W47
 ER  - 
 
 TY  - JOUR
+TI  - Overassistance: An Underrecognized and Reversible Contributor to Failure to Wean From Mechanical Ventilation.
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001512
+AN  - 43163569
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Effect of Cysteamine on 90-Day Mortality in Patients With Severe Community-Acquired Pneumonia: The REMAP-CAP (Randomized Embedded Multifactorial Adaptive Platform for Community-Acquired Pneumonia) Randomized Clinical Trial.
 AU  - Shankar-Hari M
 AU  - Ryan EG
@@ -51267,6 +51589,19 @@ AN  - 43135386
 UR  - https://www.ovid.com/10.1097/CCE.0000000000001521
 KW  - Respiratory/ARDS
 KW  - 2026-W49
+ER  - 
+
+TY  - JOUR
+TI  - Early Antibiotic Exposure in Necrotizing Pancreatitis Is Associated With Higher Mortality and Complication Rates.
+AU  - Abdel-Wahab M
+AU  - Camp S
+AU  - Elhamdani A
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001524
+AN  - 43163999
+KW  - Misc
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -56462,6 +56797,34 @@ AN  - 43040606
 UR  - https://www.ovid.com/10.1097/MAT.0000000000002921
 KW  - Cardiac CC
 KW  - 2026-W47
+ER  - 
+
+TY  - JOUR
+TI  - Acute Right Ventricular Hemodynamic Changes After Impella 5.5 in Cardiogenic Shock and Association With Clinical Outcomes.
+AU  - Daso G
+AU  - Gupta P
+AU  - Locascio JJ
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002942
+AN  - 43171525
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002942
+KW  - Cardiac CC
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - A Multitiered Strategy to Reduce the Incidence of Postoperative Renal Replacement Therapy After Left Ventricular Assist Device Implantation.
+AU  - Kim DY
+AU  - Nwoke E
+AU  - Al-Rafati A
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002943
+AN  - 43171523
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002943
+KW  - Renal
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -63854,6 +64217,20 @@ KW  - 2026-W27
 ER  - 
 
 TY  - JOUR
+TI  - Comparative effectiveness and safety of initial non-invasive ventilation strategies for neonatal respiratory distress syndrome: a retrospective study.
+AU  - Zhou W
+AU  - Ding X
+AU  - Yang R
+JO  - BMJ Paediatr Open
+PY  - 2026
+DO  - 10.1136/bmjpo-2025-004371
+AN  - 43161045
+UR  - https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2025-004371
+KW  - Respiratory/ARDS
+KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
 TI  - Predictive value of Lung Ultrasound Score for CPAP failure and mechanical ventilation among preterm neonates: a retrospective single-centre cohort study in Jordan.
 AU  - Abdelfattah A
 AU  - Al-Azzam A
@@ -63965,6 +64342,20 @@ AN  - 42754395
 UR  - https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2026-005037
 KW  - Respiratory/ARDS
 KW  - 2026-W38
+ER  - 
+
+TY  - JOUR
+TI  - Evaluation of the differences between simultaneous SpO2 readings in the NICU: a multicentre observational study.
+AU  - Bachman T
+AU  - Dornakova J
+AU  - Wilinska M
+JO  - BMJ Paediatr Open
+PY  - 2026
+DO  - 10.1136/bmjpo-2026-005130
+AN  - 43161046
+UR  - https://bmjpaedsopen.bmj.com/lookup/doi/10.1136/bmjpo-2026-005130
+KW  - Misc
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
@@ -85790,6 +86181,20 @@ UR  - https://link.springer.com/article/10.1186/s13054-026-05928-8
 KW  - Respiratory/ARDS
 KW  - general
 KW  - 2026-05
+ER  - 
+
+TY  - JOUR
+TI  - Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.
+AU  - Lee JH
+AU  - Vine J
+AU  - Berg KM
+JO  - Crit Care
+PY  - 2026
+DO  - 10.1186/s13054-026-05952-8
+AN  - 43167898
+UR  - https://link.springer.com/article/10.1186/s13054-026-05952-8
+KW  - Misc
+KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
