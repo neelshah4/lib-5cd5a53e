@@ -1556,6 +1556,40 @@ KW  - 2026-11
 ER  - 
 
 TY  - JOUR
+TI  - Clinician Acceptance of Large Language Model-Generated Discharge Summaries
+AU  - Goldsmith K
+AU  - Arribas M
+AU  - Damirova F
+AU  - Mukhaiber M
+AU  - Kuganesan G
+AU  - Srisakthivel S
+AU  - Shaffee S
+AU  - Momtazian H
+AU  - Oldfield C
+AU  - Beleutz D
+AU  - Mohamud A
+AU  - Suri M
+AU  - Nadeem A
+AU  - Loake VIP
+AU  - Carenzo C
+AU  - Atkins B
+AU  - Ko I
+AU  - Chong HL
+AU  - Raja A
+AU  - Glampson B
+AU  - Flott K
+AU  - Orchard T
+AU  - Mayer E
+JO  - JAMA Network Open
+PY  - 2026
+DO  - 10.1001/jamanetworkopen.2026.44496
+AN  - 43043638
+UR  - https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756
+KW  - Misc
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Assessment of Brain Injury Using Portable, Low-Field Magnetic Resonance Imaging at the Bedside of Critically Ill Patients
 AU  - Sheth, Kevin N.
 AU  - Mazurek, Mercy H.
@@ -12878,6 +12912,22 @@ KW  - 2026-01
 ER  - 
 
 TY  - JOUR
+TI  - Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce
+AU  - Zeltzer D
+AU  - Tam T
+AU  - Bhattacharya B
+AU  - Udalova V
+AU  - Polyakova M
+JO  - NEJM AI
+PY  - 2026
+DO  - 10.1056/aip2600957
+AN  - 42980344
+UR  - https://ai.nejm.org/doi/10.1056/AIp2600957
+KW  - Misc
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Balanced Crystalloids versus Saline in Critically Ill Adults — A Systematic Review with Meta-Analysis
 AU  - Hammond, Naomi E.
 AU  - Zampieri, Fernando G.
@@ -18946,8 +18996,8 @@ AN  - 43012621
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004100
 KW  - Misc
 KW  - 2026-W46
+KW  - 2026-12
 KW  - borderline
-KW  - section-inferred
 ER  - 
 
 TY  - JOUR
@@ -18990,6 +19040,7 @@ AN  - 43055551
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004108
 KW  - Misc
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -25582,6 +25633,28 @@ AN  - 42629591
 UR  - https://doi.org/10.1186/s13054-026-06232-1
 KW  - Misc
 KW  - 2026-W35
+ER  - 
+
+TY  - JOUR
+TI  - Decision volume and temporal workload structure as dissociable correlates of fatigue and mood in intensive care physicians: a real-time observational study
+AU  - Hieber F
+AU  - Schiessl L
+AU  - Herrmann A
+AU  - Kohl C
+AU  - Lux M
+AU  - Blecha S
+AU  - Lunz D
+AU  - Kieninger M
+AU  - Eissnert C
+AU  - Kees MG
+AU  - Leibold AL
+JO  - Critical Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06249-6
+AN  - 42897566
+UR  - https://link.springer.com/article/10.1186/s13054-026-06249-6
+KW  - Misc
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR

@@ -4778,6 +4778,25 @@ KW  - 2025-01
 ER  - 
 
 TY  - JOUR
+TI  - An absent or weak cough doubles the odds of extubation failure after acute brain injury: an updated systematic review and Bayesian meta-analysis
+AU  - Badenes R
+AU  - Cots A
+AU  - Iannuzzi F
+AU  - Ramírez-Esteban J
+AU  - Ruiz-Pacheco A
+AU  - Sarrió E
+AU  - Romero-García N
+AU  - Robba C
+JO  - Anaesthesia Critical Care & Pain Medicine
+PY  - 2026
+DO  - 10.1016/j.accpm.2026.102005
+AN  - 43051535
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S2352556826002638
+KW  - Respiratory/ARDS
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - The invasive and non-invasive monitoring of inspiratory effort and drive during assisted mechanical ventilation
 AU  - Chiumello, Davide
 AU  - Muscas, Alessandra
@@ -4813,6 +4832,42 @@ UR  - https://www.sciencedirect.com/science/article/pii/S2110582026000920?via%3D
 KW  - Respiratory/ARDS
 KW  - general
 KW  - 2026-04
+ER  - 
+
+TY  - JOUR
+TI  - Impact of ventilation strategy during the transition phase of ARDS: Synchronized vs. non-synchronized pressure-regulated vs. volume-controlled mode - A randomized crossover study
+AU  - Taillantou-Candau M
+AU  - Vuillermoz A
+AU  - Pavlovsky B
+AU  - Lefranc M
+AU  - Yvin E
+AU  - Lesimple A
+AU  - Mercat A
+AU  - Richard JC
+AU  - Beloncle FM
+JO  - Annals of Intensive Care
+PY  - 2026
+DO  - 10.1016/j.aicoj.2026.100200
+AN  - 43068145
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S2110582026002359
+KW  - Respiratory/ARDS
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - Patient–ventilator asynchrony burden, phenotypes, and clinical outcomes in critically ill adults: a systematic review and meta-analysis
+AU  - He L
+AU  - Liu Y
+AU  - Jia S
+AU  - Zhang X
+AU  - Li Y
+JO  - Annals of Intensive Care
+PY  - 2026
+DO  - 10.1016/j.aicoj.2026.100203
+AN  - 43143698
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S2110582026002384
+KW  - Respiratory/ARDS
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -8272,6 +8327,19 @@ KW  - 2026-06
 ER  - 
 
 TY  - JOUR
+TI  - Acute Respiratory Distress Syndrome
+AU  - Calfee CS
+AU  - McAuley DF
+JO  - New England Journal of Medicine
+PY  - 2026
+DO  - 10.1056/nejmra2601172
+AN  - 43050661
+UR  - http://www.nejm.org/doi/10.1056/NEJMra2601172
+KW  - Respiratory/ARDS
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Systematic Search: Pediatric Ventilator Liberation and Spontaneous Breathing Trials (CINAHL).
 AU  - Whipple, Elizabeth C.
 AU  - Craven, Hannah J.
@@ -8758,8 +8826,8 @@ AN  - 43045670
 UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag628/9081216
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+KW  - 2026-12
 KW  - borderline
-KW  - section-inferred
 ER  - 
 
 TY  - JOUR
@@ -8880,6 +8948,23 @@ UR  - https://academic.oup.com/ehjacc/advance-article-abstract/doi/10.1093/ehjac
 KW  - Respiratory/ARDS
 KW  - general
 KW  - 2025-07
+ER  - 
+
+TY  - JOUR
+TI  - Mechanical ventilation strategies and monitoring in patients with right ventricular failure
+AU  - Miller PE
+AU  - Mantini D
+AU  - Grubb CS
+AU  - Hardin EA
+AU  - Thibodeau JT
+AU  - Hall EJ
+JO  - European Heart Journal: Acute Cardiovascular Care
+PY  - 2026
+DO  - 10.1093/ehjacc/zuag142
+AN  - 43033457
+UR  - https://academic.oup.com/ehjacc/article/15/11/875/9055734
+KW  - Respiratory/ARDS
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -10115,6 +10200,7 @@ AN  - 43012617
 UR  - https://www.ovid.com/10.1097/CCM.0000000000007434
 KW  - Respiratory/ARDS
 KW  - 2026-W46
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -10129,6 +10215,7 @@ AN  - 43049459
 UR  - https://www.ovid.com/10.1097/CCM.0000000000007444
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11093,6 +11180,7 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004056
 KW  - Respiratory/ARDS
 KW  - 2026-W45
 KW  - 2026-W49
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11107,6 +11195,7 @@ AN  - 42831751
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004062
 KW  - Respiratory/ARDS
 KW  - 2026-W41
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11162,6 +11251,7 @@ AN  - 42987232
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004075
 KW  - Respiratory/ARDS
 KW  - 2026-W45
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11176,6 +11266,7 @@ AN  - 43055591
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004096
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11190,6 +11281,7 @@ AN  - 43055547
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004110
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11204,6 +11296,7 @@ AN  - 43055543
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004115
 KW  - Respiratory/ARDS
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11711,6 +11804,24 @@ UR  - https://journals.lww.com/pccmjournal/fulltext/2025/04000/sedation_and_vent
 KW  - Respiratory/ARDS
 KW  - weaning-extubation
 KW  - 2025-02
+ER  - 
+
+TY  - JOUR
+TI  - Impact of Proportional Assist Ventilation Versus Pressure Support Ventilation on Adult Liberation From Mechanical Ventilation: A Revised Systematic Review and Meta‐Analysis of RCTs
+AU  - Raza MH
+AU  - Rehman OU
+AU  - Ali U
+AU  - Komel A
+AU  - Pratishruti
+AU  - Kashif TB
+AU  - Pandey A
+JO  - Critical Care Research and Practice
+PY  - 2026
+DO  - 10.1155/ccrp/7536067
+AN  - 42959802
+UR  - https://onlinelibrary.wiley.com/doi/10.1155/ccrp/7536067
+KW  - Respiratory/ARDS
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -14435,6 +14546,18 @@ KW  - 2026-07
 ER  - 
 
 TY  - JOUR
+TI  - Assessment of Respiratory Drive in the Mechanically Ventilated Patient
+AU  - Piraino T
+JO  - Respiratory Care
+PY  - 2026
+DO  - 10.1177/19433654261444699
+AN  - 42117470
+UR  - https://journals.sagepub.com/doi/10.1177/19433654261444699
+KW  - Respiratory/ARDS
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Reverse Triggering With and Without Breath Stacking During Pressure-Controlled Ventilation: Exposure Burden and Associations With Ventilation Outcomes
 AU  - Zhang S
 AU  - Yuan S
@@ -15033,6 +15156,34 @@ UR  - https://bmcpulmmed.biomedcentral.com/articles/10.1186/s12890-024-02854-9
 KW  - Respiratory/ARDS
 KW  - pharmacotherapy
 KW  - 2024-01
+ER  - 
+
+TY  - JOUR
+TI  - Impact of rapid pathogen detection in ICU patients with suspected pneumonia on antimicrobial therapy: randomized, controlled open-label feasibility trial (IRISPAT-1)
+AU  - Lai CK
+AU  - Lee ALH
+AU  - Lui GCY
+AU  - Zhang JZ
+AU  - Leung E
+AU  - Wong A
+AU  - Leung P
+AU  - Choi G
+AU  - Ho E
+AU  - Ng D
+AU  - Wong WT
+AU  - Yip YY
+AU  - Siu B
+AU  - Li K
+AU  - Ho KM
+AU  - Chow VC
+AU  - Ling L
+JO  - BMC Pulmonary Medicine
+PY  - 2026
+DO  - 10.1186/s12890-026-04596-2
+AN  - 43000297
+UR  - https://link.springer.com/article/10.1186/s12890-026-04596-2
+KW  - Respiratory/ARDS
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -20125,6 +20276,23 @@ KW  - Respiratory/ARDS
 KW  - 2026-W46
 KW  - borderline
 KW  - section-inferred
+ER  - 
+
+TY  - JOUR
+TI  - Lung recruitability in ARDS: from recruited volume to functional response
+AU  - Merola R
+AU  - Cortes-Puentes G
+AU  - Sharie SA
+AU  - Al-Husinat L
+AU  - Battaglini D
+AU  - Marini JJ
+AU  - Rocco PRM
+JO  - Critical Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06451-6
+UR  - https://link.springer.com/article/10.1186/s13054-026-06451-6
+KW  - Respiratory/ARDS
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR

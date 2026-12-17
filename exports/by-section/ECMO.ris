@@ -4221,8 +4221,8 @@ AN  - 43001740
 UR  - http://www.nejm.org/doi/10.1056/NEJMoa2602919
 KW  - ECMO
 KW  - 2026-W49
+KW  - 2026-12
 KW  - borderline
-KW  - section-inferred
 ER  - 
 
 TY  - JOUR
@@ -5279,6 +5279,7 @@ AN  - 42951894
 UR  - https://www.ovid.com/10.1097/CCM.0000000000007383
 KW  - ECMO
 KW  - 2026-W45
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -5293,6 +5294,7 @@ AN  - 43018409
 UR  - https://www.ovid.com/10.1097/CCM.0000000000007442
 KW  - ECMO
 KW  - 2026-W46
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -6165,6 +6167,7 @@ AN  - 41992301
 UR  - https://www.ovid.com/10.1097/MAT.0000000000002709
 KW  - ECMO
 KW  - 2026-W45
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -6780,6 +6783,22 @@ KW  - 2026-W47
 ER  - 
 
 TY  - JOUR
+TI  - Dynamic Early Postreperfusion Physiology Is Associated With Organ Recovery After Extracorporeal Cardiopulmonary Resuscitation
+AU  - Gaisendrees C
+AU  - Jaeger D
+AU  - Djordjevic I
+AU  - Walter S
+AU  - Schlachtenberger G
+JO  - ASAIO Journal
+PY  - 2026
+DO  - 10.1097/mat.0000000000002904
+AN  - 42956360
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002904
+KW  - ECMO
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Extracorporeal Membrane Oxygenation in Patients With Pulmonary Hemorrhage.
 AU  - Raes M
 AU  - Balthazar T
@@ -6791,6 +6810,7 @@ AN  - 43000635
 UR  - https://www.ovid.com/10.1097/MAT.0000000000002905
 KW  - ECMO
 KW  - 2026-W46
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -7369,6 +7389,7 @@ AN  - 43055590
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004125
 KW  - ECMO
 KW  - 2026-W47
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -7675,6 +7696,36 @@ UR  - https://www.ahajournals.org/doi/10.1161/CIRCHEARTFAILURE.124.012476?url_ve
 KW  - ECMO
 KW  - VA
 KW  - 2025-04
+ER  - 
+
+TY  - JOUR
+TI  - Hemodynamic Effects of Reducing LV Afterload With Impella or Intra-Aortic Balloon Counterpulsation During Veno-Arterial Extracorporeal Membrane Oxygenation in Cardiogenic Shock: HERACLES Trial
+AU  - Ezad SM
+AU  - Panoulas VF
+AU  - Li Kam Wa ME
+AU  - Sinha A
+AU  - Rahman H
+AU  - Ryan M
+AU  - Bogerd M
+AU  - Morgan H
+AU  - Al-Khayatt B
+AU  - Poprijan L
+AU  - Rosenberg A
+AU  - De Silva K
+AU  - Meadows C
+AU  - Sherren P
+AU  - Ioannou N
+AU  - Akhtar W
+AU  - Camporota L
+AU  - Barrett NA
+AU  - Perera D
+JO  - Circulation: Cardiovascular Interventions
+PY  - 2026
+DO  - 10.1161/circinterventions.126.017625
+AN  - 42966011
+UR  - https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.126.017625
+KW  - ECMO
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -8618,6 +8669,32 @@ UR  - https://journals.sagepub.com/doi/10.1177/02676591251334899
 KW  - ECMO
 KW  - general
 KW  - 2025-04
+ER  - 
+
+TY  - JOUR
+TI  - Endobronchial valves for severe air leak in critically ill children with necrotizing pneumonia requiring extracorporeal membrane oxygenation
+AU  - Katz AJ
+AU  - Patel BM
+AU  - Mazandi VM
+AU  - Grant LMC
+AU  - Corcoran A
+AU  - Phinizy P
+AU  - Daou AW
+AU  - Keim G
+AU  - Magee PM
+AU  - Allukian M
+AU  - Kilbaugh TJ
+AU  - Tran S
+AU  - Himebauch AS
+AU  - Piccione J
+AU  - Senthil K
+JO  - Perfusion
+PY  - 2025
+DO  - 10.1177/02676591251365419
+AN  - 40787939
+UR  - https://journals.sagepub.com/doi/10.1177/02676591251365419
+KW  - ECMO
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -10495,6 +10572,33 @@ KW  - 2026-11
 ER  - 
 
 TY  - JOUR
+TI  - Extracorporeal cardiopulmonary resuscitation strategies for refractory out-of-hospital cardiac arrest
+AU  - Soumagnac T
+AU  - Jouven X
+AU  - Lamhaut L
+AU  - Beganton F
+AU  - Raphalen JH
+AU  - Cholley B
+AU  - Combes A
+AU  - Mongardon N
+AU  - Sonneville R
+AU  - Dumas F
+AU  - Jost D
+AU  - Revaux F
+AU  - Agostinucci JM
+AU  - Empana JP
+AU  - Deye N
+AU  - Cariou A
+AU  - Bougouin W
+JO  - Critical Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06421-y
+UR  - https://link.springer.com/article/10.1186/s13054-026-06421-y
+KW  - ECMO
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Venoarterial extracorporeal membrane oxygenation provides flow, not afterload: reframing left ventricular afterload during peripheral VA ECMO.
 AU  - Dietl A
 AU  - Schmidt M
@@ -10506,6 +10610,7 @@ AN  - 43099714
 UR  - https://link.springer.com/article/10.1186/s13054-026-06475-y
 KW  - ECMO
 KW  - 2026-W48
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11229,6 +11334,24 @@ UR  - https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1
 KW  - ECMO
 KW  - anticoagulation
 KW  - 2025-03
+ER  - 
+
+TY  - JOUR
+TI  - Beyond flow: a ventricular-load framework for VA-ECMO in cardiogenic shock
+AU  - Attou R
+AU  - Redant S
+AU  - Boutrika I
+AU  - Mansour S
+AU  - El Mallouli M
+AU  - Al Kai L
+AU  - Jaafari A
+JO  - Frontiers in Medicine
+PY  - 2026
+DO  - 10.3389/fmed.2026.1937424
+AN  - 42996897
+UR  - https://www.frontiersin.org/articles/10.3389/fmed.2026.1937424/full
+KW  - ECMO
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR

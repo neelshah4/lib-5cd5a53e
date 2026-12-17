@@ -2818,6 +2818,21 @@ KW  - 2026-05
 ER  - 
 
 TY  - JOUR
+TI  - Bolus epinephrine for acute hypotension in critically ill children: a randomized dose-effect trial
+AU  - Ross CE
+AU  - Asaro LA
+AU  - Wypij D
+AU  - Donnino MW
+AU  - Kleinman ME
+JO  - Annals of Intensive Care
+PY  - 2027
+DO  - 10.1016/j.aicoj.2026.100208
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S2110582026002438
+KW  - Shock & Sepsis
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - The effect of early vasopressin use on patients with septic shock: A systematic review and meta-analysis
 AU  - Huang, Haijun
 AU  - Wu, Chenxia
@@ -4062,6 +4077,14 @@ KW  - 2022-08
 ER  - 
 
 TY  - JOUR
+TI  - Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial
+JO  - The Lancet Respiratory Medicine
+DO  - 10.1016/s2213-2600%2826%2900347-4
+KW  - Shock & Sepsis
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Identifying molecular phenotypes in sepsis: an analysis of two prospective observational cohorts and secondary analysis of two randomised controlled trials
 AU  - Sinha, Pratik
 AU  - Kerchberger, V Eric
@@ -5240,6 +5263,25 @@ KW  - 2026-W36
 ER  - 
 
 TY  - JOUR
+TI  - Gradual vs abrupt discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis
+AU  - Machado M
+AU  - Galeano VAG
+AU  - Silva RP
+AU  - Moraes GC
+AU  - Soares GL
+AU  - Jorge BSF
+AU  - Fatima SR
+AU  - Mehdi SMH
+AU  - Gioli-Pereira L
+JO  - European Heart Journal
+PY  - 2026
+DO  - 10.1093/eurheartj/ehag785.2046
+UR  - https://academic.oup.com/eurheartj/article/doi/10.1093/eurheartj/ehag785.2046/8999447
+KW  - Shock & Sepsis
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Cardioprotective shock management: monitoring and supportive therapies
 AU  - Schibilsky, David
 AU  - Delmas, Clement
@@ -6113,6 +6155,7 @@ AN  - 42573415
 UR  - https://doi.org/10.1097/ccm.0000000000007283
 KW  - Shock & Sepsis
 KW  - 2026-W34
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -6801,6 +6844,7 @@ AN  - 42987204
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004095
 KW  - Shock & Sepsis
 KW  - 2026-W45
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -6815,6 +6859,7 @@ AN  - 43012616
 UR  - https://www.ovid.com/10.1097/PCC.0000000000004104
 KW  - Shock & Sepsis
 KW  - 2026-W46
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -7911,6 +7956,29 @@ UR  - https://bmcpediatr.biomedcentral.com/articles/10.1186/s12887-025-05442-w
 KW  - Shock & Sepsis
 KW  - fluids
 KW  - 2025-02
+ER  - 
+
+TY  - JOUR
+TI  - Balanced crystalloids versus normal saline in pediatric sepsis: an updated systematic review, meta-analysis, and trial sequential analysis of renal replacement therapy, hyperchloremia, acute kidney injury, and mortality outcomes
+AU  - Khan A
+AU  - Sangtiani AK
+AU  - Soomro S
+AU  - Areesha F
+AU  - Khan A
+AU  - Shah HH
+AU  - Mubeen M
+AU  - Wahab L
+AU  - Kumar S
+AU  - Afzal R
+AU  - Farrukh Y
+AU  - Farrukh Z
+AU  - Poudel S
+JO  - BMC Pediatrics
+PY  - 2026
+DO  - 10.1186/s12887-026-07936-7
+UR  - https://link.springer.com/article/10.1186/s12887-026-07936-7
+KW  - Shock & Sepsis
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -10168,6 +10236,35 @@ KW  - 2026-W41
 ER  - 
 
 TY  - JOUR
+TI  - Enrichment using the Phoenix Sepsis Score in children: heterogeneous treatment effects in a hydrocortisone target trial emulation
+AU  - Sanchez-Pinto LN
+AU  - Khemani RG
+AU  - Duong N
+AU  - Atreya MR
+AU  - Bembea MM
+AU  - Dewitt P
+AU  - Evans I
+AU  - Farris RWD
+AU  - Faustino EVS
+AU  - Geva A
+AU  - Hall M
+AU  - Horvat CM
+AU  - Rogerson C
+AU  - Russell S
+AU  - Shah S
+AU  - Watson RS
+AU  - Weiss SL
+AU  - Petito L
+AU  - Bennett TD
+JO  - Critical Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06430-x
+UR  - https://link.springer.com/article/10.1186/s13054-026-06430-x
+KW  - Shock & Sepsis
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Effects of capillary refill time-vs. lactate-targeted fluid resuscitation on regional, microcirculatory and hypoxia-related perfusion parameters in septic shock: a randomized controlled trial
 AU  - Castro, Ricardo
 AU  - Kattan, Eduardo
@@ -10642,6 +10739,42 @@ UR  - https://icm-experimental.springeropen.com/articles/10.1186/s40635-025-0072
 KW  - Shock & Sepsis
 KW  - general
 KW  - 2025-02
+ER  - 
+
+TY  - JOUR
+TI  - Adjunctive therapeutic plasma exchange as rescue therapy in septic shock due to streptococcal infection: a multicentric retrospective cohort study
+AU  - Ruwisch J
+AU  - Buhlmann A
+AU  - Wild L
+AU  - Wendel-Garcia PD
+AU  - Pape T
+AU  - Hofmaenner DA
+AU  - Putensen C
+AU  - Kruse P
+AU  - Holtgrave GH
+AU  - Schenk H
+AU  - Bode C
+AU  - David S
+AU  - Stahl K
+AU  - Seeliger B
+AU  - the Bonn-Hannover-Zurich ARDS (BonHanZA) Study Group
+AU  - Hoeper MM
+AU  - Peukert K
+AU  - Feuerborn C
+AU  - Schirmer F
+AU  - Sauer A
+AU  - Mueller M
+AU  - Schuepbach R
+AU  - Kleinert EM
+AU  - Erlebach R
+AU  - Andermatt R
+JO  - Intensive Care Medicine Experimental
+PY  - 2026
+DO  - 10.1186/s40635-026-00984-4
+AN  - 42955503
+UR  - https://link.springer.com/article/10.1186/s40635-026-00984-4
+KW  - Shock & Sepsis
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR
@@ -11131,6 +11264,26 @@ KW  - 2024-12
 ER  - 
 
 TY  - JOUR
+TI  - Norepinephrine in septic shock: catecholamine burden, immunometabolic reprogramming, and precision vasopressor therapy
+AU  - Yan X
+AU  - Li M
+AU  - Yan C
+AU  - Dang Y
+AU  - Lv Y
+AU  - Li T
+AU  - Zhang J
+AU  - Wu Y
+AU  - Ma L
+JO  - Frontiers in Immunology
+PY  - 2026
+DO  - 10.3389/fimmu.2026.1935801
+AN  - 42991521
+UR  - https://www.frontiersin.org/articles/10.3389/fimmu.2026.1935801/full
+KW  - Shock & Sepsis
+KW  - 2026-12
+ER  - 
+
+TY  - JOUR
 TI  - Sepsis—Pathophysiology and Therapeutic Concepts
 AU  - Jarczak, Dominik
 AU  - Kluge, Stefan
@@ -11260,6 +11413,21 @@ UR  - https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2025
 KW  - Shock & Sepsis
 KW  - fluids
 KW  - 2025-01
+ER  - 
+
+TY  - JOUR
+TI  - Corticosteroids in septic shock: mechanisms, heterogeneous treatment effects, and trajectory-guided precision pharmacotherapy
+AU  - Jia Z
+AU  - Zhao X
+AU  - Liu X
+AU  - Li X
+JO  - Frontiers in Pharmacology
+PY  - 2026
+DO  - 10.3389/fphar.2026.1962609
+AN  - 42953468
+UR  - https://www.frontiersin.org/articles/10.3389/fphar.2026.1962609/full
+KW  - Shock & Sepsis
+KW  - 2026-12
 ER  - 
 
 TY  - JOUR

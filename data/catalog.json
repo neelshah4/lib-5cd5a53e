@@ -6643,6 +6643,57 @@
   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853883"
  },
  {
+  "doi": "10.1001/jamanetworkopen.2026.44496",
+  "pmid": "43043638",
+  "title": "Clinician Acceptance of Large Language Model-Generated Discharge Summaries",
+  "authors": [
+   "Goldsmith K",
+   "Arribas M",
+   "Damirova F",
+   "Mukhaiber M",
+   "Kuganesan G",
+   "Srisakthivel S",
+   "Shaffee S",
+   "Momtazian H",
+   "Oldfield C",
+   "Beleutz D",
+   "Mohamud A",
+   "Suri M",
+   "Nadeem A",
+   "Loake VIP",
+   "Carenzo C",
+   "Atkins B",
+   "Ko I",
+   "Chong HL",
+   "Raja A",
+   "Glampson B",
+   "Flott K",
+   "Orchard T",
+   "Mayer E"
+  ],
+  "journal": "JAMA Network Open",
+  "year": 2026,
+  "pub_date": "2026-11-17",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 1,294 discharge summaries at 5 London hospitals, LLM-written versions were signed off with no or minor edits more often than clinician-written ones (by 22.2 percentage points, 95% CI 19.0-27.5), with lower potential-harm ratings.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756"
+ },
+ {
   "doi": "10.1001/jamanetworkopen.2026.6127",
   "pmid": null,
   "title": "Weighing Up Pediatric Extracorporeal Membrane Oxygenation Candidacy",
@@ -32969,6 +33020,44 @@
   "url": "https://link.springer.com/10.1007/s00134-026-08601-4"
  },
  {
+  "doi": "10.1007/s00134-026-08602-3",
+  "pmid": "42970124",
+  "title": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials",
+  "authors": [
+   "Kitisin N",
+   "Walker HGM",
+   "Jung B",
+   "Jaber S",
+   "Mouncey P",
+   "Ke L",
+   "Raykateeraroj N",
+   "Hikasa Y",
+   "Caroli A",
+   "Serpa Neto A"
+  ],
+  "journal": "Intensive Care Medicine",
+  "year": 2026,
+  "pub_date": "2026-11-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Renal",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 4 RCTs (1,544 patients), bicarbonate for metabolic acidosis had no clear short-term mortality benefit (RR 0.94, 95% CrI 0.73-1.22) but was associated with less initiation of renal replacement therapy (RR 0.74, 95% CrI 0.59-0.98).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1007/s00134-026-08602-3"
+ },
+ {
   "doi": "10.1007/s00134-026-08610-3",
   "pmid": "42944921",
   "title": "ARDS at 60: beyond lung protection to lung repair",
@@ -40123,6 +40212,36 @@
   "url": "https://link.springer.com/10.1007/s12028-026-02629-6"
  },
  {
+  "doi": "10.1007/s12028-026-02632-x",
+  "pmid": "42601563",
+  "title": "Continuous 3% Saline Infusion Combined with 7.5% Hypertonic Saline Bolus is Associated with Lower Mortality in Patients with Severe Brain Injury: A Single-Center Retrospective Cohort Study",
+  "authors": [
+   "Choi HW",
+   "Ryu JA"
+  ],
+  "journal": "Neurocritical Care",
+  "year": 2026,
+  "pub_date": "2026-08-14",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 212 patients with GCS 3-9, continuous 3% saline plus 7.5% boluses was associated with lower 28-day mortality than boluses alone (18.9% vs 45.7%; aOR 0.20, 95% CI 0.07-0.55); the association was not significant in the overall cohort of 993, and confounding by indication is possible.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1007/s12028-026-02632-x"
+ },
+ {
   "doi": "10.1007/s12028-026-02633-w",
   "pmid": "42873412",
   "title": "Artificial Intelligence for Early Prediction of Intracranial Hypertension: From Single-Centre Development to Multicentre Validation",
@@ -40621,7 +40740,8 @@
   "take": "This retrospective cohort from a tertiary PICU included 86 children with severe TBI, of whom 30 (34.9%) developed paroxysmal sympathetic hyperactivity (PSH). In multivariable models, basal ganglia injury was the strongest independent neuroanatomical predictor of PSH (OR 54.8), and grade 3 diffuse axonal injury was also associated (OR 7.8). After adjustment, PSH was associated with longer ICU and hospital stay, prolonged mechanical ventilation, and higher mortality. The authors call for prospective confirmation.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -40652,7 +40772,8 @@
   "take": "This single-center retrospective cohort included 83 children with severe TBI (GCS 3-8) who underwent decompressive craniectomy. At least one early neurosurgical complication occurred in 33 (39.8%), most often secondary intracranial hemorrhage (34.9%), followed by CNS infection (8.4%), wound dehiscence (7.2%), and CSF leak (4.8%). Among 69 children with ICP monitoring, complications were associated with higher intraoperative ICP (40.5 vs 28.6 mm Hg) and longer pre-craniectomy time with ICP above 20 mm Hg (4.1 vs 1.6 hours). At 6 months, 30.1% had died and 48.3% of survivors had a favorable outcome.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -43004,6 +43125,42 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S2352556825001341?via%3Dihub"
  },
  {
+  "doi": "10.1016/j.accpm.2026.102005",
+  "pmid": "43051535",
+  "title": "An absent or weak cough doubles the odds of extubation failure after acute brain injury: an updated systematic review and Bayesian meta-analysis",
+  "authors": [
+   "Badenes R",
+   "Cots A",
+   "Iannuzzi F",
+   "Ramírez-Esteban J",
+   "Ruiz-Pacheco A",
+   "Sarrió E",
+   "Romero-García N",
+   "Robba C"
+  ],
+  "journal": "Anaesthesia Critical Care & Pain Medicine",
+  "year": 2026,
+  "pub_date": "2026-11-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 98 studies of extubation after acute brain injury (24,505 patients; 4 studies pooled for cough), absent or weak cough was associated with extubation failure (OR 2.47, 95% CI 1.46-4.19; moderate certainty).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2352556826002638"
+ },
+ {
   "doi": "10.1016/j.aicoj.2025.100003",
   "pmid": null,
   "title": "The invasive and non-invasive monitoring of inspiratory effort and drive during assisted mechanical ventilation",
@@ -43237,6 +43394,109 @@
   "oa": false,
   "has_abstract": false,
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026001950"
+ },
+ {
+  "doi": "10.1016/j.aicoj.2026.100200",
+  "pmid": "43068145",
+  "title": "Impact of ventilation strategy during the transition phase of ARDS: Synchronized vs. non-synchronized pressure-regulated vs. volume-controlled mode - A randomized crossover study",
+  "authors": [
+   "Taillantou-Candau M",
+   "Vuillermoz A",
+   "Pavlovsky B",
+   "Lefranc M",
+   "Yvin E",
+   "Lesimple A",
+   "Mercat A",
+   "Richard JC",
+   "Beloncle FM"
+  ],
+  "journal": "Annals of Intensive Care",
+  "year": 2026,
+  "pub_date": "2026-01-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 19 patients recovering from ARDS, volume assist-control, PRVC and non-synchronized pressure control did not differ in gas exchange, effort or transpulmonary pressure; tidal volume varied more with the non-synchronized mode.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002359"
+ },
+ {
+  "doi": "10.1016/j.aicoj.2026.100203",
+  "pmid": "43143698",
+  "title": "Patient–ventilator asynchrony burden, phenotypes, and clinical outcomes in critically ill adults: a systematic review and meta-analysis",
+  "authors": [
+   "He L",
+   "Liu Y",
+   "Jia S",
+   "Zhang X",
+   "Li Y"
+  ],
+  "journal": "Annals of Intensive Care",
+  "year": 2026,
+  "pub_date": "2026-01-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 7 studies (498 patients), an asynchrony index above about 10% was associated with ICU mortality in unadjusted analysis (OR 3.17, 95% CI 1.50-6.72; low certainty); the authors caution that 10% is not an established treatment target.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002384"
+ },
+ {
+  "doi": "10.1016/j.aicoj.2026.100208",
+  "pmid": null,
+  "title": "Bolus epinephrine for acute hypotension in critically ill children: a randomized dose-effect trial",
+  "authors": [
+   "Ross CE",
+   "Asaro LA",
+   "Wypij D",
+   "Donnino MW",
+   "Kleinman ME"
+  ],
+  "journal": "Annals of Intensive Care",
+  "year": 2027,
+  "pub_date": "2027-01-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "In a 15-child trial stopped early for feasibility and funding, median systolic pressure rose 48 mm Hg after a 1.0 mcg/kg epinephrine bolus and 40 mm Hg after 0.5 mcg/kg (P=0.14), so power was low.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002438"
  },
  {
   "doi": "10.1016/j.ajem.2021.05.007",
@@ -43774,6 +44034,45 @@
   "oa": true,
   "has_abstract": false,
   "url": "https://www.americanjournalofsurgery.com/article/S0002-9610(21)00233-6/fulltext"
+ },
+ {
+  "doi": "10.1016/j.amjsurg.2026.117255",
+  "pmid": "42810069",
+  "title": "High utilization of early tracheostomy is associated with shortened ICU length-of-stay but not improved outcomes in pediatric TBI: A TQIP analysis",
+  "authors": [
+   "Tang-Tan A",
+   "Bent CI",
+   "Nekooei N",
+   "Lin M",
+   "Daggupati S",
+   "Wong M",
+   "Siletz AE",
+   "Matsushima K",
+   "Inaba K",
+   "Poblete RA",
+   "Martin MJ"
+  ],
+  "journal": "American Journal of Surgery",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 975 children with severe TBI who underwent tracheostomy (TQIP registry), centers that used early tracheostomy most had shorter ICU stays (by 2.6 days) but higher in-hospital mortality (aOR 2.27, 95% CI 1.19-4.35).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S000296102600440X"
  },
  {
   "doi": "10.1016/j.anai.2025.04.005",
@@ -57370,6 +57669,47 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S2666520426002742"
  },
  {
+  "doi": "10.1016/j.resplu.2026.101538",
+  "pmid": "43034655",
+  "title": "Intra-arrest blood pressure monitoring during paediatric in-hospital cardiac arrest: a systematic review and meta-analysis",
+  "authors": [
+   "Gray J",
+   "Christoff A",
+   "Nuthall G",
+   "Frazier M",
+   "Sahai A",
+   "Loeb D",
+   "Carlisle MA",
+   "Acworth J",
+   "Rossano J",
+   "Topjian A",
+   "Cunningham J",
+   "Morrison LJ",
+   "Scholefield BR"
+  ],
+  "journal": "Resuscitation Plus",
+  "year": 2026,
+  "pub_date": "2026-11-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Cardiac CC",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 6 studies (2 pooled, 577 events), diastolic pressure during CPR of at least 25 mm Hg in infants or 30 mm Hg in children was associated with better ROSC, survival and neurologic outcome, with very low certainty.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S2666520426003243"
+ },
+ {
   "doi": "10.1016/j.resuscitation.2005.08.011",
   "pmid": null,
   "title": "Characteristics and outcome of false cardiac arrests in hospital",
@@ -60570,7 +60910,8 @@
   "take": "This secondary analysis of the ICU-RESUS cluster randomized, stepped-wedge trial included 111 children with pediatric in-hospital cardiac arrest and invasive arterial and central venous pressure monitoring. Seventy-one (64%) achieved sustained return of spontaneous circulation, and 30 (27%) had an average coronary perfusion pressure of 20 mm Hg or higher during the first 10 minutes of CPR. In adjusted models, coronary perfusion pressure of 20 mm Hg or higher was associated with higher rates of ROSC (aRR 1.48, 95% CI 1.12-1.95), and a value below 10 mm Hg was associated with lower rates. The authors describe this as the first investigation of coronary perfusion pressure in pediatric in-hospital cardiac arrest.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -63039,6 +63380,31 @@
   "oa": true,
   "has_abstract": false,
   "url": "https://journals.lww.com/anesthesia-analgesia/Abstract/9900/Dose_Escalation_Pharmacokinetic_Study_of.355.aspx"
+ },
+ {
+  "doi": "10.1016/s2213-2600%2826%2900347-4",
+  "pmid": null,
+  "title": "Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial",
+  "authors": [],
+  "journal": "The Lancet Respiratory Medicine",
+  "year": null,
+  "pub_date": null,
+  "pub_types": [],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 1,103 patients at 30 hospitals in Canada and Saudi Arabia (FISSH), Ringer's lactate did not change 30-day in-hospital mortality compared with saline (33.6% vs 33.0%; RR 1.02, 95% CI 0.86-1.21).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": null
  },
  {
   "doi": "10.1016/s2213-2600(20)30470-7",
@@ -66150,7 +66516,8 @@
   "take": "This single-center retrospective descriptive cohort analyzed 57 intravenous magnesium administrations in cardiac ICU children aged 1 to 12 years, using high-fidelity physiologic monitoring. Blood pressure fell slightly early and then rose above baseline. Modelled venous resistance reached a nadir of 7.2% below baseline (95% bootstrap CI -24.77% to 25.19%) and modelled mean circulatory filling pressure 2.2% below baseline (95% CI -10.85% to 8.55%). Regional oxygen saturation stayed above baseline and modelled oxygen extraction fell.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-08",
   "source": "weekly",
@@ -69957,6 +70324,39 @@
   "oa": false,
   "has_abstract": false,
   "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2500588?query=ai_wu"
+ },
+ {
+  "doi": "10.1056/aip2600957",
+  "pmid": "42980344",
+  "title": "Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce",
+  "authors": [
+   "Zeltzer D",
+   "Tam T",
+   "Bhattacharya B",
+   "Udalova V",
+   "Polyakova M"
+  ],
+  "journal": "NEJM AI",
+  "year": 2026,
+  "pub_date": "2026-11-25",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 2023 Medicare Part B data (589,648 physicians, 56 specialties, about $45 billion), about one fifth of payments went to non-E&M services with no physical barrier to AI substitution; procedural fields appeared most shielded and primary care most uncertain.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://ai.nejm.org/doi/10.1056/AIp2600957"
  },
  {
   "doi": "10.1056/evidoa2100010",
@@ -76083,13 +76483,13 @@
   "section": "ECMO",
   "subtopic": null,
   "tags": [
-   "borderline",
-   "section-inferred"
+   "borderline"
   ],
-  "take": "",
+  "take": "In the Dutch OnScene study, patients attended by helicopter teams able to deliver prehospital ECPR had higher survival to discharge than those attended by teams without it (40% vs 20%; OR 2.72, 95% CI 1.59-4.66) and more favorable 6-month neurologic outcomes (36% vs 13%).",
   "impact": null,
   "digests": [
-   "2026-W49"
+   "2026-W49",
+   "2026-12"
   ],
   "first_seen": "2026-12-06",
   "source": "weekly",
@@ -76454,6 +76854,36 @@
   "oa": false,
   "has_abstract": false,
   "url": "https://www.nejm.org/doi/full/10.1056/NEJMra2314005"
+ },
+ {
+  "doi": "10.1056/nejmra2601172",
+  "pmid": "43050661",
+  "title": "Acute Respiratory Distress Syndrome",
+  "authors": [
+   "Calfee CS",
+   "McAuley DF"
+  ],
+  "journal": "New England Journal of Medicine",
+  "year": 2026,
+  "pub_date": "2026-11-19",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "The review covers current ARDS management and open controversies, including support without intubation, personalized PEEP, glucocorticoids and subphenotypes.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "http://www.nejm.org/doi/10.1056/NEJMra2601172"
  },
  {
   "doi": "10.1067/j.cpsurg.2013.08.008",
@@ -78554,13 +78984,13 @@
   "section": "Respiratory/ARDS",
   "subtopic": null,
   "tags": [
-   "borderline",
-   "section-inferred"
+   "borderline"
   ],
   "take": "",
   "impact": null,
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -79617,6 +80047,40 @@
   "url": "https://academic.oup.com/ehjacc/advance-article/doi/10.1093/ehjacc/zuag132/8997942"
  },
  {
+  "doi": "10.1093/ehjacc/zuag142",
+  "pmid": "43033457",
+  "title": "Mechanical ventilation strategies and monitoring in patients with right ventricular failure",
+  "authors": [
+   "Miller PE",
+   "Mantini D",
+   "Grubb CS",
+   "Hardin EA",
+   "Thibodeau JT",
+   "Hall EJ"
+  ],
+  "journal": "European Heart Journal: Acute Cardiovascular Care",
+  "year": 2026,
+  "pub_date": "2026-11-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://academic.oup.com/ehjacc/article/15/11/875/9055734"
+ },
+ {
   "doi": "10.1093/ehjopen/oeaf103",
   "pmid": "40927273",
   "title": "Left ventricular unloading in patients with cardiogenic shock treated with veno-arterial extracorporeal membrane oxygenation.",
@@ -79937,6 +80401,43 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag708/8914824"
+ },
+ {
+  "doi": "10.1093/eurheartj/ehag785.2046",
+  "pmid": null,
+  "title": "Gradual vs abrupt discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis",
+  "authors": [
+   "Machado M",
+   "Galeano VAG",
+   "Silva RP",
+   "Moraes GC",
+   "Soares GL",
+   "Jorge BSF",
+   "Fatima SR",
+   "Mehdi SMH",
+   "Gioli-Pereira L"
+  ],
+  "journal": "European Heart Journal",
+  "year": 2026,
+  "pub_date": "2026-10-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 4 retrospective cohorts (925 patients), abrupt rather than tapered steroid discontinuation was associated with less vasopressor reinitiation (OR 0.41, 95% CI 0.28-0.59) and a shorter ICU stay (by 2.73 days), with no significant mortality difference.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://academic.oup.com/eurheartj/article/doi/10.1093/eurheartj/ehag785.2046/8999447"
  },
  {
   "doi": "10.1093/eurheartj/ehv194",
@@ -89435,10 +89936,11 @@
   "section": "Shock & Sepsis",
   "subtopic": null,
   "tags": [],
-  "take": "",
+  "take": "In 381 adults with septic shock seen by French mobile ICUs, a 1-hour prehospital bundle did not reduce 28-day mortality (22% vs 27%; RR 0.81, 95% CI 0.61-1.08).",
   "impact": "null result",
   "digests": [
-   "2026-W34"
+   "2026-W34",
+   "2026-12"
   ],
   "first_seen": "2026-09-05",
   "source": "weekly",
@@ -90085,7 +90587,8 @@
   "take": "This retrospective multicenter cohort used the ELSO registry (2020 to 2023) to model survival to discharge after pediatric ECPR for in-hospital cardiac arrest. A penalized logistic regression with 14 routine variables was derived in 1,060 children and validated in 317 (hospital-stratified split). Discrimination was fair (AUC 0.728 derivation, 0.678 validation) with good calibration (observed-to-expected ratio 0.995, Brier score 0.222). Hospital-level risk-standardized survival rates for centers with five or more cases showed a median odds ratio of 1.30 (95% CI 1.11-1.93) for between-center variation. The authors state that discrimination limits standalone clinical use and that external validation and case-mix review are needed before benchmarking.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-02",
   "source": "weekly",
@@ -90461,7 +90964,8 @@
   "take": "This target trial emulation used patients from seven ARDS Network and PETAL Network randomized trials and matched 292 patients in each arm (normocapnia, PaCO2 35-45 mm Hg, achieved by a higher respiratory rate; mild hypercapnia, PaCO2 50-55 mm Hg). The PaCO2 separation held over four days. Ninety-day in-hospital mortality was 28.8% in both arms (log-rank P = .842), including in older and obese subgroups. The authors caution that residual bias is possible in a trial emulation.",
   "impact": "null",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -90523,7 +91027,8 @@
   "take": "This retrospective ELSO registry analysis included 115,849 adults on ECMO across 495 hospitals from 2012 to 2023, modeled with multivariable hierarchical logistic regression for in-hospital mortality. Each 10-case increase in annual volume was associated with a small decrease in mortality odds (OR 0.98, 95% CI 0.97-0.99). Centers delivering ECMO across four or more ICUs had higher adjusted mortality than single-ICU centers (OR 1.18, 95% CI 1.06-1.31), and the authors attribute part of this to patient complexity offset by higher center volume. Barbaro and Tonna are among the authors.",
   "impact": "confirmatory for the direction of the volume-outcome association; effect sizes are small and associational, and the abstract states that optimal ecmo center design needs further study",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -90585,7 +91090,8 @@
   "take": "This multicenter retrospective PICU cohort (CAF-PINT study, 2012-2016) scored baseline chest radiographs with the RALE score in 212 children receiving invasive mechanical ventilation for acute respiratory failure. Inter-rater reliability was good (ICC 0.85, 95% CI 0.82-0.87). After adjustment for etiology and severity, higher RALE was associated with fewer 28-day ventilator-free days (sub-distribution HR 0.81 per SD, 95% CI 0.69-0.95), mediated through oxygenation index and, to a smaller degree, PELOD organ dysfunction. Penalized regression linked higher RALE to soluble TREM-1, ICAM-1, and TNFR-1.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -92619,7 +93125,8 @@
   "take": "Fifty-three neonates and children on ECMO were randomized (25 sweep flow nitric oxide, 28 control). Cytokines, complement, immune regulators, and coagulation factors were measured at ECMO start and at 1, 12, and 24 hours. Sweep flow nitric oxide did not alter any biomarker trajectory. Serum markers fell from baseline to hour 1 with no consistent ECMO-associated elevation, so the study found no evidence of an ECMO cytokine storm. Higher IL-6 and IL-8 were associated with mortality; higher P-selectin, CD40 ligand, and PF4 correlated with survival.",
   "impact": "null for the intervention on surrogate markers; no clinical outcome was tested",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-02",
   "source": "weekly",
@@ -94313,7 +94820,8 @@
   "take": "This single-center retrospective case series (2020 to 2025) describes ultrasound-guided ilioinguinal-iliohypogastric nerve blocks under light sedation to allow awake surgical cannulation for VA-ECMO plus Impella (ECPella) in five adolescents with nonpostcardiotomy cardiogenic shock. Intubation and mechanical ventilation were avoided during cannulation and throughout ECPella support. Three patients needed a modified chimney Y-graft and two had local surgical bleeding. All five survived to discharge; three recovered biventricular function directly.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-02",
   "source": "weekly",
@@ -94322,6 +94830,39 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.ovid.com/10.1097/MAT.0000000000002903"
+ },
+ {
+  "doi": "10.1097/mat.0000000000002904",
+  "pmid": "42956360",
+  "title": "Dynamic Early Postreperfusion Physiology Is Associated With Organ Recovery After Extracorporeal Cardiopulmonary Resuscitation",
+  "authors": [
+   "Gaisendrees C",
+   "Jaeger D",
+   "Djordjevic I",
+   "Walter S",
+   "Schlachtenberger G"
+  ],
+  "journal": "ASAIO Journal",
+  "year": 2026,
+  "pub_date": "2026-10-29",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 91 patients treated with ECPR for out-of-hospital cardiac arrest, 12-hour lactate was lower in survivors (5.45 vs 9.04 mmol/L) and was associated with mortality (OR 2.73 per 5 mmol/L), whereas pre-ECMO lactate did not differ.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/MAT.0000000000002904"
  },
  {
   "doi": "10.1097/mat.0000000000002905",
@@ -94344,7 +94885,8 @@
   "take": "This ELSO registry analysis described 96 patients who received ECMO for pulmonary hemorrhage between 2003 and 2023. Complications occurred in 54%, mainly AKI requiring renal replacement therapy (28%) and bleeding (15%); respiratory infection occurred in 37.1%. Forty-seven patients (49%) were weaned from ECMO and 46 (48%) survived to discharge, which the authors describe as comparable to the overall ELSO cohort. They caution that registry underreporting limits interpretation.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -102832,7 +103374,8 @@
   "impact": "hypothesis-generating",
   "digests": [
    "2026-W45",
-   "2026-W49"
+   "2026-W49",
+   "2026-12"
   ],
   "first_seen": "2026-11-08",
   "source": "weekly",
@@ -102993,7 +103536,8 @@
   "take": "Single-center retrospective cohort of 1460 PICU NIV encounters (1292 patients) in Montreal. Median air-leak occurrence was 74% and was highest in infants 0-6 months. A 10% increase in air leak during the first 6 hours of NIV was associated with 0.6 fewer ventilator-free days (slope -0.06; 95% CI -0.10 to -0.01).",
   "impact": "hypothesis-generating; the authors identify air leak as a potentially modifiable factor and call for prospective work",
   "digests": [
-   "2026-W41"
+   "2026-W41",
+   "2026-12"
   ],
   "first_seen": "2026-10-11",
   "source": "weekly",
@@ -103181,7 +103725,8 @@
   "take": "This post hoc, non-prespecified analysis of the SandWiCh cluster-randomized trial dataset covered 9,215 children with a planned extubation in 18 UK PICUs. Extubation failure (emergency reintubation within 48 hours) occurred in 618 (6.7%). Higher PIM-3 score and longer ventilation before the attempt were associated with greater odds of failure on multivariable analysis. Postextubation stridor occurred in 9.4% overall and in 28% of those who failed.",
   "impact": "descriptive",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-08",
   "source": "weekly",
@@ -103413,7 +103958,8 @@
   "take": "This registry cohort (JAAM-OHCA) used risk-set matching with time-dependent propensity scores to address resuscitation time bias in 259 children with witnessed OHCA who received adrenaline. Risk ratios for 1-month survival by adrenaline time interval had wide confidence intervals (for example, 1 to 10 minutes: RR 2.94, 95% CI 0.38-22.81). The authors found no association between earlier adrenaline and 1-month survival or favorable neurologic outcome.",
   "impact": "null or inconclusive",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-02",
   "source": "weekly",
@@ -103444,7 +103990,8 @@
   "take": "This retrospective two-PICU cohort included 290 children with fluid-refractory septic shock treated with at least one vasoactive or inotropic agent; 46 (16%) received milrinone. Mortality was 19% overall. Milrinone was associated with a greater hazard of 30-day mortality (HR 2.57, 95% CI 1.15-5.75), more mechanical ventilation (41/46 vs 174/244), more PICU cardiac arrests (22/46 vs 28/244), and more adverse events (17/46 vs 24/244).",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-11-08",
   "source": "weekly",
@@ -103475,7 +104022,8 @@
   "take": "This secondary analysis of the Game-based Education in Residency study examined 125 residents on their first PICU rotation (28 international PICUs) using an online mild-to-moderate PARDS ventilator simulator. Median selections were PEEP 8 cm H2O (low end of the goal range), FiO2 60% (high), and tidal volume 5.36 mL/kg (in range); Pao2 and pH stayed above goal. Progress through the case was associated with greater odds of adherence for PEEP (OR 2.68), FiO2 (OR 2.48), and tidal volume (OR 2.66). Residents did not wean FiO2 or ventilator parameters when Pao2 and pH were above goal.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -103506,13 +104054,13 @@
   "section": "Misc",
   "subtopic": null,
   "tags": [
-   "borderline",
-   "section-inferred"
+   "borderline"
   ],
-  "take": "",
+  "take": "Interviews with 15 parents or guardians at one St. Louis PICU identified routine as important to sibling well-being and found that child life services were not provided or used uniformly.",
   "impact": null,
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -103605,7 +104153,8 @@
   "take": "This single-center pilot used data-independent acquisition mass spectrometry on serum from 38 septic PICU children and 19 healthy controls. It identified 403 differentially expressed proteins and, by weighted gene co-expression network analysis, seven hub proteins (including TIMP1 and cathepsin G) linked to Phoenix organ dysfunction. A LASSO model using the seven proteins reached an AUC of 0.857 for the coagulation system and 0.769 for the cardiovascular system. There was no external validation.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W46"
+   "2026-W46",
+   "2026-12"
   ],
   "first_seen": "2026-11-15",
   "source": "weekly",
@@ -103636,7 +104185,8 @@
   "take": "This secondary analysis of prospectively collected baseline data from the PICU Up! stepped-wedge trial covered 1,153 children across six US PICUs (May 2019 to March 2020). Physical restraints were used in 216 patients (18.7%) and 9.07% of patient-days. Previous-day restraint was the strongest predictor of restraint (adjusted OR 22.79, 95% CI 16.72-31.07); mechanical ventilation (aOR 2.98), benzodiazepine use (aOR 1.49), opioid use (aOR 1.99), and light sedation (SBS -1; aOR 1.72) were also associated, whereas agitation was not. Of 407 patients receiving neuromuscular blockade, 51 (12.5%) remained restrained.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -103667,7 +104217,8 @@
   "take": "This prospective single-center physiologic study in a cardiac PICU enrolled 10 infants (median age 32 days, weight 3.1 kg) with delayed sternal closure after congenital heart surgery. Esophageal pressure, transpulmonary pressure, elastance, and hemodynamics were measured across four PEEP and tidal volume conditions before and after closure. Chest closure raised esophageal pressure and, in most conditions, elastance, and made expiratory transpulmonary pressure more negative. Under the open-sternum model assumptions, high tidal volume was most often associated with nondependent inspiratory transpulmonary pressure above 23 cm H2O. Central venous pressure rose after closure while transmural filling pressure was unchanged.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -103729,7 +104280,8 @@
   "take": "This observational cohort covered 2,315 ventilator courses in 19 US PICUs (13 medical/surgical, 5 cardiovascular, 1 mixed) from July 2023 to June 2024, assessed against the 2023 Pediatric Ventilator Liberation Guidelines. Spontaneous breathing trial exposure had the highest concordance (74.6% median; unit range 49.6-100%) and maximal inspiratory pressure testing the lowest (3.7%). An air leak test was done in 55.5% of courses, and 70.1% of eligible courses received dexamethasone concordant with guidance. Planned post-extubation high-flow nasal cannula was used in 44.3% and bilevel positive airway pressure in 18.6%. Extubation failure (reintubation within 48 hours) occurred in 10.4% (unit range 4.5-19.2%).",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -103760,7 +104312,8 @@
   "take": "This secondary analysis of a multicenter prospective observational study of pediatric septic shock (10 US PICUs) examined 708 children with early sepsis-associated AKI and day 1 serum for renin measurement. The highest renin tertile (above 247 pg/mL) had fewer severe-AKI-free days (4 vs 5 in the other tertiles), higher day 7 severe AKI (47% vs 32% and 27%), fewer PICU-free days, and higher 28-day mortality. The tertile remained independently associated with these outcomes after adjustment for severity. Worse outcomes in the top tertile appeared in the less severe pSAKI-1 subphenotype but not in pSAKI-2.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -103822,7 +104375,8 @@
   "take": "This retrospective cohort used South Korea's National Health Insurance Service data (2009-2022) to follow 698 infants younger than 1 year who received ECLS. Of these, 212 (30.4%) survived during follow-up (estimated 1-year mortality 67.1%), and 128 survivors (60.4%) developed a neurologic injury, including stroke, hypoxic-ischemic brain injury, cerebral palsy, epilepsy, hearing loss, and developmental delay. Survivors with neurologic injury had longer hospital stays (432.1 vs 182.3 days) and higher cumulative costs; hypoxic-ischemic brain injury carried the highest cost despite lower prevalence.",
   "impact": "hypothesis-generating",
   "digests": [
-   "2026-W47"
+   "2026-W47",
+   "2026-12"
   ],
   "first_seen": "2026-11-22",
   "source": "weekly",
@@ -109708,6 +110262,41 @@
   "url": "https://www.hindawi.com/journals/bmri/2021/3571397/"
  },
  {
+  "doi": "10.1155/ccrp/7536067",
+  "pmid": "42959802",
+  "title": "Impact of Proportional Assist Ventilation Versus Pressure Support Ventilation on Adult Liberation From Mechanical Ventilation: A Revised Systematic Review and Meta‐Analysis of RCTs",
+  "authors": [
+   "Raza MH",
+   "Rehman OU",
+   "Ali U",
+   "Komel A",
+   "Pratishruti",
+   "Kashif TB",
+   "Pandey A"
+  ],
+  "journal": "Critical Care Research and Practice",
+  "year": 2026,
+  "pub_date": "2026-01-01",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 8 RCTs (1,057 patients), proportional assist ventilation had higher weaning success than pressure support (RR 1.09, 95% CI 1.01-1.18) and shorter ventilation, with no significant difference in reintubation or mortality.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://onlinelibrary.wiley.com/doi/10.1155/ccrp/7536067"
+ },
+ {
   "doi": "10.1159/000014005",
   "pmid": null,
   "title": "Epidemiology of Neonatal Acute Respiratory Disorders",
@@ -110613,6 +111202,53 @@
   "oa": false,
   "has_abstract": false,
   "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.125.015209"
+ },
+ {
+  "doi": "10.1161/circinterventions.126.017625",
+  "pmid": "42966011",
+  "title": "Hemodynamic Effects of Reducing LV Afterload With Impella or Intra-Aortic Balloon Counterpulsation During Veno-Arterial Extracorporeal Membrane Oxygenation in Cardiogenic Shock: HERACLES Trial",
+  "authors": [
+   "Ezad SM",
+   "Panoulas VF",
+   "Li Kam Wa ME",
+   "Sinha A",
+   "Rahman H",
+   "Ryan M",
+   "Bogerd M",
+   "Morgan H",
+   "Al-Khayatt B",
+   "Poprijan L",
+   "Rosenberg A",
+   "De Silva K",
+   "Meadows C",
+   "Sherren P",
+   "Ioannou N",
+   "Akhtar W",
+   "Camporota L",
+   "Barrett NA",
+   "Perera D"
+  ],
+  "journal": "Circulation: Cardiovascular Interventions",
+  "year": 2026,
+  "pub_date": "2026-10-31",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 24 patients on VA-ECMO for cardiogenic shock (HERACLES), the myocardial oxygen supply-demand ratio improved with an intra-aortic balloon pump but not with a microaxial pump (1.48 vs 0.97; P=0.036); 30-day mortality was similar (38% vs 45%).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.126.017625"
  },
  {
   "doi": "10.1161/circulationaha.120.047643",
@@ -120042,6 +120678,49 @@
   "url": "https://jamanetwork.com/journals/jama/fullarticle/2812529"
  },
  {
+  "doi": "10.1177/02676591251365419",
+  "pmid": "40787939",
+  "title": "Endobronchial valves for severe air leak in critically ill children with necrotizing pneumonia requiring extracorporeal membrane oxygenation",
+  "authors": [
+   "Katz AJ",
+   "Patel BM",
+   "Mazandi VM",
+   "Grant LMC",
+   "Corcoran A",
+   "Phinizy P",
+   "Daou AW",
+   "Keim G",
+   "Magee PM",
+   "Allukian M",
+   "Kilbaugh TJ",
+   "Tran S",
+   "Himebauch AS",
+   "Piccione J",
+   "Senthil K"
+  ],
+  "journal": "Perfusion",
+  "year": 2025,
+  "pub_date": "2025-08-11",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "Six children with necrotizing pneumonia and severe air leak on ECMO received endobronchial valves (median of 5) and needed a median of 3.5 more ECMO days after placement; five of six survived off respiratory support with the valves removed.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://journals.sagepub.com/doi/10.1177/02676591251365419"
+ },
+ {
   "doi": "10.1177/02676591251407292",
   "pmid": null,
   "title": "Extracorporeal membrane oxygenation in children with mediastinal masses from malignancy: A multicenter sub-analysis",
@@ -121343,6 +122022,35 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://journals.sagepub.com/doi/10.1177/19433654261427702"
+ },
+ {
+  "doi": "10.1177/19433654261444699",
+  "pmid": "42117470",
+  "title": "Assessment of Respiratory Drive in the Mechanically Ventilated Patient",
+  "authors": [
+   "Piraino T"
+  ],
+  "journal": "Respiratory Care",
+  "year": 2026,
+  "pub_date": "2026-05-12",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "The review covers P0.1 and whole-breath occlusion pressure for finding too little or too much respiratory drive, and notes that drive and effort can dissociate when respiratory muscles are weak.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://journals.sagepub.com/doi/10.1177/19433654261444699"
  },
  {
   "doi": "10.1177/19433654261447873",
@@ -124067,6 +124775,47 @@
   "url": "https://link.springer.com/10.1186/s12887-026-07220-8"
  },
  {
+  "doi": "10.1186/s12887-026-07936-7",
+  "pmid": null,
+  "title": "Balanced crystalloids versus normal saline in pediatric sepsis: an updated systematic review, meta-analysis, and trial sequential analysis of renal replacement therapy, hyperchloremia, acute kidney injury, and mortality outcomes",
+  "authors": [
+   "Khan A",
+   "Sangtiani AK",
+   "Soomro S",
+   "Areesha F",
+   "Khan A",
+   "Shah HH",
+   "Mubeen M",
+   "Wahab L",
+   "Kumar S",
+   "Afzal R",
+   "Farrukh Y",
+   "Farrukh Z",
+   "Poudel S"
+  ],
+  "journal": "BMC Pediatrics",
+  "year": 2026,
+  "pub_date": "2026-10-30",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "Across 9 studies (20,713 children), balanced crystalloids were associated with less renal replacement therapy (RR 0.74, 95% CI 0.56-0.96) and hyperchloremia (RR 0.65, 95% CI 0.61-0.69) than saline, with no significant difference in AKI (RR 0.93, 95% CI 0.74-1.18) or mortality (RR 0.92, 95% CI 0.82-1.02).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://link.springer.com/article/10.1186/s12887-026-07936-7"
+ },
+ {
   "doi": "10.1186/s12890-021-01479-6",
   "pmid": null,
   "title": "The role of extracorporeal membrane oxygenation in critically ill patients with COVID-19: a narrative review",
@@ -124264,6 +125013,51 @@
   "oa": true,
   "has_abstract": false,
   "url": "https://bmcpulmmed.biomedcentral.com/articles/10.1186/s12890-024-03394-y"
+ },
+ {
+  "doi": "10.1186/s12890-026-04596-2",
+  "pmid": "43000297",
+  "title": "Impact of rapid pathogen detection in ICU patients with suspected pneumonia on antimicrobial therapy: randomized, controlled open-label feasibility trial (IRISPAT-1)",
+  "authors": [
+   "Lai CK",
+   "Lee ALH",
+   "Lui GCY",
+   "Zhang JZ",
+   "Leung E",
+   "Wong A",
+   "Leung P",
+   "Choi G",
+   "Ho E",
+   "Ng D",
+   "Wong WT",
+   "Yip YY",
+   "Siu B",
+   "Li K",
+   "Ho KM",
+   "Chow VC",
+   "Ling L"
+  ],
+  "journal": "BMC Pulmonary Medicine",
+  "year": 2026,
+  "pub_date": "2026-08-12",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 40 ventilated adults with suspected pneumonia, rapid multiplex PCR shortened time to appropriate antibiotics (median 7 vs 72 hours; HR 3.3, 95% CI 1.6-6.6), with no difference in antibiotic duration, ventilator-free days or 28-day mortality.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1186/s12890-026-04596-2"
  },
  {
   "doi": "10.1186/s12911-022-01970-y",
@@ -146539,6 +147333,45 @@
   "url": "https://link.springer.com/10.1186/s13054-026-06234-z"
  },
  {
+  "doi": "10.1186/s13054-026-06249-6",
+  "pmid": "42897566",
+  "title": "Decision volume and temporal workload structure as dissociable correlates of fatigue and mood in intensive care physicians: a real-time observational study",
+  "authors": [
+   "Hieber F",
+   "Schiessl L",
+   "Herrmann A",
+   "Kohl C",
+   "Lux M",
+   "Blecha S",
+   "Lunz D",
+   "Kieninger M",
+   "Eissnert C",
+   "Kees MG",
+   "Leibold AL"
+  ],
+  "journal": "Critical Care",
+  "year": 2026,
+  "pub_date": "2026-10-17",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Five ICU physicians (two residents, three consultants) were shadowed over 38 shifts, with 17,953 decisions recorded (median 474 per shift); a higher decision rate was associated with more end-of-shift decision fatigue in this exploratory study.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06249-6"
+ },
+ {
   "doi": "10.1186/s13054-026-06252-x",
   "pmid": "42632888",
   "title": "AKI as a systemic syndrome and its impact on other organ systems",
@@ -147239,6 +148072,167 @@
   "url": "https://link.springer.com/article/10.1186/s13054-026-06414-x"
  },
  {
+  "doi": "10.1186/s13054-026-06421-y",
+  "pmid": null,
+  "title": "Extracorporeal cardiopulmonary resuscitation strategies for refractory out-of-hospital cardiac arrest",
+  "authors": [
+   "Soumagnac T",
+   "Jouven X",
+   "Lamhaut L",
+   "Beganton F",
+   "Raphalen JH",
+   "Cholley B",
+   "Combes A",
+   "Mongardon N",
+   "Sonneville R",
+   "Dumas F",
+   "Jost D",
+   "Revaux F",
+   "Agostinucci JM",
+   "Empana JP",
+   "Deye N",
+   "Cariou A",
+   "Bougouin W"
+  ],
+  "journal": "Critical Care",
+  "year": 2026,
+  "pub_date": "2026-10-25",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 1,031 patients given ECPR for out-of-hospital cardiac arrest in Greater Paris, on-scene rather than in-hospital ECPR was associated with favorable neurologic outcome (13% vs 6%; adjusted OR 2.3, 95% CI 1.4-3.9) and shorter time to ECPR (70 vs 93 minutes).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06421-y"
+ },
+ {
+  "doi": "10.1186/s13054-026-06430-x",
+  "pmid": null,
+  "title": "Enrichment using the Phoenix Sepsis Score in children: heterogeneous treatment effects in a hydrocortisone target trial emulation",
+  "authors": [
+   "Sanchez-Pinto LN",
+   "Khemani RG",
+   "Duong N",
+   "Atreya MR",
+   "Bembea MM",
+   "Dewitt P",
+   "Evans I",
+   "Farris RWD",
+   "Faustino EVS",
+   "Geva A",
+   "Hall M",
+   "Horvat CM",
+   "Rogerson C",
+   "Russell S",
+   "Shah S",
+   "Watson RS",
+   "Weiss SL",
+   "Petito L",
+   "Bennett TD"
+  ],
+  "journal": "Critical Care",
+  "year": 2026,
+  "pub_date": "2026-10-31",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 48,345 children with community-acquired infection at 15 US PICUs, early hydrocortisone was associated in the development cohort with lower mortality when the Phoenix score was 4 or higher (aRR 0.72, 95% CI 0.65-0.80) and higher mortality when it was below 4 (aRR 1.90, 95% CI 1.66-2.16), a pattern replicated in the validation cohort.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06430-x"
+ },
+ {
+  "doi": "10.1186/s13054-026-06438-3",
+  "pmid": null,
+  "title": "Comparison of cefepime versus piperacillin-tazobactam or meropenem for risk for delirium and neurotoxicity among patients hospitalized for acute infection: two target trial emulation studies",
+  "authors": [
+   "Park S",
+   "McDougall V",
+   "Juang P",
+   "Hampton N",
+   "Kollef MH",
+   "Micek ST"
+  ],
+  "journal": "Critical Care",
+  "year": 2026,
+  "pub_date": "2026-11-09",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "In matched cohorts of adults hospitalized with acute infection, cefepime was not associated with more delirium or neurotoxicity than piperacillin-tazobactam (4,447 pairs; RR 0.99, 95% CI 0.80-1.22) or meropenem (1,262 pairs; RR 1.09, 95% CI 0.75-1.59).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06438-3"
+ },
+ {
+  "doi": "10.1186/s13054-026-06451-6",
+  "pmid": null,
+  "title": "Lung recruitability in ARDS: from recruited volume to functional response",
+  "authors": [
+   "Merola R",
+   "Cortes-Puentes G",
+   "Sharie SA",
+   "Al-Husinat L",
+   "Battaglini D",
+   "Marini JJ",
+   "Rocco PRM"
+  ],
+  "journal": "Critical Care",
+  "year": 2026,
+  "pub_date": "2026-11-06",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "The authors argue that recruitability should be judged by physiologic response (mechanics, gas exchange and hemodynamics), not by recruited volume alone, and propose the term \"recruitment futility\".",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06451-6"
+ },
+ {
   "doi": "10.1186/s13054-026-06475-y",
   "pmid": "43099714",
   "title": "Venoarterial extracorporeal membrane oxygenation provides flow, not afterload: reframing left ventricular afterload during peripheral VA ECMO.",
@@ -147259,7 +148253,8 @@
   "take": "PubMed carries no abstract for this letter, so no findings can be summarised. The title states the argument that VA ECMO provides flow, not afterload, and reframes left ventricular afterload during peripheral VA ECMO.",
   "impact": "not assessable; no abstract",
   "digests": [
-   "2026-W48"
+   "2026-W48",
+   "2026-12"
   ],
   "first_seen": "2026-11-29",
   "source": "weekly",
@@ -151394,6 +152389,59 @@
   "url": "https://link.springer.com/article/10.1186/s40635-026-00880-x"
  },
  {
+  "doi": "10.1186/s40635-026-00984-4",
+  "pmid": "42955503",
+  "title": "Adjunctive therapeutic plasma exchange as rescue therapy in septic shock due to streptococcal infection: a multicentric retrospective cohort study",
+  "authors": [
+   "Ruwisch J",
+   "Buhlmann A",
+   "Wild L",
+   "Wendel-Garcia PD",
+   "Pape T",
+   "Hofmaenner DA",
+   "Putensen C",
+   "Kruse P",
+   "Holtgrave GH",
+   "Schenk H",
+   "Bode C",
+   "David S",
+   "Stahl K",
+   "Seeliger B",
+   "the Bonn-Hannover-Zurich ARDS (BonHanZA) Study Group",
+   "Hoeper MM",
+   "Peukert K",
+   "Feuerborn C",
+   "Schirmer F",
+   "Sauer A",
+   "Mueller M",
+   "Schuepbach R",
+   "Kleinert EM",
+   "Erlebach R",
+   "Andermatt R"
+  ],
+  "journal": "Intensive Care Medicine Experimental",
+  "year": 2026,
+  "pub_date": "2026-10-28",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "In 149 adults with streptococcal septic shock, plasma exchange (31 patients) was associated with lower 90-day hospital mortality after SOFA adjustment (aHR 0.67, 95% CI 0.5-0.9), although crude mortality was similar (29.0% vs 27.1%).",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1186/s40635-026-00984-4"
+ },
+ {
   "doi": "10.1186/s41479-026-00198-y",
   "pmid": null,
   "title": "The heterogeneous treatment effect of adjuvant therapy with corticosteroids in patients with Community-Acquired Pneumonia: a review",
@@ -152538,14 +153586,14 @@
   "section": "Neurocritical Care",
   "subtopic": null,
   "tags": [
-   "borderline",
-   "section-inferred"
+   "borderline"
   ],
-  "take": "",
+  "take": "Among 95 patients with post-arrest super-refractory status epilepticus and no unfavorable prognostic indicators, ketamine plus perampanel (n=43) was associated with more status resolution than other regimens (n=41; 84% vs 49%; OR 5.4, 95% CI 1.9-14.9) and lower 6-month mortality (52% vs 74%), with more reversible cholestatic liver injury (77% vs 27%).",
   "impact": null,
   "digests": [
    "2026-W41",
-   "2026-W45"
+   "2026-W45",
+   "2026-12"
   ],
   "first_seen": "2026-10-11",
   "source": "weekly",
@@ -162005,6 +163053,43 @@
   "url": "https://journals.lww.com/pccmjournal/Abstract/2023/03000/Endothelial_and_Glycocalyx_Biomarkers_in_Children.5.aspx"
  },
  {
+  "doi": "10.3389/fimmu.2026.1935801",
+  "pmid": "42991521",
+  "title": "Norepinephrine in septic shock: catecholamine burden, immunometabolic reprogramming, and precision vasopressor therapy",
+  "authors": [
+   "Yan X",
+   "Li M",
+   "Yan C",
+   "Dang Y",
+   "Lv Y",
+   "Li T",
+   "Zhang J",
+   "Wu Y",
+   "Ma L"
+  ],
+  "journal": "Frontiers in Immunology",
+  "year": 2026,
+  "pub_date": "2026-10-22",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "The review describes immune and metabolic effects of norepinephrine in septic shock beyond vasoconstriction and notes that links to outcome are strongly confounded by shock severity.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1935801/full"
+ },
+ {
   "doi": "10.3389/fmed.2020.559789",
   "pmid": null,
   "title": "Intensive Care Unit-Acquired Weakness: A Review of Recent Progress With a Look Toward the Future",
@@ -162627,6 +163712,41 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.frontiersin.org/articles/10.3389/fmed.2026.1846773/full"
+ },
+ {
+  "doi": "10.3389/fmed.2026.1937424",
+  "pmid": "42996897",
+  "title": "Beyond flow: a ventricular-load framework for VA-ECMO in cardiogenic shock",
+  "authors": [
+   "Attou R",
+   "Redant S",
+   "Boutrika I",
+   "Mansour S",
+   "El Mallouli M",
+   "Al Kai L",
+   "Jaafari A"
+  ],
+  "journal": "Frontiers in Medicine",
+  "year": 2026,
+  "pub_date": "2026-10-23",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "The authors frame peripheral VA-ECMO as a ventricular-loading problem as well as a flow problem, and as a time-limited bridge that calls for serial left ventricular assessment.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.frontiersin.org/articles/10.3389/fmed.2026.1937424/full"
  },
  {
   "doi": "10.3389/fmed.2026.1980813",
@@ -163779,6 +164899,38 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/37214459/"
  },
  {
+  "doi": "10.3389/fphar.2026.1962609",
+  "pmid": "42953468",
+  "title": "Corticosteroids in septic shock: mechanisms, heterogeneous treatment effects, and trajectory-guided precision pharmacotherapy",
+  "authors": [
+   "Jia Z",
+   "Zhao X",
+   "Liu X",
+   "Li X"
+  ],
+  "journal": "Frontiers in Pharmacology",
+  "year": 2026,
+  "pub_date": "2026-10-14",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "Corticosteroids speed shock reversal in septic shock, but the mortality effect depends on regimen and population, and no test, endotype or trajectory is yet validated for selecting patients.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1962609/full"
+ },
+ {
   "doi": "10.3389/fphys.2021.774025",
   "pmid": null,
   "title": "Unsuccessful and Successful Clinical Trials in Acute Respiratory Distress Syndrome: Addressing Physiology-Based Gaps",
@@ -164206,6 +165358,38 @@
   "oa": true,
   "has_abstract": false,
   "url": "https://www.mdpi.com/2076-3425/11/4/511"
+ },
+ {
+  "doi": "10.3390/cells15222080",
+  "pmid": "43082739",
+  "title": "Stroke-Heart Syndrome: Mechanisms, Clinical Phenotypes, and Therapeutic Opportunities",
+  "authors": [
+   "Ge C",
+   "Gao M",
+   "Huang P",
+   "Zhu Y"
+  ],
+  "journal": "Cells",
+  "year": 2026,
+  "pub_date": "2026-11-14",
+  "pub_types": [
+   "journal-article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "New or worsening cardiac dysfunction within 30 days of stroke occurred in 11.8% of patients in the VISTA trials archive, and no specific therapy has been proven.",
+  "impact": null,
+  "digests": [
+   "2026-12"
+  ],
+  "first_seen": "2026-12-17",
+  "source": "monthly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.mdpi.com/2073-4409/15/22/2080"
  },
  {
   "doi": "10.3390/children10071138",

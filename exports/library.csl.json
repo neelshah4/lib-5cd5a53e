@@ -11265,6 +11265,93 @@
   "keyword": "Misc; 2026-11"
  },
  {
+  "id": "10.1001/jamanetworkopen.2026.44496",
+  "type": "article-journal",
+  "title": "Clinician Acceptance of Large Language Model-Generated Discharge Summaries",
+  "author": [
+   {
+    "family": "Goldsmith K"
+   },
+   {
+    "family": "Arribas M"
+   },
+   {
+    "family": "Damirova F"
+   },
+   {
+    "family": "Mukhaiber M"
+   },
+   {
+    "family": "Kuganesan G"
+   },
+   {
+    "family": "Srisakthivel S"
+   },
+   {
+    "family": "Shaffee S"
+   },
+   {
+    "family": "Momtazian H"
+   },
+   {
+    "family": "Oldfield C"
+   },
+   {
+    "family": "Beleutz D"
+   },
+   {
+    "family": "Mohamud A"
+   },
+   {
+    "family": "Suri M"
+   },
+   {
+    "family": "Nadeem A"
+   },
+   {
+    "family": "Loake VIP"
+   },
+   {
+    "family": "Carenzo C"
+   },
+   {
+    "family": "Atkins B"
+   },
+   {
+    "family": "Ko I"
+   },
+   {
+    "family": "Chong HL"
+   },
+   {
+    "family": "Raja A"
+   },
+   {
+    "family": "Glampson B"
+   },
+   {
+    "family": "Flott K"
+   },
+   {
+    "family": "Orchard T"
+   },
+   {
+    "family": "Mayer E"
+   }
+  ],
+  "container-title": "JAMA Network Open",
+  "DOI": "10.1001/jamanetworkopen.2026.44496",
+  "URL": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856756",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-12"
+ },
+ {
   "id": "10.1001/jamanetworkopen.2026.6127",
   "type": "article-journal",
   "title": "Weighing Up Pediatric Extracorporeal Membrane Oxygenation Candidacy",
@@ -64826,6 +64913,54 @@
   "keyword": "Respiratory/ARDS; 2026-11"
  },
  {
+  "id": "10.1007/s00134-026-08602-3",
+  "type": "article-journal",
+  "title": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials",
+  "author": [
+   {
+    "family": "Kitisin N"
+   },
+   {
+    "family": "Walker HGM"
+   },
+   {
+    "family": "Jung B"
+   },
+   {
+    "family": "Jaber S"
+   },
+   {
+    "family": "Mouncey P"
+   },
+   {
+    "family": "Ke L"
+   },
+   {
+    "family": "Raykateeraroj N"
+   },
+   {
+    "family": "Hikasa Y"
+   },
+   {
+    "family": "Caroli A"
+   },
+   {
+    "family": "Serpa Neto A"
+   }
+  ],
+  "container-title": "Intensive Care Medicine",
+  "DOI": "10.1007/s00134-026-08602-3",
+  "URL": "https://link.springer.com/article/10.1007/s00134-026-08602-3",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-12"
+ },
+ {
   "id": "10.1007/s00134-026-08610-3",
   "type": "article-journal",
   "title": "ARDS at 60: beyond lung protection to lung repair",
@@ -74301,6 +74436,30 @@
   "keyword": "Neurocritical Care; 2026-W34; borderline; section-inferred"
  },
  {
+  "id": "10.1007/s12028-026-02632-x",
+  "type": "article-journal",
+  "title": "Continuous 3% Saline Infusion Combined with 7.5% Hypertonic Saline Bolus is Associated with Lower Mortality in Patients with Severe Brain Injury: A Single-Center Retrospective Cohort Study",
+  "author": [
+   {
+    "family": "Choi HW"
+   },
+   {
+    "family": "Ryu JA"
+   }
+  ],
+  "container-title": "Neurocritical Care",
+  "DOI": "10.1007/s12028-026-02632-x",
+  "URL": "https://link.springer.com/article/10.1007/s12028-026-02632-x",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-12"
+ },
+ {
   "id": "10.1007/s12028-026-02633-w",
   "type": "article-journal",
   "title": "Artificial Intelligence for Early Prediction of Intracranial Hypertension: From Single-Centre Development to Multicentre Validation",
@@ -74790,7 +74949,7 @@
     ]
    ]
   },
-  "keyword": "Neurocritical Care; 2026-W46"
+  "keyword": "Neurocritical Care; 2026-W46; 2026-12"
  },
  {
   "id": "10.1007/s12028-026-02702-0",
@@ -74817,7 +74976,7 @@
     ]
    ]
   },
-  "keyword": "Neurocritical Care; 2026-W46"
+  "keyword": "Neurocritical Care; 2026-W46; 2026-12"
  },
  {
   "id": "10.1007/s12028-026-02703-z",
@@ -77545,6 +77704,48 @@
   "keyword": "Shock & Sepsis; hemodynamics; 2026-03"
  },
  {
+  "id": "10.1016/j.accpm.2026.102005",
+  "type": "article-journal",
+  "title": "An absent or weak cough doubles the odds of extubation failure after acute brain injury: an updated systematic review and Bayesian meta-analysis",
+  "author": [
+   {
+    "family": "Badenes R"
+   },
+   {
+    "family": "Cots A"
+   },
+   {
+    "family": "Iannuzzi F"
+   },
+   {
+    "family": "Ramírez-Esteban J"
+   },
+   {
+    "family": "Ruiz-Pacheco A"
+   },
+   {
+    "family": "Sarrió E"
+   },
+   {
+    "family": "Romero-García N"
+   },
+   {
+    "family": "Robba C"
+   }
+  ],
+  "container-title": "Anaesthesia Critical Care & Pain Medicine",
+  "DOI": "10.1016/j.accpm.2026.102005",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2352556826002638",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
   "id": "10.1016/j.aicoj.2025.100003",
   "type": "article-journal",
   "title": "The invasive and non-invasive monitoring of inspiratory effort and drive during assisted mechanical ventilation",
@@ -77844,6 +78045,117 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-10"
+ },
+ {
+  "id": "10.1016/j.aicoj.2026.100200",
+  "type": "article-journal",
+  "title": "Impact of ventilation strategy during the transition phase of ARDS: Synchronized vs. non-synchronized pressure-regulated vs. volume-controlled mode - A randomized crossover study",
+  "author": [
+   {
+    "family": "Taillantou-Candau M"
+   },
+   {
+    "family": "Vuillermoz A"
+   },
+   {
+    "family": "Pavlovsky B"
+   },
+   {
+    "family": "Lefranc M"
+   },
+   {
+    "family": "Yvin E"
+   },
+   {
+    "family": "Lesimple A"
+   },
+   {
+    "family": "Mercat A"
+   },
+   {
+    "family": "Richard JC"
+   },
+   {
+    "family": "Beloncle FM"
+   }
+  ],
+  "container-title": "Annals of Intensive Care",
+  "DOI": "10.1016/j.aicoj.2026.100200",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002359",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
+  "id": "10.1016/j.aicoj.2026.100203",
+  "type": "article-journal",
+  "title": "Patient–ventilator asynchrony burden, phenotypes, and clinical outcomes in critically ill adults: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "He L"
+   },
+   {
+    "family": "Liu Y"
+   },
+   {
+    "family": "Jia S"
+   },
+   {
+    "family": "Zhang X"
+   },
+   {
+    "family": "Li Y"
+   }
+  ],
+  "container-title": "Annals of Intensive Care",
+  "DOI": "10.1016/j.aicoj.2026.100203",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002384",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
+  "id": "10.1016/j.aicoj.2026.100208",
+  "type": "article-journal",
+  "title": "Bolus epinephrine for acute hypotension in critically ill children: a randomized dose-effect trial",
+  "author": [
+   {
+    "family": "Ross CE"
+   },
+   {
+    "family": "Asaro LA"
+   },
+   {
+    "family": "Wypij D"
+   },
+   {
+    "family": "Donnino MW"
+   },
+   {
+    "family": "Kleinman ME"
+   }
+  ],
+  "container-title": "Annals of Intensive Care",
+  "DOI": "10.1016/j.aicoj.2026.100208",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2110582026002438",
+  "issued": {
+   "date-parts": [
+    [
+     2027
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
  },
  {
   "id": "10.1016/j.ajem.2021.05.007",
@@ -78492,6 +78804,57 @@
    ]
   },
   "keyword": "ECMO; VV; 2021-04"
+ },
+ {
+  "id": "10.1016/j.amjsurg.2026.117255",
+  "type": "article-journal",
+  "title": "High utilization of early tracheostomy is associated with shortened ICU length-of-stay but not improved outcomes in pediatric TBI: A TQIP analysis",
+  "author": [
+   {
+    "family": "Tang-Tan A"
+   },
+   {
+    "family": "Bent CI"
+   },
+   {
+    "family": "Nekooei N"
+   },
+   {
+    "family": "Lin M"
+   },
+   {
+    "family": "Daggupati S"
+   },
+   {
+    "family": "Wong M"
+   },
+   {
+    "family": "Siletz AE"
+   },
+   {
+    "family": "Matsushima K"
+   },
+   {
+    "family": "Inaba K"
+   },
+   {
+    "family": "Poblete RA"
+   },
+   {
+    "family": "Martin MJ"
+   }
+  ],
+  "container-title": "American Journal of Surgery",
+  "DOI": "10.1016/j.amjsurg.2026.117255",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S000296102600440X",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-12"
  },
  {
   "id": "10.1016/j.anai.2025.04.005",
@@ -97169,6 +97532,63 @@
   "keyword": "Neurocritical Care; 2026-W45"
  },
  {
+  "id": "10.1016/j.resplu.2026.101538",
+  "type": "article-journal",
+  "title": "Intra-arrest blood pressure monitoring during paediatric in-hospital cardiac arrest: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Gray J"
+   },
+   {
+    "family": "Christoff A"
+   },
+   {
+    "family": "Nuthall G"
+   },
+   {
+    "family": "Frazier M"
+   },
+   {
+    "family": "Sahai A"
+   },
+   {
+    "family": "Loeb D"
+   },
+   {
+    "family": "Carlisle MA"
+   },
+   {
+    "family": "Acworth J"
+   },
+   {
+    "family": "Rossano J"
+   },
+   {
+    "family": "Topjian A"
+   },
+   {
+    "family": "Cunningham J"
+   },
+   {
+    "family": "Morrison LJ"
+   },
+   {
+    "family": "Scholefield BR"
+   }
+  ],
+  "container-title": "Resuscitation Plus",
+  "DOI": "10.1016/j.resplu.2026.101538",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2666520426003243",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-12"
+ },
+ {
   "id": "10.1016/j.resuscitation.2005.08.011",
   "type": "article-journal",
   "title": "Characteristics and outcome of false cardiac arrests in hospital",
@@ -101333,7 +101753,7 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-W46"
+  "keyword": "Cardiac CC; 2026-W46; 2026-12"
  },
  {
   "id": "10.1016/j.resuscitation.2026.111390",
@@ -105179,6 +105599,16 @@
    ]
   },
   "keyword": "Misc; other; 2022-04"
+ },
+ {
+  "id": "10.1016/s2213-2600%2826%2900347-4",
+  "type": "article-journal",
+  "title": "Ringer's lactate versus saline in the fluids in septic shock (FISSH) trial: a multicentre, blinded, parallel-group, randomised controlled trial",
+  "author": [],
+  "container-title": "The Lancet Respiratory Medicine",
+  "DOI": "10.1016/s2213-2600%2826%2900347-4",
+  "URL": "",
+  "keyword": "Shock & Sepsis; 2026-12"
  },
  {
   "id": "10.1016/s2213-2600(20)30470-7",
@@ -111300,7 +111730,7 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-W45"
+  "keyword": "Cardiac CC; 2026-W45; 2026-12"
  },
  {
   "id": "10.1021/acs.analchem.8b04313.s001",
@@ -116695,6 +117125,39 @@
    ]
   },
   "keyword": "Misc; QI-informatics-AI; 2026-01"
+ },
+ {
+  "id": "10.1056/aip2600957",
+  "type": "article-journal",
+  "title": "Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce",
+  "author": [
+   {
+    "family": "Zeltzer D"
+   },
+   {
+    "family": "Tam T"
+   },
+   {
+    "family": "Bhattacharya B"
+   },
+   {
+    "family": "Udalova V"
+   },
+   {
+    "family": "Polyakova M"
+   }
+  ],
+  "container-title": "NEJM AI",
+  "DOI": "10.1056/aip2600957",
+  "URL": "https://ai.nejm.org/doi/10.1056/AIp2600957",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-12"
  },
  {
   "id": "10.1056/evidoa2100010",
@@ -130931,7 +131394,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W49; borderline; section-inferred"
+  "keyword": "ECMO; 2026-W49; 2026-12; borderline"
  },
  {
   "id": "10.1056/nejmoa2603406",
@@ -131490,6 +131953,30 @@
    ]
   },
   "keyword": "Misc; other; 2025-02"
+ },
+ {
+  "id": "10.1056/nejmra2601172",
+  "type": "article-journal",
+  "title": "Acute Respiratory Distress Syndrome",
+  "author": [
+   {
+    "family": "Calfee CS"
+   },
+   {
+    "family": "McAuley DF"
+   }
+  ],
+  "container-title": "New England Journal of Medicine",
+  "DOI": "10.1056/nejmra2601172",
+  "URL": "http://www.nejm.org/doi/10.1056/NEJMra2601172",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
  },
  {
   "id": "10.1067/j.cpsurg.2013.08.008",
@@ -134677,7 +135164,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W47; borderline; section-inferred"
+  "keyword": "Respiratory/ARDS; 2026-W47; 2026-12; borderline"
  },
  {
   "id": "10.1093/ajrccm/aamag642",
@@ -136487,6 +136974,42 @@
   "keyword": "ECMO; 2026-11"
  },
  {
+  "id": "10.1093/ehjacc/zuag142",
+  "type": "article-journal",
+  "title": "Mechanical ventilation strategies and monitoring in patients with right ventricular failure",
+  "author": [
+   {
+    "family": "Miller PE"
+   },
+   {
+    "family": "Mantini D"
+   },
+   {
+    "family": "Grubb CS"
+   },
+   {
+    "family": "Hardin EA"
+   },
+   {
+    "family": "Thibodeau JT"
+   },
+   {
+    "family": "Hall EJ"
+   }
+  ],
+  "container-title": "European Heart Journal: Acute Cardiovascular Care",
+  "DOI": "10.1093/ehjacc/zuag142",
+  "URL": "https://academic.oup.com/ehjacc/article/15/11/875/9055734",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
   "id": "10.1093/ehjopen/oeaf103",
   "type": "article-journal",
   "title": "Left ventricular unloading in patients with cardiogenic shock treated with veno-arterial extracorporeal membrane oxygenation.",
@@ -136959,6 +137482,51 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-W42"
+ },
+ {
+  "id": "10.1093/eurheartj/ehag785.2046",
+  "type": "article-journal",
+  "title": "Gradual vs abrupt discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Machado M"
+   },
+   {
+    "family": "Galeano VAG"
+   },
+   {
+    "family": "Silva RP"
+   },
+   {
+    "family": "Moraes GC"
+   },
+   {
+    "family": "Soares GL"
+   },
+   {
+    "family": "Jorge BSF"
+   },
+   {
+    "family": "Fatima SR"
+   },
+   {
+    "family": "Mehdi SMH"
+   },
+   {
+    "family": "Gioli-Pereira L"
+   }
+  ],
+  "container-title": "European Heart Journal",
+  "DOI": "10.1093/eurheartj/ehag785.2046",
+  "URL": "https://academic.oup.com/eurheartj/article/doi/10.1093/eurheartj/ehag785.2046/8999447",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
  },
  {
   "id": "10.1093/eurheartj/ehv194",
@@ -149193,7 +149761,7 @@
     ]
    ]
   },
-  "keyword": "Shock & Sepsis; 2026-W34"
+  "keyword": "Shock & Sepsis; 2026-W34; 2026-12"
  },
  {
   "id": "10.1097/ccm.0000000000007284",
@@ -149787,7 +150355,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W45"
+  "keyword": "ECMO; 2026-W45; 2026-12"
  },
  {
   "id": "10.1097/ccm.0000000000007384",
@@ -150111,7 +150679,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W46"
+  "keyword": "Respiratory/ARDS; 2026-W46; 2026-12"
  },
  {
   "id": "10.1097/ccm.0000000000007438",
@@ -150165,7 +150733,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W46"
+  "keyword": "ECMO; 2026-W46; 2026-12"
  },
  {
   "id": "10.1097/ccm.0000000000007443",
@@ -150219,7 +150787,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W47"
+  "keyword": "Respiratory/ARDS; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/ccm.0000000000007445",
@@ -152760,7 +153328,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W45"
+  "keyword": "ECMO; 2026-W45; 2026-12"
  },
  {
   "id": "10.1097/mat.0000000000002710",
@@ -154470,7 +155038,40 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-W45"
+  "keyword": "Cardiac CC; 2026-W45; 2026-12"
+ },
+ {
+  "id": "10.1097/mat.0000000000002904",
+  "type": "article-journal",
+  "title": "Dynamic Early Postreperfusion Physiology Is Associated With Organ Recovery After Extracorporeal Cardiopulmonary Resuscitation",
+  "author": [
+   {
+    "family": "Gaisendrees C"
+   },
+   {
+    "family": "Jaeger D"
+   },
+   {
+    "family": "Djordjevic I"
+   },
+   {
+    "family": "Walter S"
+   },
+   {
+    "family": "Schlachtenberger G"
+   }
+  ],
+  "container-title": "ASAIO Journal",
+  "DOI": "10.1097/mat.0000000000002904",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002904",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-12"
  },
  {
   "id": "10.1097/mat.0000000000002905",
@@ -154497,7 +155098,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W46"
+  "keyword": "ECMO; 2026-W46; 2026-12"
  },
  {
   "id": "10.1097/mat.0000000000002907",
@@ -165200,7 +165801,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W49"
+  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W49; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004057",
@@ -165344,7 +165945,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W41"
+  "keyword": "Respiratory/ARDS; 2026-W41; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004063",
@@ -165503,7 +166104,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W45"
+  "keyword": "Respiratory/ARDS; 2026-W45; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004076",
@@ -165707,7 +166308,7 @@
     ]
    ]
   },
-  "keyword": "Cardiac CC; 2026-W45"
+  "keyword": "Cardiac CC; 2026-W45; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004095",
@@ -165734,7 +166335,7 @@
     ]
    ]
   },
-  "keyword": "Shock & Sepsis; 2026-W45"
+  "keyword": "Shock & Sepsis; 2026-W45; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004096",
@@ -165761,7 +166362,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W47"
+  "keyword": "Respiratory/ARDS; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004100",
@@ -165797,7 +166398,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W46; borderline; section-inferred"
+  "keyword": "Misc; 2026-W46; 2026-12; borderline"
  },
  {
   "id": "10.1097/pcc.0000000000004101",
@@ -165878,7 +166479,7 @@
     ]
    ]
   },
-  "keyword": "Shock & Sepsis; 2026-W46"
+  "keyword": "Shock & Sepsis; 2026-W46; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004108",
@@ -165905,7 +166506,7 @@
     ]
    ]
   },
-  "keyword": "Misc; 2026-W47"
+  "keyword": "Misc; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004110",
@@ -165932,7 +166533,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W47"
+  "keyword": "Respiratory/ARDS; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004112",
@@ -165986,7 +166587,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W47"
+  "keyword": "Respiratory/ARDS; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004116",
@@ -166013,7 +166614,7 @@
     ]
    ]
   },
-  "keyword": "Renal; 2026-W47"
+  "keyword": "Renal; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0000000000004121",
@@ -166067,7 +166668,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W47"
+  "keyword": "ECMO; 2026-W47; 2026-12"
  },
  {
   "id": "10.1097/pcc.0b013e3181b7fa1f",
@@ -173808,6 +174409,45 @@
   "keyword": "Misc; methods-stats; 2021-02"
  },
  {
+  "id": "10.1155/ccrp/7536067",
+  "type": "article-journal",
+  "title": "Impact of Proportional Assist Ventilation Versus Pressure Support Ventilation on Adult Liberation From Mechanical Ventilation: A Revised Systematic Review and Meta‐Analysis of RCTs",
+  "author": [
+   {
+    "family": "Raza MH"
+   },
+   {
+    "family": "Rehman OU"
+   },
+   {
+    "family": "Ali U"
+   },
+   {
+    "family": "Komel A"
+   },
+   {
+    "family": "Pratishruti"
+   },
+   {
+    "family": "Kashif TB"
+   },
+   {
+    "family": "Pandey A"
+   }
+  ],
+  "container-title": "Critical Care Research and Practice",
+  "DOI": "10.1155/ccrp/7536067",
+  "URL": "https://onlinelibrary.wiley.com/doi/10.1155/ccrp/7536067",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
   "id": "10.1159/000014005",
   "type": "article-journal",
   "title": "Epidemiology of Neonatal Acute Respiratory Disorders",
@@ -175100,6 +175740,81 @@
    ]
   },
   "keyword": "Misc; other; 2025-09"
+ },
+ {
+  "id": "10.1161/circinterventions.126.017625",
+  "type": "article-journal",
+  "title": "Hemodynamic Effects of Reducing LV Afterload With Impella or Intra-Aortic Balloon Counterpulsation During Veno-Arterial Extracorporeal Membrane Oxygenation in Cardiogenic Shock: HERACLES Trial",
+  "author": [
+   {
+    "family": "Ezad SM"
+   },
+   {
+    "family": "Panoulas VF"
+   },
+   {
+    "family": "Li Kam Wa ME"
+   },
+   {
+    "family": "Sinha A"
+   },
+   {
+    "family": "Rahman H"
+   },
+   {
+    "family": "Ryan M"
+   },
+   {
+    "family": "Bogerd M"
+   },
+   {
+    "family": "Morgan H"
+   },
+   {
+    "family": "Al-Khayatt B"
+   },
+   {
+    "family": "Poprijan L"
+   },
+   {
+    "family": "Rosenberg A"
+   },
+   {
+    "family": "De Silva K"
+   },
+   {
+    "family": "Meadows C"
+   },
+   {
+    "family": "Sherren P"
+   },
+   {
+    "family": "Ioannou N"
+   },
+   {
+    "family": "Akhtar W"
+   },
+   {
+    "family": "Camporota L"
+   },
+   {
+    "family": "Barrett NA"
+   },
+   {
+    "family": "Perera D"
+   }
+  ],
+  "container-title": "Circulation: Cardiovascular Interventions",
+  "DOI": "10.1161/circinterventions.126.017625",
+  "URL": "https://www.ahajournals.org/doi/10.1161/CIRCINTERVENTIONS.126.017625",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-12"
  },
  {
   "id": "10.1161/circulationaha.120.047643",
@@ -191041,6 +191756,69 @@
   "keyword": "Respiratory/ARDS; prone; 2023-12"
  },
  {
+  "id": "10.1177/02676591251365419",
+  "type": "article-journal",
+  "title": "Endobronchial valves for severe air leak in critically ill children with necrotizing pneumonia requiring extracorporeal membrane oxygenation",
+  "author": [
+   {
+    "family": "Katz AJ"
+   },
+   {
+    "family": "Patel BM"
+   },
+   {
+    "family": "Mazandi VM"
+   },
+   {
+    "family": "Grant LMC"
+   },
+   {
+    "family": "Corcoran A"
+   },
+   {
+    "family": "Phinizy P"
+   },
+   {
+    "family": "Daou AW"
+   },
+   {
+    "family": "Keim G"
+   },
+   {
+    "family": "Magee PM"
+   },
+   {
+    "family": "Allukian M"
+   },
+   {
+    "family": "Kilbaugh TJ"
+   },
+   {
+    "family": "Tran S"
+   },
+   {
+    "family": "Himebauch AS"
+   },
+   {
+    "family": "Piccione J"
+   },
+   {
+    "family": "Senthil K"
+   }
+  ],
+  "container-title": "Perfusion",
+  "DOI": "10.1177/02676591251365419",
+  "URL": "https://journals.sagepub.com/doi/10.1177/02676591251365419",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-12"
+ },
+ {
   "id": "10.1177/02676591251407292",
   "type": "article-journal",
   "title": "Extracorporeal membrane oxygenation in children with mediastinal masses from malignancy: A multicenter sub-analysis",
@@ -192696,6 +193474,27 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-07"
+ },
+ {
+  "id": "10.1177/19433654261444699",
+  "type": "article-journal",
+  "title": "Assessment of Respiratory Drive in the Mechanically Ventilated Patient",
+  "author": [
+   {
+    "family": "Piraino T"
+   }
+  ],
+  "container-title": "Respiratory Care",
+  "DOI": "10.1177/19433654261444699",
+  "URL": "https://journals.sagepub.com/doi/10.1177/19433654261444699",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
  },
  {
   "id": "10.1177/19433654261447873",
@@ -196097,6 +196896,63 @@
   "keyword": "Respiratory/ARDS; 2026-07"
  },
  {
+  "id": "10.1186/s12887-026-07936-7",
+  "type": "article-journal",
+  "title": "Balanced crystalloids versus normal saline in pediatric sepsis: an updated systematic review, meta-analysis, and trial sequential analysis of renal replacement therapy, hyperchloremia, acute kidney injury, and mortality outcomes",
+  "author": [
+   {
+    "family": "Khan A"
+   },
+   {
+    "family": "Sangtiani AK"
+   },
+   {
+    "family": "Soomro S"
+   },
+   {
+    "family": "Areesha F"
+   },
+   {
+    "family": "Khan A"
+   },
+   {
+    "family": "Shah HH"
+   },
+   {
+    "family": "Mubeen M"
+   },
+   {
+    "family": "Wahab L"
+   },
+   {
+    "family": "Kumar S"
+   },
+   {
+    "family": "Afzal R"
+   },
+   {
+    "family": "Farrukh Y"
+   },
+   {
+    "family": "Farrukh Z"
+   },
+   {
+    "family": "Poudel S"
+   }
+  ],
+  "container-title": "BMC Pediatrics",
+  "DOI": "10.1186/s12887-026-07936-7",
+  "URL": "https://link.springer.com/article/10.1186/s12887-026-07936-7",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
+ },
+ {
   "id": "10.1186/s12890-021-01479-6",
   "type": "article-journal",
   "title": "The role of extracorporeal membrane oxygenation in critically ill patients with COVID-19: a narrative review",
@@ -196375,6 +197231,75 @@
    ]
   },
   "keyword": "Misc; methods-stats; 2024-11"
+ },
+ {
+  "id": "10.1186/s12890-026-04596-2",
+  "type": "article-journal",
+  "title": "Impact of rapid pathogen detection in ICU patients with suspected pneumonia on antimicrobial therapy: randomized, controlled open-label feasibility trial (IRISPAT-1)",
+  "author": [
+   {
+    "family": "Lai CK"
+   },
+   {
+    "family": "Lee ALH"
+   },
+   {
+    "family": "Lui GCY"
+   },
+   {
+    "family": "Zhang JZ"
+   },
+   {
+    "family": "Leung E"
+   },
+   {
+    "family": "Wong A"
+   },
+   {
+    "family": "Leung P"
+   },
+   {
+    "family": "Choi G"
+   },
+   {
+    "family": "Ho E"
+   },
+   {
+    "family": "Ng D"
+   },
+   {
+    "family": "Wong WT"
+   },
+   {
+    "family": "Yip YY"
+   },
+   {
+    "family": "Siu B"
+   },
+   {
+    "family": "Li K"
+   },
+   {
+    "family": "Ho KM"
+   },
+   {
+    "family": "Chow VC"
+   },
+   {
+    "family": "Ling L"
+   }
+  ],
+  "container-title": "BMC Pulmonary Medicine",
+  "DOI": "10.1186/s12890-026-04596-2",
+  "URL": "https://link.springer.com/article/10.1186/s12890-026-04596-2",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
  },
  {
   "id": "10.1186/s12911-022-01970-y",
@@ -239056,6 +239981,57 @@
   "keyword": "Respiratory/ARDS; 2026-W33"
  },
  {
+  "id": "10.1186/s13054-026-06249-6",
+  "type": "article-journal",
+  "title": "Decision volume and temporal workload structure as dissociable correlates of fatigue and mood in intensive care physicians: a real-time observational study",
+  "author": [
+   {
+    "family": "Hieber F"
+   },
+   {
+    "family": "Schiessl L"
+   },
+   {
+    "family": "Herrmann A"
+   },
+   {
+    "family": "Kohl C"
+   },
+   {
+    "family": "Lux M"
+   },
+   {
+    "family": "Blecha S"
+   },
+   {
+    "family": "Lunz D"
+   },
+   {
+    "family": "Kieninger M"
+   },
+   {
+    "family": "Eissnert C"
+   },
+   {
+    "family": "Kees MG"
+   },
+   {
+    "family": "Leibold AL"
+   }
+  ],
+  "container-title": "Critical Care",
+  "DOI": "10.1186/s13054-026-06249-6",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06249-6",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-12"
+ },
+ {
   "id": "10.1186/s13054-026-06252-x",
   "type": "article-journal",
   "title": "AKI as a systemic syndrome and its impact on other organ systems",
@@ -239875,6 +240851,225 @@
   "keyword": "Neurocritical Care; 2026-W45"
  },
  {
+  "id": "10.1186/s13054-026-06421-y",
+  "type": "article-journal",
+  "title": "Extracorporeal cardiopulmonary resuscitation strategies for refractory out-of-hospital cardiac arrest",
+  "author": [
+   {
+    "family": "Soumagnac T"
+   },
+   {
+    "family": "Jouven X"
+   },
+   {
+    "family": "Lamhaut L"
+   },
+   {
+    "family": "Beganton F"
+   },
+   {
+    "family": "Raphalen JH"
+   },
+   {
+    "family": "Cholley B"
+   },
+   {
+    "family": "Combes A"
+   },
+   {
+    "family": "Mongardon N"
+   },
+   {
+    "family": "Sonneville R"
+   },
+   {
+    "family": "Dumas F"
+   },
+   {
+    "family": "Jost D"
+   },
+   {
+    "family": "Revaux F"
+   },
+   {
+    "family": "Agostinucci JM"
+   },
+   {
+    "family": "Empana JP"
+   },
+   {
+    "family": "Deye N"
+   },
+   {
+    "family": "Cariou A"
+   },
+   {
+    "family": "Bougouin W"
+   }
+  ],
+  "container-title": "Critical Care",
+  "DOI": "10.1186/s13054-026-06421-y",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06421-y",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-12"
+ },
+ {
+  "id": "10.1186/s13054-026-06430-x",
+  "type": "article-journal",
+  "title": "Enrichment using the Phoenix Sepsis Score in children: heterogeneous treatment effects in a hydrocortisone target trial emulation",
+  "author": [
+   {
+    "family": "Sanchez-Pinto LN"
+   },
+   {
+    "family": "Khemani RG"
+   },
+   {
+    "family": "Duong N"
+   },
+   {
+    "family": "Atreya MR"
+   },
+   {
+    "family": "Bembea MM"
+   },
+   {
+    "family": "Dewitt P"
+   },
+   {
+    "family": "Evans I"
+   },
+   {
+    "family": "Farris RWD"
+   },
+   {
+    "family": "Faustino EVS"
+   },
+   {
+    "family": "Geva A"
+   },
+   {
+    "family": "Hall M"
+   },
+   {
+    "family": "Horvat CM"
+   },
+   {
+    "family": "Rogerson C"
+   },
+   {
+    "family": "Russell S"
+   },
+   {
+    "family": "Shah S"
+   },
+   {
+    "family": "Watson RS"
+   },
+   {
+    "family": "Weiss SL"
+   },
+   {
+    "family": "Petito L"
+   },
+   {
+    "family": "Bennett TD"
+   }
+  ],
+  "container-title": "Critical Care",
+  "DOI": "10.1186/s13054-026-06430-x",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06430-x",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
+ },
+ {
+  "id": "10.1186/s13054-026-06438-3",
+  "type": "article-journal",
+  "title": "Comparison of cefepime versus piperacillin-tazobactam or meropenem for risk for delirium and neurotoxicity among patients hospitalized for acute infection: two target trial emulation studies",
+  "author": [
+   {
+    "family": "Park S"
+   },
+   {
+    "family": "McDougall V"
+   },
+   {
+    "family": "Juang P"
+   },
+   {
+    "family": "Hampton N"
+   },
+   {
+    "family": "Kollef MH"
+   },
+   {
+    "family": "Micek ST"
+   }
+  ],
+  "container-title": "Critical Care",
+  "DOI": "10.1186/s13054-026-06438-3",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06438-3",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-12"
+ },
+ {
+  "id": "10.1186/s13054-026-06451-6",
+  "type": "article-journal",
+  "title": "Lung recruitability in ARDS: from recruited volume to functional response",
+  "author": [
+   {
+    "family": "Merola R"
+   },
+   {
+    "family": "Cortes-Puentes G"
+   },
+   {
+    "family": "Sharie SA"
+   },
+   {
+    "family": "Al-Husinat L"
+   },
+   {
+    "family": "Battaglini D"
+   },
+   {
+    "family": "Marini JJ"
+   },
+   {
+    "family": "Rocco PRM"
+   }
+  ],
+  "container-title": "Critical Care",
+  "DOI": "10.1186/s13054-026-06451-6",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06451-6",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-12"
+ },
+ {
   "id": "10.1186/s13054-026-06475-y",
   "type": "article-journal",
   "title": "Venoarterial extracorporeal membrane oxygenation provides flow, not afterload: reframing left ventricular afterload during peripheral VA ECMO.",
@@ -239899,7 +241094,7 @@
     ]
    ]
   },
-  "keyword": "ECMO; 2026-W48"
+  "keyword": "ECMO; 2026-W48; 2026-12"
  },
  {
   "id": "10.1186/s13063-021-05618-6",
@@ -246477,6 +247672,99 @@
   "keyword": "Respiratory/ARDS; general; 2026-03"
  },
  {
+  "id": "10.1186/s40635-026-00984-4",
+  "type": "article-journal",
+  "title": "Adjunctive therapeutic plasma exchange as rescue therapy in septic shock due to streptococcal infection: a multicentric retrospective cohort study",
+  "author": [
+   {
+    "family": "Ruwisch J"
+   },
+   {
+    "family": "Buhlmann A"
+   },
+   {
+    "family": "Wild L"
+   },
+   {
+    "family": "Wendel-Garcia PD"
+   },
+   {
+    "family": "Pape T"
+   },
+   {
+    "family": "Hofmaenner DA"
+   },
+   {
+    "family": "Putensen C"
+   },
+   {
+    "family": "Kruse P"
+   },
+   {
+    "family": "Holtgrave GH"
+   },
+   {
+    "family": "Schenk H"
+   },
+   {
+    "family": "Bode C"
+   },
+   {
+    "family": "David S"
+   },
+   {
+    "family": "Stahl K"
+   },
+   {
+    "family": "Seeliger B"
+   },
+   {
+    "family": "the Bonn-Hannover-Zurich ARDS (BonHanZA) Study Group"
+   },
+   {
+    "family": "Hoeper MM"
+   },
+   {
+    "family": "Peukert K"
+   },
+   {
+    "family": "Feuerborn C"
+   },
+   {
+    "family": "Schirmer F"
+   },
+   {
+    "family": "Sauer A"
+   },
+   {
+    "family": "Mueller M"
+   },
+   {
+    "family": "Schuepbach R"
+   },
+   {
+    "family": "Kleinert EM"
+   },
+   {
+    "family": "Erlebach R"
+   },
+   {
+    "family": "Andermatt R"
+   }
+  ],
+  "container-title": "Intensive Care Medicine Experimental",
+  "DOI": "10.1186/s40635-026-00984-4",
+  "URL": "https://link.springer.com/article/10.1186/s40635-026-00984-4",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
+ },
+ {
   "id": "10.1186/s41479-026-00198-y",
   "type": "article-journal",
   "title": "The heterogeneous treatment effect of adjuvant therapy with corticosteroids in patients with Community-Acquired Pneumonia: a review",
@@ -247961,7 +249249,7 @@
     ]
    ]
   },
-  "keyword": "Neurocritical Care; 2026-W41; 2026-W45; borderline; section-inferred"
+  "keyword": "Neurocritical Care; 2026-W41; 2026-W45; 2026-12; borderline"
  },
  {
   "id": "10.1213/00000539-198003000-00019",
@@ -259296,6 +260584,51 @@
   "keyword": "Misc; other; 2023-01"
  },
  {
+  "id": "10.3389/fimmu.2026.1935801",
+  "type": "article-journal",
+  "title": "Norepinephrine in septic shock: catecholamine burden, immunometabolic reprogramming, and precision vasopressor therapy",
+  "author": [
+   {
+    "family": "Yan X"
+   },
+   {
+    "family": "Li M"
+   },
+   {
+    "family": "Yan C"
+   },
+   {
+    "family": "Dang Y"
+   },
+   {
+    "family": "Lv Y"
+   },
+   {
+    "family": "Li T"
+   },
+   {
+    "family": "Zhang J"
+   },
+   {
+    "family": "Wu Y"
+   },
+   {
+    "family": "Ma L"
+   }
+  ],
+  "container-title": "Frontiers in Immunology",
+  "DOI": "10.3389/fimmu.2026.1935801",
+  "URL": "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1935801/full",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
+ },
+ {
   "id": "10.3389/fmed.2020.559789",
   "type": "article-journal",
   "title": "Intensive Care Unit-Acquired Weakness: A Review of Recent Progress With a Look Toward the Future",
@@ -260126,6 +261459,45 @@
    ]
   },
   "keyword": "Cardiac CC; 2026-10"
+ },
+ {
+  "id": "10.3389/fmed.2026.1937424",
+  "type": "article-journal",
+  "title": "Beyond flow: a ventricular-load framework for VA-ECMO in cardiogenic shock",
+  "author": [
+   {
+    "family": "Attou R"
+   },
+   {
+    "family": "Redant S"
+   },
+   {
+    "family": "Boutrika I"
+   },
+   {
+    "family": "Mansour S"
+   },
+   {
+    "family": "El Mallouli M"
+   },
+   {
+    "family": "Al Kai L"
+   },
+   {
+    "family": "Jaafari A"
+   }
+  ],
+  "container-title": "Frontiers in Medicine",
+  "DOI": "10.3389/fmed.2026.1937424",
+  "URL": "https://www.frontiersin.org/articles/10.3389/fmed.2026.1937424/full",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-12"
  },
  {
   "id": "10.3389/fmed.2026.1980813",
@@ -261487,6 +262859,36 @@
   "keyword": "Respiratory/ARDS; PARDS; 2023-05"
  },
  {
+  "id": "10.3389/fphar.2026.1962609",
+  "type": "article-journal",
+  "title": "Corticosteroids in septic shock: mechanisms, heterogeneous treatment effects, and trajectory-guided precision pharmacotherapy",
+  "author": [
+   {
+    "family": "Jia Z"
+   },
+   {
+    "family": "Zhao X"
+   },
+   {
+    "family": "Liu X"
+   },
+   {
+    "family": "Li X"
+   }
+  ],
+  "container-title": "Frontiers in Pharmacology",
+  "DOI": "10.3389/fphar.2026.1962609",
+  "URL": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1962609/full",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-12"
+ },
+ {
   "id": "10.3389/fphys.2021.774025",
   "type": "article-journal",
   "title": "Unsuccessful and Successful Clinical Trials in Acute Respiratory Distress Syndrome: Addressing Physiology-Based Gaps",
@@ -261996,6 +263398,36 @@
    ]
   },
   "keyword": "Misc; other; 2021-04"
+ },
+ {
+  "id": "10.3390/cells15222080",
+  "type": "article-journal",
+  "title": "Stroke-Heart Syndrome: Mechanisms, Clinical Phenotypes, and Therapeutic Opportunities",
+  "author": [
+   {
+    "family": "Ge C"
+   },
+   {
+    "family": "Gao M"
+   },
+   {
+    "family": "Huang P"
+   },
+   {
+    "family": "Zhu Y"
+   }
+  ],
+  "container-title": "Cells",
+  "DOI": "10.3390/cells15222080",
+  "URL": "https://www.mdpi.com/2073-4409/15/22/2080",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-12"
  },
  {
   "id": "10.3390/children10071138",
