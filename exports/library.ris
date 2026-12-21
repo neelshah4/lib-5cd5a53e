@@ -23302,6 +23302,20 @@ KW  - 2026-W49
 ER  - 
 
 TY  - JOUR
+TI  - Machine learning-based early prediction of intraventricular hemorrhage in very preterm infants: a multicenter study.
+AU  - Bezerra de Araujo FG
+AU  - Silveira RC
+AU  - Dantas da Silva FS
+JO  - Eur J Pediatr
+PY  - 2026
+DO  - 10.1007/s00431-026-07697-6
+AN  - 43193710
+UR  - https://link.springer.com/article/10.1007/s00431-026-07697-6
+KW  - Neurocritical Care
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.
 AU  - Kesavan P
 AU  - Sundaram V
@@ -30150,6 +30164,20 @@ KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
+TI  - Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.
+AU  - Waskowski J
+AU  - Nilius H
+AU  - Studt JD
+JO  - Chest
+PY  - 2026
+DO  - 10.1016/j.chest.2026.12.014
+AN  - 43205579
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0012369226072107
+KW  - Misc
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Effects of Prone Position in Patients With COVID-19 Treated With Extracorporeal Membrane Oxygenation
 AU  - García-de-Acilu, Marina
 AU  - Pacheco, Andrés
@@ -34005,6 +34033,34 @@ KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
+TI  - Longitudinal respiratory trajectories in patients with ARDS undergoing prone positioning during venovenous extracorporeal membrane oxygenation: A time-aligned observational cohort study.
+AU  - Goudy P
+AU  - Conil JM
+AU  - Minville V
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155852
+AN  - 43186550
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004302
+KW  - ECMO
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Graded kidney status at 48 h after early creatinine-defined acute kidney injury and subsequent mortality: A multicohort study.
+AU  - Zhu Y
+AU  - Zhou M
+AU  - Sun G.
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155857
+AN  - 43186551
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004351
+KW  - Renal
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.
 AU  - Wisupakarn W
 AU  - Sutherasan Y
@@ -34016,6 +34072,34 @@ AN  - 43166260
 UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004363
 KW  - Shock & Sepsis
 KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study.
+AU  - Cho HJ
+AU  - Yu H
+AU  - Kang M
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155862
+AN  - 43211614
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004405
+KW  - Misc
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study.
+AU  - Dai Z
+AU  - Jiang Y
+AU  - Han Z
+JO  - J Crit Care
+PY  - 2026
+DO  - 10.1016/j.jcrc.2026.155864
+AN  - 43211616
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0883944126004429
+KW  - Renal
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -37056,6 +37140,87 @@ KW  - section-inferred
 ER  - 
 
 TY  - JOUR
+TI  - Cardiac Arrest and Acute Circulatory Collapse in Patients Supported With Durable Left Ventricular Assist Devices: Insights From the FDA MAUDE Database.
+AU  - Haskiah F
+AU  - Hamza S
+AU  - Yassin M
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111429
+AN  - 43192623
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024767
+KW  - Cardiac CC
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Withdrawal of life-sustaining therapy as a mediator of illness severity and mortality after cardiac arrest.
+AU  - Tam J
+AU  - Ratay C
+AU  - Coppler PJ
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111430
+AN  - 43192624
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024779
+KW  - Neurocritical Care
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.
+AU  - Rahim R
+AU  - Dankiewicz J
+AU  - Nielsen N
+AU  - Ljungquist O
+AU  - Wise MP
+AU  - Keeble TR
+AU  - Jakobsen JC
+AU  - Haenggi M
+AU  - Cariou A
+AU  - Levin H
+AU  - Friberg H
+AU  - Thomas M
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111432
+AN  - 43192622
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024792
+KW  - Cardiac CC
+KW  - 2026-W51
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
+TI  - Etiology-specific prognostic performance of rCAST for neurological outcomes in pediatric patients with post-cardiac arrest syndrome: a nationwide Japanese registry study.
+AU  - Minami S
+AU  - Toida C
+AU  - Abe T
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111439
+AN  - 43205814
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S030095722602486X
+KW  - Neurocritical Care
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.
+AU  - Senboyejo TA
+AU  - Hershey MA
+AU  - Bender D
+JO  - Resuscitation
+PY  - 2026
+DO  - 10.1016/j.resuscitation.2026.111440
+AN  - 43205813
+UR  - https://linkinghub.elsevier.com/retrieve/pii/S0300957226024871
+KW  - Cardiac CC
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Electrical impedance tomography: A compass for the safe route to optimal PEEP
 AU  - Sella, Nicolò
 AU  - Pettenuzzo, Tommaso
@@ -37759,6 +37924,7 @@ AN  - 42956771
 KW  - Respiratory/ARDS
 KW  - 2026-W45
 KW  - 2026-W50
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -48542,6 +48708,26 @@ KW  - 2026-W48
 ER  - 
 
 TY  - JOUR
+TI  - Accuracy of SpO2:FiO2 Classification and Asymmetric Overclassification Driven by Hyperoxemia Under the New Global Definition of ARDS.
+AU  - Kwon S
+AU  - Giovannucci E
+AU  - Cole D
+AU  - Bovik A
+AU  - Legrand M
+AU  - Cannesson M
+AU  - Kim S
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag652
+AN  - 43207332
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag652/9259978
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.
 AU  - Smit JM
 AU  - Krijthe JH
@@ -48581,6 +48767,34 @@ AN  - 43167983
 UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag668/9214385
 KW  - Respiratory/ARDS
 KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.
+AU  - Ho JC
+AU  - Rudd KE
+AU  - Angus DC
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag680
+AN  - 43209816
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag680/9260654
+KW  - Shock & Sepsis
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Ventilator adjustments during VV-ECMO initiation and their association with mortality in ARDS.
+AU  - Felber J
+AU  - von Wedel D
+AU  - Ramezani P
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag681
+AN  - 43212754
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag681/9261394
+KW  - ECMO
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -48674,6 +48888,20 @@ AN  - 43074417
 UR  - https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag369/9117727
 KW  - Respiratory/ARDS
 KW  - 2026-W48
+ER  - 
+
+TY  - JOUR
+TI  - Consensus Recommendations on Home Ventilation Transition and Weaning in Bronchopulmonary Dysplasia, Results from a Delphi Survey.
+AU  - Bansal M
+AU  - Kaslow JA
+AU  - Lai K
+JO  - Ann Am Thorac Soc
+PY  - 2026
+DO  - 10.1093/annalsats/aaoag377
+AN  - 43199776
+UR  - https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag377/9258407
+KW  - Misc
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -51866,6 +52094,20 @@ KW  - 2026-W50
 ER  - 
 
 TY  - JOUR
+TI  - Endothelial Glycocalyx Degradation and Inflammation in Children With Congenital Heart Disease Undergoing Cardiac Surgery.
+AU  - Veraldi N
+AU  - Wacker J
+AU  - Vivès RR
+JO  - Crit Care Explor
+PY  - 2026
+DO  - 10.1097/cce.0000000000001533
+AN  - 43197660
+UR  - https://www.ovid.com/10.1097/CCE.0000000000001533
+KW  - Cardiac CC
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Surviving Sepsis Campaign
 JO  - Critical Care Medicine
 PY  - 2014
@@ -54995,6 +55237,33 @@ KW  - 2026-W45
 ER  - 
 
 TY  - JOUR
+TI  - Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.
+AU  - Yang N
+AU  - Files DC
+AU  - Russell DW
+AU  - Chapple AG
+AU  - Barragan AB
+AU  - Henderson PT
+AU  - Gibbs KW
+AU  - Eklund M
+AU  - Esserman L
+AU  - Liu KD
+AU  - Matthay MA
+AU  - Calfee CS
+AU  - Alipanah-Lechner N
+AU  - I-SPY COVID Network
+JO  - Crit Care Med
+PY  - 2026
+DO  - 10.1097/ccm.0000000000007432
+AN  - 43196754
+UR  - https://www.ovid.com/10.1097/CCM.0000000000007432
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Normocapnia Versus Mild Hypercapnia During Lung Protective Ventilation in Acute Respiratory Distress Syndrome: A Target Trial Emulation.
 AU  - Giannakoulis VG
 AU  - Papoutsi E
@@ -57085,6 +57354,20 @@ KW  - 2026-W47
 ER  - 
 
 TY  - JOUR
+TI  - ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.
+AU  - Powell EK
+AU  - O'Neil E
+AU  - Sams V
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002936
+AN  - 43191192
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002936
+KW  - ECMO
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Acute Right Ventricular Hemodynamic Changes After Impella 5.5 in Cardiogenic Shock and Association With Clinical Outcomes.
 AU  - Daso G
 AU  - Gupta P
@@ -57110,6 +57393,34 @@ AN  - 43171523
 UR  - https://www.ovid.com/10.1097/MAT.0000000000002943
 KW  - Renal
 KW  - 2026-W50
+ER  - 
+
+TY  - JOUR
+TI  - Influence of Patient Demographics on Large Language Model Recommendations for Venoarterial Extracorporeal Membrane Oxygenation Cannulation.
+AU  - Marin E
+AU  - Fan L
+AU  - Soulé Z
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002947
+AN  - 43188415
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002947
+KW  - ECMO
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Percutaneous Cannulation for Venoarterial Extracorporeal Membrane Oxygenation in Neonatal Cardiorespiratory Failure: Preliminary Results.
+AU  - Kipfmueller F
+AU  - Eschweiller J
+AU  - Hartmann J
+JO  - ASAIO J
+PY  - 2026
+DO  - 10.1097/mat.0000000000002952
+AN  - 43207176
+UR  - https://www.ovid.com/10.1097/MAT.0000000000002952
+KW  - ECMO
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -61826,6 +62137,20 @@ KW  - 2026-W45
 ER  - 
 
 TY  - JOUR
+TI  - Early Noninvasive Positive Pressure Ventilation in Critical Pediatric Asthma: Single-Center Retrospective Study, 2018-2020.
+AU  - Julian JA
+AU  - Zlotolow ME
+AU  - Haque MR
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004102
+AN  - 43191226
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004102
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Handheld Ultrasound Confirmation of Pediatric Endotracheal Intubation in a Resource-Limited Country.
 AU  - Gauchan P
 AU  - Thapa P
@@ -61852,6 +62177,20 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004104
 KW  - Shock & Sepsis
 KW  - 2026-W46
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - Testing Stewardship for Antibiotic Reduction (BrighT STAR), United Kingdom: A Diagnostic Stewardship Program to Rationalize Blood Culture Use in a U.K. Pediatric Critical Care Unit.
+AU  - Green JA
+AU  - Larru B
+AU  - Sridhar L
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004105
+AN  - 43191215
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004105
+KW  - Misc
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -61882,6 +62221,20 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004110
 KW  - Respiratory/ARDS
 KW  - 2026-W47
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - End-Tidal Alveolar Dead Space Fraction Calculated With Central Venous Pco2 Is Associated With Mortality Risk.
+AU  - Rosenbaum DJ
+AU  - Hotz JC
+AU  - Khemani RG
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004111
+AN  - 43196776
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004111
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -61955,6 +62308,18 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004125
 KW  - ECMO
 KW  - 2026-W47
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - Optimizing Blood Culture Practices in Pediatric Critical Care: The Role of Diagnostic Stewardship.
+AU  - Shime N.
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004129
+AN  - 43191208
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004129
+KW  - Misc
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -72283,6 +72648,33 @@ AN  - 43024539
 UR  - https://journals.sagepub.com/doi/10.1177/19433654261497917
 KW  - Respiratory/ARDS
 KW  - 2026-W46
+ER  - 
+
+TY  - JOUR
+TI  - AARC Clinical Practice Guideline: Patient-Ventilator Assessment of Dyspnea, Patient-Ventilator Interactions, Waveforms, and Alarms.
+AU  - La Vita CJ
+AU  - Miller AG
+AU  - Varekojis SM
+JO  - Respir Care
+PY  - 2026
+DO  - 10.1177/19433654261502533
+AN  - 43202389
+UR  - https://journals.sagepub.com/doi/10.1177/19433654261502533
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Recruitment-to-Inflation Ratio: From Physiological Principles to Personalized Mechanical Ventilation.
+AU  - Zhang Y
+AU  - Qiu X.
+JO  - Respir Care
+PY  - 2026
+DO  - 10.1177/19433654261513637
+AN  - 43196169
+UR  - https://journals.sagepub.com/doi/10.1177/19433654261513637
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -88401,6 +88793,20 @@ UR  - https://link.springer.com/article/10.1186/s13054-026-06475-y
 KW  - ECMO
 KW  - 2026-W48
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.
+AU  - Norisue Y
+AU  - Kawamura A
+AU  - Nakayama R
+JO  - Crit Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06506-8
+AN  - 43200104
+UR  - https://link.springer.com/article/10.1186/s13054-026-06506-8
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR

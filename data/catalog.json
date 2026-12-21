@@ -36026,6 +36026,37 @@
   "url": "https://link.springer.com/article/10.1007/s00431-026-07688-7"
  },
  {
+  "doi": "10.1007/s00431-026-07697-6",
+  "pmid": "43193710",
+  "title": "Machine learning-based early prediction of intraventricular hemorrhage in very preterm infants: a multicenter study.",
+  "authors": [
+   "Bezerra de Araujo FG",
+   "Silveira RC",
+   "Dantas da Silva FS"
+  ],
+  "journal": "Eur J Pediatr",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article; Multicenter Study"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective cohort of 7,760 infants born at 22+0 to 32+6 weeks and under 1,500 g from 18 Brazilian Neonatal Research Network centers (2013-2020); 811 (10.5%) had severe and 2,640 (34.0%) any-grade PIVH. A birth-variable model was chosen by a pre-specified rule, and logistic regression was selected over eleven complex algorithms: AUC 0.792 (95% CI 0.776-0.809) for severe and 0.703 (0.690-0.715) for any-grade PIVH, against 0.770 and 0.680 for gestational age alone. No complex algorithm improved discrimination. At a 10% threshold for severe PIVH, 34% of infants were flagged (sensitivity 0.74, positive predictive value 0.23).",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1007/s00431-026-07697-6"
+ },
+ {
   "doi": "10.1007/s00431-026-07698-5",
   "pmid": "43123364",
   "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
@@ -48616,6 +48647,37 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0012369226071187"
  },
  {
+  "doi": "10.1016/j.chest.2026.12.014",
+  "pmid": "43205579",
+  "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
+  "authors": [
+   "Waskowski J",
+   "Nilius H",
+   "Studt JD"
+  ],
+  "journal": "Chest",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Secondary analysis of the prospective multicenter TORADI-HIT cohort (8 Swiss centers): 473 of 519 ICU patients with suspected HIT were analyzed, and HIT was confirmed by HIPA assay in 7.8%. The machine learning TORADI-HIT algorithm had an AUC of 0.97 (95% CI 0.94-0.99), a false-negative rate of 8.1%, and a false-positive rate of 6.9%; the ASH algorithm had a false-negative rate of 13.5% (n = 5) and a false-positive rate of 9.2% (n = 40).",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0012369226072107"
+ },
+ {
   "doi": "10.1016/j.chstcc.2023.100010",
   "pmid": null,
   "title": "Effects of Prone Position in Patients With COVID-19 Treated With Extracorporeal Membrane Oxygenation",
@@ -55512,6 +55574,68 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S088394412600420X"
  },
  {
+  "doi": "10.1016/j.jcrc.2026.155852",
+  "pmid": "43186550",
+  "title": "Longitudinal respiratory trajectories in patients with ARDS undergoing prone positioning during venovenous extracorporeal membrane oxygenation: A time-aligned observational cohort study.",
+  "authors": [
+   "Goudy P",
+   "Conil JM",
+   "Minville V"
+  ],
+  "journal": "J Crit Care",
+  "year": 2026,
+  "pub_date": "2027-04-01",
+  "pub_types": [
+   "Letter"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "Letter with no abstract in PubMed. The title describes a time-aligned observational cohort of patients with ARDS proned during VV-ECMO; no findings are summarized because none are available in the record.",
+  "impact": "not assessable; no abstract is available",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004302"
+ },
+ {
+  "doi": "10.1016/j.jcrc.2026.155857",
+  "pmid": "43186551",
+  "title": "Graded kidney status at 48 h after early creatinine-defined acute kidney injury and subsequent mortality: A multicohort study.",
+  "authors": [
+   "Zhu Y",
+   "Zhou M",
+   "Sun G."
+  ],
+  "journal": "J Crit Care",
+  "year": 2026,
+  "pub_date": "2027-04-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Renal",
+  "subtopic": null,
+  "tags": [],
+  "take": "Adults with creatinine-defined AKI on ICU day 1 in MIMIC-IV (10,057), SICdb (2,577), and eICU (17,794), classified at about 48 hours as near-baseline, mildly elevated (1.2 to under 1.5 times baseline), or markedly elevated (1.5 times or more, or kidney replacement therapy). Versus near-baseline, marked elevation or KRT carried adjusted risk ratios for subsequent mortality of 1.88 (95% CI 1.73-2.05), 1.59 (1.27-2.00), and 2.10 (1.85-2.40) across the three cohorts. Mild-elevation estimates attenuated after treatment adjustment (1.07 [0.95-1.21] in MIMIC-IV; 1.25 [0.97-1.62] in SICdb).",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004351"
+ },
+ {
   "doi": "10.1016/j.jcrc.2026.155858",
   "pmid": "43166260",
   "title": "End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.",
@@ -55541,6 +55665,68 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004363"
+ },
+ {
+  "doi": "10.1016/j.jcrc.2026.155862",
+  "pmid": "43211614",
+  "title": "Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study.",
+  "authors": [
+   "Cho HJ",
+   "Yu H",
+   "Kang M"
+  ],
+  "journal": "J Crit Care",
+  "year": 2026,
+  "pub_date": "2027-04-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Korean National Health Insurance cohort (2009-2022) of 30,190 adult ECLS recipients, of whom 8,107 (26.9%) were alive at study end. Among survivors, 2,696 (33.3%) had a newly recorded neurological or psychiatric diagnosis (15.6% neurological, 23.8% psychiatric, 6.2% overlapping); most neurological first diagnoses (59.4%) appeared within 6 months, whereas psychiatric diagnoses accumulated more gradually. Five-year median costs were higher with a neuropsychiatric diagnosis (USD 74,215 vs 56,678; p < 0.001). The association with cardiac arrest differed by analytic approach because of competing mortality and survivorship.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004405"
+ },
+ {
+  "doi": "10.1016/j.jcrc.2026.155864",
+  "pmid": "43211616",
+  "title": "Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study.",
+  "authors": [
+   "Dai Z",
+   "Jiang Y",
+   "Han Z"
+  ],
+  "journal": "J Crit Care",
+  "year": 2026,
+  "pub_date": "2027-04-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Renal",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective cohort linking MIMIC-IV and MIMIC-IV-ECHO; TR gradient was available in 11,491 of 16,455 eligible ICU stays. In core-adjusted models, each 10 mmHg higher TR gradient carried HRs of 1.07 (95% CI, 1.03-1.11) for incident creatinine-defined AKI and 1.10 (1.05-1.16) for KDIGO stage 2 or higher AKI. After expanded adjustment for reference kidney function and other covariates, renal HRs were close to 1, whereas the 90-day mortality HR persisted at 1.155 (95% CI, 1.122-1.189) per 10 mmHg.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004429"
  },
  {
   "doi": "10.1016/j.jelectrocard.2021.02.001",
@@ -61237,6 +61423,173 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024755"
  },
  {
+  "doi": "10.1016/j.resuscitation.2026.111429",
+  "pmid": "43192623",
+  "title": "Cardiac Arrest and Acute Circulatory Collapse in Patients Supported With Durable Left Ventricular Assist Devices: Insights From the FDA MAUDE Database.",
+  "authors": [
+   "Haskiah F",
+   "Hamza S",
+   "Yassin M"
+  ],
+  "journal": "Resuscitation",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Cardiac CC",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective analysis of 114,604 FDA MAUDE reports for the HeartMate 3 (2017-2026) and HeartWare (2012-2026) devices. A deterministic rule defined power-related pump stops, and a large language model abstracted the other variables (rule PPV 85%, sensitivity 44% on 200 reviewed reports). Of 2,429 arrest or collapse reports, 81.6% had a fatal outcome and 47.0% occurred out of hospital. A power-related pump stop was identified in 577 of 2,324 eligible reports (24.8%), in 36.3% of out-of-hospital versus 12.2% of in-hospital reports.",
+  "impact": "confirmatory",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024767"
+ },
+ {
+  "doi": "10.1016/j.resuscitation.2026.111430",
+  "pmid": "43192624",
+  "title": "Withdrawal of life-sustaining therapy as a mediator of illness severity and mortality after cardiac arrest.",
+  "authors": [
+   "Tam J",
+   "Ratay C",
+   "Coppler PJ"
+  ],
+  "journal": "Resuscitation",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "Observational cohort of 4,715 patients from a prospective post-arrest registry (median age 62 years; 79% out-of-hospital arrest). The proportion with WLST rose with Pittsburgh Cardiac Arrest Category (PCAC) score (p < 0.0001), and patients exposed to WLST had much lower odds of survival (OR 0.04; 95% CI 0.03-0.06). Causal mediation analysis showed a direct effect of PCAC on mortality that rose with PCAC and an indirect effect through WLST that stayed constant, so the proportion mediated by WLST fell as PCAC rose.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024779"
+ },
+ {
+  "doi": "10.1016/j.resuscitation.2026.111432",
+  "pmid": "43192622",
+  "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
+  "authors": [
+   "Rahim R",
+   "Dankiewicz J",
+   "Nielsen N",
+   "Ljungquist O",
+   "Wise MP",
+   "Keeble TR",
+   "Jakobsen JC",
+   "Haenggi M",
+   "Cariou A",
+   "Levin H",
+   "Friberg H",
+   "Thomas M"
+  ],
+  "journal": "Resuscitation",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Cardiac CC",
+  "subtopic": null,
+  "tags": [
+   "borderline",
+   "section-inferred"
+  ],
+  "take": "",
+  "impact": null,
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024792"
+ },
+ {
+  "doi": "10.1016/j.resuscitation.2026.111439",
+  "pmid": "43205814",
+  "title": "Etiology-specific prognostic performance of rCAST for neurological outcomes in pediatric patients with post-cardiac arrest syndrome: a nationwide Japanese registry study.",
+  "authors": [
+   "Minami S",
+   "Toida C",
+   "Abe T"
+  ],
+  "journal": "Resuscitation",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Neurocritical Care",
+  "subtopic": null,
+  "tags": [],
+  "take": "Japanese OHCA registry analysis (2014-2022) of 356 patients under 18 years with return of spontaneous circulation (96 cardiac, 260 non-cardiac etiology). Poor neurological outcome (Pediatric Cerebral Performance Category 3-6) occurred in 308/356 (86.5%) at 30 days and 280/316 (88.6%) at 90 days. At the same rCAST score, non-cardiac etiology carried higher odds of poor outcome (30-day OR 11.57; 95% CI, 4.11-32.59; 90-day OR 17.12; 95% CI, 4.86-60.29). rCAST AUCs were 0.918 and 0.925; adding etiology improved model fit in exploratory analyses, but calibration slopes did not consistently improve.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S030095722602486X"
+ },
+ {
+  "doi": "10.1016/j.resuscitation.2026.111440",
+  "pmid": "43205813",
+  "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
+  "authors": [
+   "Senboyejo TA",
+   "Hershey MA",
+   "Bender D"
+  ],
+  "journal": "Resuscitation",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Cardiac CC",
+  "subtopic": null,
+  "tags": [],
+  "take": "Pilot analysis of ICU-RESUS trial children with invasive blood pressure and pulse oximetry during the first 10 minutes of CPR (271 events, 264 patients; 260 patients and 1,437.5 CPR minutes analyzed). A support vector machine on PPG morphology features classified low diastolic BP (below 25 mmHg in infants, below 30 mmHg in children 1 year or older). On a random 80:20 split AUROC was 0.62 (0.57-0.66) with sensitivity 0.21 and specificity 0.91; leave-one-site-out AUROC was 0.48 (0.44-0.52).",
+  "impact": "null for clinical use",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024871"
+ },
+ {
   "doi": "10.1016/j.rmed.2021.106555",
   "pmid": null,
   "title": "Electrical impedance tomography: A compass for the safe route to optimal PEEP",
@@ -62506,7 +62859,8 @@
   "impact": "null",
   "digests": [
    "2026-W45",
-   "2026-W50"
+   "2026-W50",
+   "2026-W51"
   ],
   "first_seen": "2026-11-02",
   "source": "weekly",
@@ -79032,6 +79386,44 @@
   "url": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag642/9116066"
  },
  {
+  "doi": "10.1093/ajrccm/aamag652",
+  "pmid": "43207332",
+  "title": "Accuracy of SpO2:FiO2 Classification and Asymmetric Overclassification Driven by Hyperoxemia Under the New Global Definition of ARDS.",
+  "authors": [
+   "Kwon S",
+   "Giovannucci E",
+   "Cole D",
+   "Bovik A",
+   "Legrand M",
+   "Cannesson M",
+   "Kim S"
+  ],
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-17",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [
+   "borderline",
+   "section-inferred"
+  ],
+  "take": "",
+  "impact": null,
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag652/9259978"
+ },
+ {
   "doi": "10.1093/ajrccm/aamag664",
   "pmid": "43161986",
   "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
@@ -79123,6 +79515,68 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag668/9214385"
+ },
+ {
+  "doi": "10.1093/ajrccm/aamag680",
+  "pmid": "43209816",
+  "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+  "authors": [
+   "Ho JC",
+   "Rudd KE",
+   "Angus DC"
+  ],
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-18",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Shock & Sepsis",
+  "subtopic": null,
+  "tags": [],
+  "take": "Report of the December 2025 OCEAN meeting (more than 40 investigators, Toronto) on corticosteroids in septic shock, severe community-acquired pneumonia, and ARDS. It lists uncertainties (inconsistent trial results, under-representation of children, immunocompromised patients and low- and middle-income settings, rare head-to-head comparison of agents, doses and durations) and priorities: trials in under-studied populations, direct strategy comparisons within platform trials, patient-centered outcomes such as days alive and out of hospital, shared common data models and harmonized sampling, and biomarker-based endotyping.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag680/9260654"
+ },
+ {
+  "doi": "10.1093/ajrccm/aamag681",
+  "pmid": "43212754",
+  "title": "Ventilator adjustments during VV-ECMO initiation and their association with mortality in ARDS.",
+  "authors": [
+   "Felber J",
+   "von Wedel D",
+   "Ramezani P"
+  ],
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-18",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective study of adults with ARDS undergoing VV-ECMO (2007 to 2025); 1,095 patients were identified and the primary analysis included 484 cannulated at the study center. At initiation, median driving pressure fell by 5.0 cmH2O and respiratory rate by 5.0 breaths/min, while PEEP was unchanged. Adjusted spline models showed a U-shaped association: moderate driving-pressure reductions were associated with lower mortality (nadir -5.4 cmH2O, P = .006), and PEEP reductions may be associated with higher mortality (P = .018). Respiratory rate (P = .71) and mechanical power (P = .14) adjustments were not associated with mortality.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag681/9261394"
  },
  {
   "doi": "10.1093/annalsats/aaoag042",
@@ -79303,6 +79757,37 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag369/9117727"
+ },
+ {
+  "doi": "10.1093/annalsats/aaoag377",
+  "pmid": "43199776",
+  "title": "Consensus Recommendations on Home Ventilation Transition and Weaning in Bronchopulmonary Dysplasia, Results from a Delphi Survey.",
+  "authors": [
+   "Bansal M",
+   "Kaslow JA",
+   "Lai K"
+  ],
+  "journal": "Ann Am Thorac Soc",
+  "year": 2026,
+  "pub_date": "2026-12-16",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Three-round Delphi survey of 31 experts (91% participation) from 19 BPD Collaborative centers on children with severe BPD, tracheostomy, and chronic home ventilation; consensus was set a priori at 80% agreement or more. Consensus readiness for a portable home ventilator included at least 2 weeks of stability on PEEP of 15 cm H2O or less and FiO2 of 0.40 or less, with growth and stable or improving pulmonary hypertension. Outpatient review every 1-3 months was supported, and no single ventilator-weaning protocol reached consensus. Polysomnography use for decannulation readiness varied.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag377/9258407"
  },
  {
   "doi": "10.1093/brain/awaf459",
@@ -85237,6 +85722,37 @@
   "url": null
  },
  {
+  "doi": "10.1097/cce.0000000000001533",
+  "pmid": "43197660",
+  "title": "Endothelial Glycocalyx Degradation and Inflammation in Children With Congenital Heart Disease Undergoing Cardiac Surgery.",
+  "authors": [
+   "Veraldi N",
+   "Wacker J",
+   "Vivès RR"
+  ],
+  "journal": "Crit Care Explor",
+  "year": 2026,
+  "pub_date": "2026-12-01",
+  "pub_types": [
+   "Journal Article; Observational Study"
+  ],
+  "section": "Cardiac CC",
+  "subtopic": null,
+  "tags": [],
+  "take": "Prospective observational pilot in a tertiary PICU of 31 children undergoing CHD surgery with cardiopulmonary bypass (15 cyanotic, 16 noncyanotic) and 11 healthy controls. Preoperative syndecan-1 was higher in CHD than controls (43.5 vs 29.7 ng/mL; p = 0.04); after bypass it rose 3.4-fold and returned to baseline within hours, whereas endothelin-1 peaked 6 hours after PICU admission and stayed elevated through postoperative day 2. Longer bypass duration and higher preoperative endothelin-1 were associated with prolonged ventilation; cyanotic status, preoperative endothelin-1, and early syndecan-1 were associated with longer PICU stay.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/CCE.0000000000001533"
+ },
+ {
   "doi": "10.1097/ccm.0000000000000192",
   "pmid": null,
   "title": "Surviving Sepsis Campaign",
@@ -90944,6 +91460,51 @@
   "url": "https://www.ovid.com/10.1097/CCM.0000000000007415"
  },
  {
+  "doi": "10.1097/ccm.0000000000007432",
+  "pmid": "43196754",
+  "title": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+  "authors": [
+   "Yang N",
+   "Files DC",
+   "Russell DW",
+   "Chapple AG",
+   "Barragan AB",
+   "Henderson PT",
+   "Gibbs KW",
+   "Eklund M",
+   "Esserman L",
+   "Liu KD",
+   "Matthay MA",
+   "Calfee CS",
+   "Alipanah-Lechner N",
+   "I-SPY COVID Network"
+  ],
+  "journal": "Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-16",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [
+   "borderline",
+   "section-inferred"
+  ],
+  "take": "",
+  "impact": null,
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/CCM.0000000000007432"
+ },
+ {
   "doi": "10.1097/ccm.0000000000007434",
   "pmid": "43012617",
   "title": "Normocapnia Versus Mild Hypercapnia During Lung Protective Ventilation in Acute Respiratory Distress Syndrome: A Target Trial Emulation.",
@@ -95052,6 +95613,37 @@
   "url": "https://www.ovid.com/10.1097/MAT.0000000000002921"
  },
  {
+  "doi": "10.1097/mat.0000000000002936",
+  "pmid": "43191192",
+  "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
+  "authors": [
+   "Powell EK",
+   "O'Neil E",
+   "Sams V"
+  ],
+  "journal": "ASAIO J",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "The PubMed record carries no abstract, so no recommendations are summarized here. The title identifies a GRADE consensus guideline from ELSO and AAST on ECMO for trauma patients, developed with ESTES. The same guideline was co-published in J Trauma Acute Care Surg (PMID 43191224), where the PubMed abstract is the ELSO disclaimer only; that record is merged into this entry.",
+  "impact": "not assessable; no abstract is available, and pubmed does not index a practice guideline publication type for this record",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://www.ovid.com/10.1097/MAT.0000000000002936"
+ },
+ {
   "doi": "10.1097/mat.0000000000002942",
   "pmid": "43171525",
   "title": "Acute Right Ventricular Hemodynamic Changes After Impella 5.5 in Cardiogenic Shock and Association With Clinical Outcomes.",
@@ -95112,6 +95704,68 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.ovid.com/10.1097/MAT.0000000000002943"
+ },
+ {
+  "doi": "10.1097/mat.0000000000002947",
+  "pmid": "43188415",
+  "title": "Influence of Patient Demographics on Large Language Model Recommendations for Venoarterial Extracorporeal Membrane Oxygenation Cannulation.",
+  "authors": [
+   "Marin E",
+   "Fan L",
+   "Soulé Z"
+  ],
+  "journal": "ASAIO J",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "Three LLMs (LLaMA 3.2, GPT-4o mini, GPT-4o) were given standard vignettes of high-, intermediate-, and low-probability VA ECMO candidacy, with age, sex, and BMI varied systematically. LLaMA 3.2 recommended cannulation in no vignette. For high- and intermediate-probability cases, demographics had little effect on GPT-4o or GPT-4o mini. In low-probability cases, GPT-4o was less likely to recommend cannulation with increasing age, more likely with increasing BMI, and substantially more likely for male than female patients; GPT-4o mini varied considerably across repeats without a consistent relationship.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/MAT.0000000000002947"
+ },
+ {
+  "doi": "10.1097/mat.0000000000002952",
+  "pmid": "43207176",
+  "title": "Percutaneous Cannulation for Venoarterial Extracorporeal Membrane Oxygenation in Neonatal Cardiorespiratory Failure: Preliminary Results.",
+  "authors": [
+   "Kipfmueller F",
+   "Eschweiller J",
+   "Hartmann J"
+  ],
+  "journal": "ASAIO J",
+  "year": 2026,
+  "pub_date": "2026-12-18",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "ECMO",
+  "subtopic": null,
+  "tags": [],
+  "take": "Case series of four neonates with congenital diaphragmatic hernia who underwent ultrasound- and echocardiography-guided percutaneous VA ECMO cannulation of the right internal jugular vein and common carotid artery. Access and cannula placement succeeded in all four without conversion to surgical cut-down; blood loss was under 15 ml and needle-to-final-cannula time ranged from 19 to 26 minutes. Venous and arterial cannula repositioning was needed in three and two patients; one patient had cannulation-site bleeding on ECMO day 6. ECMO was discontinued in three patients, and vessel patency was seen in 2/3 neonates 4-6 weeks after decannulation.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/MAT.0000000000002952"
  },
  {
   "doi": "10.1097/mcc.0000000000000774",
@@ -104102,6 +104756,37 @@
   "url": "https://www.ovid.com/10.1097/PCC.0000000000004101"
  },
  {
+  "doi": "10.1097/pcc.0000000000004102",
+  "pmid": "43191226",
+  "title": "Early Noninvasive Positive Pressure Ventilation in Critical Pediatric Asthma: Single-Center Retrospective Study, 2018-2020.",
+  "authors": [
+   "Julian JA",
+   "Zlotolow ME",
+   "Haque MR"
+  ],
+  "journal": "Pediatr Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective cohort of 372 children aged 2 to under 19 years with status asthmaticus on continuous albuterol in a quaternary PICU; 141 received early NIPPV (started in the emergency department). Early NIPPV was associated with a 1.7-fold longer time to PICU transfer readiness after adjustment, with longer PICU and hospital stay, and higher odds of sedation. The association attenuated at higher Asthma Clinical Scores. Adjunctive therapy count and continuous albuterol duration did not differ, and complications were rare and similar between groups.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/PCC.0000000000004102"
+ },
+ {
   "doi": "10.1097/pcc.0000000000004103",
   "pmid": "43012628",
   "title": "Handheld Ultrasound Confirmation of Pediatric Endotracheal Intubation in a Resource-Limited Country.",
@@ -104163,6 +104848,37 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.ovid.com/10.1097/PCC.0000000000004104"
+ },
+ {
+  "doi": "10.1097/pcc.0000000000004105",
+  "pmid": "43191215",
+  "title": "Testing Stewardship for Antibiotic Reduction (BrighT STAR), United Kingdom: A Diagnostic Stewardship Program to Rationalize Blood Culture Use in a U.K. Pediatric Critical Care Unit.",
+  "authors": [
+   "Green JA",
+   "Larru B",
+   "Sridhar L"
+  ],
+  "journal": "Pediatr Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective cohort evaluation of a quality improvement program in a 21-bed PICU (24 months before, 18 months after). Blood culture rate fell from 236.36 to 166.74 per 1000 patient-days (29.5% reduction; 95% CI, 23.92-33.37%), with culture positivity stable at 10.0% and peripheral collection rising from 17.9% to 34.5%. In ECMO patients, cultures per ECMO day fell from 1.17 to 0.54 (54.7% reduction; 95% CI, 47.24-61.28%) and antibiotic days of therapy per ECMO day from 1.79 to 1.58. No delays in recognizing bacteremia were identified.",
+  "impact": "confirmatory",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/PCC.0000000000004105"
  },
  {
   "doi": "10.1097/pcc.0000000000004108",
@@ -104227,6 +104943,37 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.ovid.com/10.1097/PCC.0000000000004110"
+ },
+ {
+  "doi": "10.1097/pcc.0000000000004111",
+  "pmid": "43196776",
+  "title": "End-Tidal Alveolar Dead Space Fraction Calculated With Central Venous Pco2 Is Associated With Mortality Risk.",
+  "authors": [
+   "Rosenbaum DJ",
+   "Hotz JC",
+   "Khemani RG"
+  ],
+  "journal": "Pediatr Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-16",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Retrospective single-center study of 687 mechanically ventilated children in a quaternary noncardiac PICU (2013-2021) with a central venous blood gas within 96 hours of intubation; Paco2 was estimated with a 4 mm Hg correction. AVDSfv was independently associated with mortality (OR per sd increase 1.42; 95% CI, 1.16-1.74; p = 0.001) and with fewer ventilator-free days (SHR 0.82; 95% CI, 0.73-0.91) after adjustment for PRISM III and immunosuppression. Estimated oxygenation index showed a stronger association with ventilation duration than AVDSfv.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://www.ovid.com/10.1097/PCC.0000000000004111"
  },
  {
   "doi": "10.1097/pcc.0000000000004112",
@@ -104385,6 +105132,35 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://www.ovid.com/10.1097/PCC.0000000000004125"
+ },
+ {
+  "doi": "10.1097/pcc.0000000000004129",
+  "pmid": "43191208",
+  "title": "Optimizing Blood Culture Practices in Pediatric Critical Care: The Role of Diagnostic Stewardship.",
+  "authors": [
+   "Shime N."
+  ],
+  "journal": "Pediatr Crit Care Med",
+  "year": 2026,
+  "pub_date": "2026-12-15",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Misc",
+  "subtopic": null,
+  "tags": [],
+  "take": "No abstract in PubMed. The title and single-author format suggest a commentary on diagnostic stewardship in pediatric critical care, but the record does not name a companion paper, and no findings are summarized.",
+  "impact": "not assessable; no abstract is available",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": false,
+  "url": "https://www.ovid.com/10.1097/PCC.0000000000004129"
  },
  {
   "doi": "10.1097/pcc.0b013e3181b7fa1f",
@@ -122502,6 +123278,67 @@
   "oa": false,
   "has_abstract": true,
   "url": "https://journals.sagepub.com/doi/10.1177/19433654261497917"
+ },
+ {
+  "doi": "10.1177/19433654261502533",
+  "pmid": "43202389",
+  "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment of Dyspnea, Patient-Ventilator Interactions, Waveforms, and Alarms.",
+  "authors": [
+   "La Vita CJ",
+   "Miller AG",
+   "Varekojis SM"
+  ],
+  "journal": "Respir Care",
+  "year": 2026,
+  "pub_date": "2026-12-17",
+  "pub_types": [
+   "Journal Article"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "GRADE-based guideline from a team of respiratory therapists and a librarian. In invasively ventilated patients the panel suggests assessing dyspnea (conditional, very low certainty), evaluating patient-ventilator interactions (conditional, very low certainty), and training clinicians to detect and correct discordant interactions (conditional, low certainty). Four good practice statements cover ventilators with graphics and waveforms, adjusting settings from waveform analysis, waveform education, and alarm appropriateness.",
+  "impact": "confirmatory/new society guidance, not flagged",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://journals.sagepub.com/doi/10.1177/19433654261502533"
+ },
+ {
+  "doi": "10.1177/19433654261513637",
+  "pmid": "43196169",
+  "title": "Recruitment-to-Inflation Ratio: From Physiological Principles to Personalized Mechanical Ventilation.",
+  "authors": [
+   "Zhang Y",
+   "Qiu X."
+  ],
+  "journal": "Respir Care",
+  "year": 2026,
+  "pub_date": "2026-12-16",
+  "pub_types": [
+   "Journal Article; Review"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Narrative review of the recruitment-to-inflation (R/I) ratio as a bedside measure of lung recruitability in ARDS, covering physiological principles, clinical applications, and limitations (measurement conditions, technical factors, interpretation in focal ARDS). The authors state that data in perioperative and ECMO settings remain preliminary.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://journals.sagepub.com/doi/10.1177/19433654261513637"
  },
  {
   "doi": "10.1177/2048872618789052",
@@ -148263,6 +149100,37 @@
   "oa": false,
   "has_abstract": false,
   "url": "https://link.springer.com/article/10.1186/s13054-026-06475-y"
+ },
+ {
+  "doi": "10.1186/s13054-026-06506-8",
+  "pmid": "43200104",
+  "title": "Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.",
+  "authors": [
+   "Norisue Y",
+   "Kawamura A",
+   "Nakayama R"
+  ],
+  "journal": "Crit Care",
+  "year": 2026,
+  "pub_date": "2026-12-16",
+  "pub_types": [
+   "Journal Article; Review"
+  ],
+  "section": "Respiratory/ARDS",
+  "subtopic": null,
+  "tags": [],
+  "take": "Perspective that separates the lung volume change captured by strain and stretch indices into recruitment and distension at end-expiration and during tidal inflation. At fixed tidal volume, a rise in end-expiratory lung volume lowers the VT/EELV ratio whether it reflects recruitment, distension, or both, so a lower ratio does not show that the functional region has expanded or that overdistension has fallen. The authors state the proposed contributions are conceptual, not independently measurable compartments.",
+  "impact": "hypothesis-generating",
+  "digests": [
+   "2026-W51"
+  ],
+  "first_seen": "2026-12-20",
+  "source": "weekly",
+  "confidence": 1.0,
+  "verified": true,
+  "oa": false,
+  "has_abstract": true,
+  "url": "https://link.springer.com/article/10.1186/s13054-026-06506-8"
  },
  {
   "doi": "10.1186/s13063-021-05618-6",

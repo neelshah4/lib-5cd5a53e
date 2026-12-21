@@ -68569,6 +68569,33 @@
   "keyword": "Renal; 2026-W49"
  },
  {
+  "id": "10.1007/s00431-026-07697-6",
+  "type": "article-journal",
+  "title": "Machine learning-based early prediction of intraventricular hemorrhage in very preterm infants: a multicenter study.",
+  "author": [
+   {
+    "family": "Bezerra de Araujo FG"
+   },
+   {
+    "family": "Silveira RC"
+   },
+   {
+    "family": "Dantas da Silva FS"
+   }
+  ],
+  "container-title": "Eur J Pediatr",
+  "DOI": "10.1007/s00431-026-07697-6",
+  "URL": "https://link.springer.com/article/10.1007/s00431-026-07697-6",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W51"
+ },
+ {
   "id": "10.1007/s00431-026-07698-5",
   "type": "article-journal",
   "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
@@ -85120,6 +85147,33 @@
   "keyword": "Respiratory/ARDS; 2026-W50"
  },
  {
+  "id": "10.1016/j.chest.2026.12.014",
+  "type": "article-journal",
+  "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
+  "author": [
+   {
+    "family": "Waskowski J"
+   },
+   {
+    "family": "Nilius H"
+   },
+   {
+    "family": "Studt JD"
+   }
+  ],
+  "container-title": "Chest",
+  "DOI": "10.1016/j.chest.2026.12.014",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0012369226072107",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W51"
+ },
+ {
   "id": "10.1016/j.chstcc.2023.100010",
   "type": "article-journal",
   "title": "Effects of Prone Position in Patients With COVID-19 Treated With Extracorporeal Membrane Oxygenation",
@@ -94835,6 +94889,60 @@
   "keyword": "Shock & Sepsis; 2026-W50"
  },
  {
+  "id": "10.1016/j.jcrc.2026.155852",
+  "type": "article-journal",
+  "title": "Longitudinal respiratory trajectories in patients with ARDS undergoing prone positioning during venovenous extracorporeal membrane oxygenation: A time-aligned observational cohort study.",
+  "author": [
+   {
+    "family": "Goudy P"
+   },
+   {
+    "family": "Conil JM"
+   },
+   {
+    "family": "Minville V"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155852",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004302",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W51"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155857",
+  "type": "article-journal",
+  "title": "Graded kidney status at 48 h after early creatinine-defined acute kidney injury and subsequent mortality: A multicohort study.",
+  "author": [
+   {
+    "family": "Zhu Y"
+   },
+   {
+    "family": "Zhou M"
+   },
+   {
+    "family": "Sun G."
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155857",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004351",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W51"
+ },
+ {
   "id": "10.1016/j.jcrc.2026.155858",
   "type": "article-journal",
   "title": "End-expiratory lung impedance changes during passive leg raising test related to cardiac output changes and fluid responsiveness status in medical intensive care unit: A proof-of-concept study.",
@@ -94860,6 +94968,60 @@
    ]
   },
   "keyword": "Shock & Sepsis; 2026-W50"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155862",
+  "type": "article-journal",
+  "title": "Long-term healthcare burden of neurological and psychiatric diagnoses in extracorporeal life support survivors: A nationwide population-based cohort study.",
+  "author": [
+   {
+    "family": "Cho HJ"
+   },
+   {
+    "family": "Yu H"
+   },
+   {
+    "family": "Kang M"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155862",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004405",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W51"
+ },
+ {
+  "id": "10.1016/j.jcrc.2026.155864",
+  "type": "article-journal",
+  "title": "Early tricuspid regurgitation gradient and subsequent kidney injury and mortality in critically ill patients: A retrospective cohort study.",
+  "author": [
+   {
+    "family": "Dai Z"
+   },
+   {
+    "family": "Jiang Y"
+   },
+   {
+    "family": "Han Z"
+   }
+  ],
+  "container-title": "J Crit Care",
+  "DOI": "10.1016/j.jcrc.2026.155864",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0883944126004429",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Renal; 2026-W51"
  },
  {
   "id": "10.1016/j.jelectrocard.2021.02.001",
@@ -102032,6 +102194,168 @@
   "keyword": "Neurocritical Care; 2026-W50; borderline; section-inferred"
  },
  {
+  "id": "10.1016/j.resuscitation.2026.111429",
+  "type": "article-journal",
+  "title": "Cardiac Arrest and Acute Circulatory Collapse in Patients Supported With Durable Left Ventricular Assist Devices: Insights From the FDA MAUDE Database.",
+  "author": [
+   {
+    "family": "Haskiah F"
+   },
+   {
+    "family": "Hamza S"
+   },
+   {
+    "family": "Yassin M"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111429",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024767",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W51"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111430",
+  "type": "article-journal",
+  "title": "Withdrawal of life-sustaining therapy as a mediator of illness severity and mortality after cardiac arrest.",
+  "author": [
+   {
+    "family": "Tam J"
+   },
+   {
+    "family": "Ratay C"
+   },
+   {
+    "family": "Coppler PJ"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111430",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024779",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W51"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111432",
+  "type": "article-journal",
+  "title": "Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment.",
+  "author": [
+   {
+    "family": "Rahim R"
+   },
+   {
+    "family": "Dankiewicz J"
+   },
+   {
+    "family": "Nielsen N"
+   },
+   {
+    "family": "Ljungquist O"
+   },
+   {
+    "family": "Wise MP"
+   },
+   {
+    "family": "Keeble TR"
+   },
+   {
+    "family": "Jakobsen JC"
+   },
+   {
+    "family": "Haenggi M"
+   },
+   {
+    "family": "Cariou A"
+   },
+   {
+    "family": "Levin H"
+   },
+   {
+    "family": "Friberg H"
+   },
+   {
+    "family": "Thomas M"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111432",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024792",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W51; borderline; section-inferred"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111439",
+  "type": "article-journal",
+  "title": "Etiology-specific prognostic performance of rCAST for neurological outcomes in pediatric patients with post-cardiac arrest syndrome: a nationwide Japanese registry study.",
+  "author": [
+   {
+    "family": "Minami S"
+   },
+   {
+    "family": "Toida C"
+   },
+   {
+    "family": "Abe T"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111439",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S030095722602486X",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Neurocritical Care; 2026-W51"
+ },
+ {
+  "id": "10.1016/j.resuscitation.2026.111440",
+  "type": "article-journal",
+  "title": "Non-invasive Method to Measure Physiologic Quality of Pediatric Cardiopulmonary Resuscitation using Photoplethysmography Waveforms.",
+  "author": [
+   {
+    "family": "Senboyejo TA"
+   },
+   {
+    "family": "Hershey MA"
+   },
+   {
+    "family": "Bender D"
+   }
+  ],
+  "container-title": "Resuscitation",
+  "DOI": "10.1016/j.resuscitation.2026.111440",
+  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0300957226024871",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W51"
+ },
+ {
   "id": "10.1016/j.rmed.2021.106555",
   "type": "article-journal",
   "title": "Electrical impedance tomography: A compass for the safe route to optimal PEEP",
@@ -103851,7 +104175,7 @@
     ]
    ]
   },
-  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W50"
+  "keyword": "Respiratory/ARDS; 2026-W45; 2026-W50; 2026-W51"
  },
  {
   "id": "10.1016/s0140-6736(26)00761-0",
@@ -135194,6 +135518,45 @@
   "keyword": "Misc; 2026-W48"
  },
  {
+  "id": "10.1093/ajrccm/aamag652",
+  "type": "article-journal",
+  "title": "Accuracy of SpO2:FiO2 Classification and Asymmetric Overclassification Driven by Hyperoxemia Under the New Global Definition of ARDS.",
+  "author": [
+   {
+    "family": "Kwon S"
+   },
+   {
+    "family": "Giovannucci E"
+   },
+   {
+    "family": "Cole D"
+   },
+   {
+    "family": "Bovik A"
+   },
+   {
+    "family": "Legrand M"
+   },
+   {
+    "family": "Cannesson M"
+   },
+   {
+    "family": "Kim S"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag652",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag652/9259978",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51; borderline; section-inferred"
+ },
+ {
   "id": "10.1093/ajrccm/aamag664",
   "type": "article-journal",
   "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
@@ -135273,6 +135636,60 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W50"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag680",
+  "type": "article-journal",
+  "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+  "author": [
+   {
+    "family": "Ho JC"
+   },
+   {
+    "family": "Rudd KE"
+   },
+   {
+    "family": "Angus DC"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag680",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag680/9260654",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Shock & Sepsis; 2026-W51"
+ },
+ {
+  "id": "10.1093/ajrccm/aamag681",
+  "type": "article-journal",
+  "title": "Ventilator adjustments during VV-ECMO initiation and their association with mortality in ARDS.",
+  "author": [
+   {
+    "family": "Felber J"
+   },
+   {
+    "family": "von Wedel D"
+   },
+   {
+    "family": "Ramezani P"
+   }
+  ],
+  "container-title": "Am J Respir Crit Care Med",
+  "DOI": "10.1093/ajrccm/aamag681",
+  "URL": "https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag681/9261394",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W51"
  },
  {
   "id": "10.1093/annalsats/aaoag042",
@@ -135465,6 +135882,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W48"
+ },
+ {
+  "id": "10.1093/annalsats/aaoag377",
+  "type": "article-journal",
+  "title": "Consensus Recommendations on Home Ventilation Transition and Weaning in Bronchopulmonary Dysplasia, Results from a Delphi Survey.",
+  "author": [
+   {
+    "family": "Bansal M"
+   },
+   {
+    "family": "Kaslow JA"
+   },
+   {
+    "family": "Lai K"
+   }
+  ],
+  "container-title": "Ann Am Thorac Soc",
+  "DOI": "10.1093/annalsats/aaoag377",
+  "URL": "https://academic.oup.com/annalsats/advance-article/doi/10.1093/annalsats/aaoag377/9258407",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W51"
  },
  {
   "id": "10.1093/brain/awaf459",
@@ -143124,6 +143568,33 @@
   "keyword": "Misc; 2026-W50"
  },
  {
+  "id": "10.1097/cce.0000000000001533",
+  "type": "article-journal",
+  "title": "Endothelial Glycocalyx Degradation and Inflammation in Children With Congenital Heart Disease Undergoing Cardiac Surgery.",
+  "author": [
+   {
+    "family": "Veraldi N"
+   },
+   {
+    "family": "Wacker J"
+   },
+   {
+    "family": "Vivès RR"
+   }
+  ],
+  "container-title": "Crit Care Explor",
+  "DOI": "10.1097/cce.0000000000001533",
+  "URL": "https://www.ovid.com/10.1097/CCE.0000000000001533",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Cardiac CC; 2026-W51"
+ },
+ {
   "id": "10.1097/ccm.0000000000000192",
   "type": "article-journal",
   "title": "Surviving Sepsis Campaign",
@@ -150655,6 +151126,66 @@
   "keyword": "Shock & Sepsis; 2026-W45"
  },
  {
+  "id": "10.1097/ccm.0000000000007432",
+  "type": "article-journal",
+  "title": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+  "author": [
+   {
+    "family": "Yang N"
+   },
+   {
+    "family": "Files DC"
+   },
+   {
+    "family": "Russell DW"
+   },
+   {
+    "family": "Chapple AG"
+   },
+   {
+    "family": "Barragan AB"
+   },
+   {
+    "family": "Henderson PT"
+   },
+   {
+    "family": "Gibbs KW"
+   },
+   {
+    "family": "Eklund M"
+   },
+   {
+    "family": "Esserman L"
+   },
+   {
+    "family": "Liu KD"
+   },
+   {
+    "family": "Matthay MA"
+   },
+   {
+    "family": "Calfee CS"
+   },
+   {
+    "family": "Alipanah-Lechner N"
+   },
+   {
+    "family": "I-SPY COVID Network"
+   }
+  ],
+  "container-title": "Crit Care Med",
+  "DOI": "10.1097/ccm.0000000000007432",
+  "URL": "https://www.ovid.com/10.1097/CCM.0000000000007432",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51; borderline; section-inferred"
+ },
+ {
   "id": "10.1097/ccm.0000000000007434",
   "type": "article-journal",
   "title": "Normocapnia Versus Mild Hypercapnia During Lung Protective Ventilation in Acute Respiratory Distress Syndrome: A Target Trial Emulation.",
@@ -155236,6 +155767,33 @@
   "keyword": "Cardiac CC; 2026-W47"
  },
  {
+  "id": "10.1097/mat.0000000000002936",
+  "type": "article-journal",
+  "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
+  "author": [
+   {
+    "family": "Powell EK"
+   },
+   {
+    "family": "O'Neil E"
+   },
+   {
+    "family": "Sams V"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002936",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002936",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W51"
+ },
+ {
   "id": "10.1097/mat.0000000000002942",
   "type": "article-journal",
   "title": "Acute Right Ventricular Hemodynamic Changes After Impella 5.5 in Cardiogenic Shock and Association With Clinical Outcomes.",
@@ -155288,6 +155846,60 @@
    ]
   },
   "keyword": "Renal; 2026-W50"
+ },
+ {
+  "id": "10.1097/mat.0000000000002947",
+  "type": "article-journal",
+  "title": "Influence of Patient Demographics on Large Language Model Recommendations for Venoarterial Extracorporeal Membrane Oxygenation Cannulation.",
+  "author": [
+   {
+    "family": "Marin E"
+   },
+   {
+    "family": "Fan L"
+   },
+   {
+    "family": "Soulé Z"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002947",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002947",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W51"
+ },
+ {
+  "id": "10.1097/mat.0000000000002952",
+  "type": "article-journal",
+  "title": "Percutaneous Cannulation for Venoarterial Extracorporeal Membrane Oxygenation in Neonatal Cardiorespiratory Failure: Preliminary Results.",
+  "author": [
+   {
+    "family": "Kipfmueller F"
+   },
+   {
+    "family": "Eschweiller J"
+   },
+   {
+    "family": "Hartmann J"
+   }
+  ],
+  "container-title": "ASAIO J",
+  "DOI": "10.1097/mat.0000000000002952",
+  "URL": "https://www.ovid.com/10.1097/MAT.0000000000002952",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "ECMO; 2026-W51"
  },
  {
   "id": "10.1097/mcc.0000000000000774",
@@ -166428,6 +167040,33 @@
   "keyword": "Misc; 2026-W45"
  },
  {
+  "id": "10.1097/pcc.0000000000004102",
+  "type": "article-journal",
+  "title": "Early Noninvasive Positive Pressure Ventilation in Critical Pediatric Asthma: Single-Center Retrospective Study, 2018-2020.",
+  "author": [
+   {
+    "family": "Julian JA"
+   },
+   {
+    "family": "Zlotolow ME"
+   },
+   {
+    "family": "Haque MR"
+   }
+  ],
+  "container-title": "Pediatr Crit Care Med",
+  "DOI": "10.1097/pcc.0000000000004102",
+  "URL": "https://www.ovid.com/10.1097/PCC.0000000000004102",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51"
+ },
+ {
   "id": "10.1097/pcc.0000000000004103",
   "type": "article-journal",
   "title": "Handheld Ultrasound Confirmation of Pediatric Endotracheal Intubation in a Resource-Limited Country.",
@@ -166482,6 +167121,33 @@
   "keyword": "Shock & Sepsis; 2026-W46; 2026-12"
  },
  {
+  "id": "10.1097/pcc.0000000000004105",
+  "type": "article-journal",
+  "title": "Testing Stewardship for Antibiotic Reduction (BrighT STAR), United Kingdom: A Diagnostic Stewardship Program to Rationalize Blood Culture Use in a U.K. Pediatric Critical Care Unit.",
+  "author": [
+   {
+    "family": "Green JA"
+   },
+   {
+    "family": "Larru B"
+   },
+   {
+    "family": "Sridhar L"
+   }
+  ],
+  "container-title": "Pediatr Crit Care Med",
+  "DOI": "10.1097/pcc.0000000000004105",
+  "URL": "https://www.ovid.com/10.1097/PCC.0000000000004105",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W51"
+ },
+ {
   "id": "10.1097/pcc.0000000000004108",
   "type": "article-journal",
   "title": "Clinical Factors Associated With Physical Restraint Use in Critically Ill Children: A Secondary Analysis of the PICU Up! Pilot Trial, 2019-2020.",
@@ -166534,6 +167200,33 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W47; 2026-12"
+ },
+ {
+  "id": "10.1097/pcc.0000000000004111",
+  "type": "article-journal",
+  "title": "End-Tidal Alveolar Dead Space Fraction Calculated With Central Venous Pco2 Is Associated With Mortality Risk.",
+  "author": [
+   {
+    "family": "Rosenbaum DJ"
+   },
+   {
+    "family": "Hotz JC"
+   },
+   {
+    "family": "Khemani RG"
+   }
+  ],
+  "container-title": "Pediatr Crit Care Med",
+  "DOI": "10.1097/pcc.0000000000004111",
+  "URL": "https://www.ovid.com/10.1097/PCC.0000000000004111",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51"
  },
  {
   "id": "10.1097/pcc.0000000000004112",
@@ -166669,6 +167362,27 @@
    ]
   },
   "keyword": "ECMO; 2026-W47; 2026-12"
+ },
+ {
+  "id": "10.1097/pcc.0000000000004129",
+  "type": "article-journal",
+  "title": "Optimizing Blood Culture Practices in Pediatric Critical Care: The Role of Diagnostic Stewardship.",
+  "author": [
+   {
+    "family": "Shime N."
+   }
+  ],
+  "container-title": "Pediatr Crit Care Med",
+  "DOI": "10.1097/pcc.0000000000004129",
+  "URL": "https://www.ovid.com/10.1097/PCC.0000000000004129",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Misc; 2026-W51"
  },
  {
   "id": "10.1097/pcc.0b013e3181b7fa1f",
@@ -193957,6 +194671,57 @@
    ]
   },
   "keyword": "Respiratory/ARDS; 2026-W46"
+ },
+ {
+  "id": "10.1177/19433654261502533",
+  "type": "article-journal",
+  "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment of Dyspnea, Patient-Ventilator Interactions, Waveforms, and Alarms.",
+  "author": [
+   {
+    "family": "La Vita CJ"
+   },
+   {
+    "family": "Miller AG"
+   },
+   {
+    "family": "Varekojis SM"
+   }
+  ],
+  "container-title": "Respir Care",
+  "DOI": "10.1177/19433654261502533",
+  "URL": "https://journals.sagepub.com/doi/10.1177/19433654261502533",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51"
+ },
+ {
+  "id": "10.1177/19433654261513637",
+  "type": "article-journal",
+  "title": "Recruitment-to-Inflation Ratio: From Physiological Principles to Personalized Mechanical Ventilation.",
+  "author": [
+   {
+    "family": "Zhang Y"
+   },
+   {
+    "family": "Qiu X."
+   }
+  ],
+  "container-title": "Respir Care",
+  "DOI": "10.1177/19433654261513637",
+  "URL": "https://journals.sagepub.com/doi/10.1177/19433654261513637",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51"
  },
  {
   "id": "10.1177/2048872618789052",
@@ -241095,6 +241860,33 @@
    ]
   },
   "keyword": "ECMO; 2026-W48; 2026-12"
+ },
+ {
+  "id": "10.1186/s13054-026-06506-8",
+  "type": "article-journal",
+  "title": "Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.",
+  "author": [
+   {
+    "family": "Norisue Y"
+   },
+   {
+    "family": "Kawamura A"
+   },
+   {
+    "family": "Nakayama R"
+   }
+  ],
+  "container-title": "Crit Care",
+  "DOI": "10.1186/s13054-026-06506-8",
+  "URL": "https://link.springer.com/article/10.1186/s13054-026-06506-8",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "keyword": "Respiratory/ARDS; 2026-W51"
  },
  {
   "id": "10.1186/s13063-021-05618-6",

@@ -6480,6 +6480,7 @@ AN  - 42956771
 KW  - Respiratory/ARDS
 KW  - 2026-W45
 KW  - 2026-W50
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -8831,6 +8832,26 @@ KW  - borderline
 ER  - 
 
 TY  - JOUR
+TI  - Accuracy of SpO2:FiO2 Classification and Asymmetric Overclassification Driven by Hyperoxemia Under the New Global Definition of ARDS.
+AU  - Kwon S
+AU  - Giovannucci E
+AU  - Cole D
+AU  - Bovik A
+AU  - Legrand M
+AU  - Cannesson M
+AU  - Kim S
+JO  - Am J Respir Crit Care Med
+PY  - 2026
+DO  - 10.1093/ajrccm/aamag652
+AN  - 43207332
+UR  - https://academic.oup.com/ajrccm/advance-article/doi/10.1093/ajrccm/aamag652/9259978
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.
 AU  - Smit JM
 AU  - Krijthe JH
@@ -10189,6 +10210,33 @@ KW  - 2026-W43
 ER  - 
 
 TY  - JOUR
+TI  - Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.
+AU  - Yang N
+AU  - Files DC
+AU  - Russell DW
+AU  - Chapple AG
+AU  - Barragan AB
+AU  - Henderson PT
+AU  - Gibbs KW
+AU  - Eklund M
+AU  - Esserman L
+AU  - Liu KD
+AU  - Matthay MA
+AU  - Calfee CS
+AU  - Alipanah-Lechner N
+AU  - I-SPY COVID Network
+JO  - Crit Care Med
+PY  - 2026
+DO  - 10.1097/ccm.0000000000007432
+AN  - 43196754
+UR  - https://www.ovid.com/10.1097/CCM.0000000000007432
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+KW  - borderline
+KW  - section-inferred
+ER  - 
+
+TY  - JOUR
 TI  - Normocapnia Versus Mild Hypercapnia During Lung Protective Ventilation in Acute Respiratory Distress Syndrome: A Target Trial Emulation.
 AU  - Giannakoulis VG
 AU  - Papoutsi E
@@ -11270,6 +11318,20 @@ KW  - 2026-12
 ER  - 
 
 TY  - JOUR
+TI  - Early Noninvasive Positive Pressure Ventilation in Critical Pediatric Asthma: Single-Center Retrospective Study, 2018-2020.
+AU  - Julian JA
+AU  - Zlotolow ME
+AU  - Haque MR
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004102
+AN  - 43191226
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004102
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
 TI  - Physiological Impact of Chest Wall Closure in Infants Post-Cardiac Surgery. Implications for Mechanical Ventilation.
 AU  - Rodriguez Guerineau L
 AU  - Reise K
@@ -11282,6 +11344,20 @@ UR  - https://www.ovid.com/10.1097/PCC.0000000000004110
 KW  - Respiratory/ARDS
 KW  - 2026-W47
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - End-Tidal Alveolar Dead Space Fraction Calculated With Central Venous Pco2 Is Associated With Mortality Risk.
+AU  - Rosenbaum DJ
+AU  - Hotz JC
+AU  - Khemani RG
+JO  - Pediatr Crit Care Med
+PY  - 2026
+DO  - 10.1097/pcc.0000000000004111
+AN  - 43196776
+UR  - https://www.ovid.com/10.1097/PCC.0000000000004111
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -14767,6 +14843,33 @@ AN  - 43024539
 UR  - https://journals.sagepub.com/doi/10.1177/19433654261497917
 KW  - Respiratory/ARDS
 KW  - 2026-W46
+ER  - 
+
+TY  - JOUR
+TI  - AARC Clinical Practice Guideline: Patient-Ventilator Assessment of Dyspnea, Patient-Ventilator Interactions, Waveforms, and Alarms.
+AU  - La Vita CJ
+AU  - Miller AG
+AU  - Varekojis SM
+JO  - Respir Care
+PY  - 2026
+DO  - 10.1177/19433654261502533
+AN  - 43202389
+UR  - https://journals.sagepub.com/doi/10.1177/19433654261502533
+KW  - Respiratory/ARDS
+KW  - 2026-W51
+ER  - 
+
+TY  - JOUR
+TI  - Recruitment-to-Inflation Ratio: From Physiological Principles to Personalized Mechanical Ventilation.
+AU  - Zhang Y
+AU  - Qiu X.
+JO  - Respir Care
+PY  - 2026
+DO  - 10.1177/19433654261513637
+AN  - 43196169
+UR  - https://journals.sagepub.com/doi/10.1177/19433654261513637
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
@@ -20293,6 +20396,20 @@ DO  - 10.1186/s13054-026-06451-6
 UR  - https://link.springer.com/article/10.1186/s13054-026-06451-6
 KW  - Respiratory/ARDS
 KW  - 2026-12
+ER  - 
+
+TY  - JOUR
+TI  - Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.
+AU  - Norisue Y
+AU  - Kawamura A
+AU  - Nakayama R
+JO  - Crit Care
+PY  - 2026
+DO  - 10.1186/s13054-026-06506-8
+AN  - 43200104
+UR  - https://link.springer.com/article/10.1186/s13054-026-06506-8
+KW  - Respiratory/ARDS
+KW  - 2026-W51
 ER  - 
 
 TY  - JOUR
